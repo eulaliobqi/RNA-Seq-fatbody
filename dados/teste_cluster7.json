@@ -1,0 +1,9 @@
+{
+ "n_genes": 7,
+ "extensao_obs": 57766,
+ "genes_no_intervalo": 9,
+ "mediana_nula": 9185454,
+ "p": 3.4999825000875e-05,
+ "n_perm": 200000,
+ "limite_p": 4.9999750001249995e-06
+}

@@ -1,0 +1,570 @@
+{
+ "Anticarsia_gemmatalis": {
+  "ortologos": [
+   {
+    "gene_ag": "LOC142976188",
+    "gene_ortologo": "LOC142976188",
+    "scaffold": "NC_134754.1",
+    "inicio": 13397938,
+    "fim": 13401213,
+    "fita": "-"
+   },
+   {
+    "gene_ag": "LOC142976192",
+    "gene_ortologo": "LOC142976192",
+    "scaffold": "NC_134754.1",
+    "inicio": 13404063,
+    "fim": 13406869,
+    "fita": "-"
+   },
+   {
+    "gene_ag": "LOC142979283",
+    "gene_ortologo": "LOC142979283",
+    "scaffold": "NC_134760.1",
+    "inicio": 6563385,
+    "fim": 6566255,
+    "fita": "-"
+   },
+   {
+    "gene_ag": "LOC142979297",
+    "gene_ortologo": "LOC142979297",
+    "scaffold": "NC_134760.1",
+    "inicio": 6572700,
+    "fim": 6575430,
+    "fita": "-"
+   },
+   {
+    "gene_ag": "LOC142979310",
+    "gene_ortologo": "LOC142979310",
+    "scaffold": "NC_134760.1",
+    "inicio": 6517664,
+    "fim": 6521236,
+    "fita": "+"
+   },
+   {
+    "gene_ag": "LOC142979311",
+    "gene_ortologo": "LOC142979311",
+    "scaffold": "NC_134760.1",
+    "inicio": 6542537,
+    "fim": 6546114,
+    "fita": "-"
+   },
+   {
+    "gene_ag": "LOC142979323",
+    "gene_ortologo": "LOC142979323",
+    "scaffold": "NC_134760.1",
+    "inicio": 7019699,
+    "fim": 7022597,
+    "fita": "+"
+   },
+   {
+    "gene_ag": "LOC142979612",
+    "gene_ortologo": "LOC142979612",
+    "scaffold": "NC_134760.1",
+    "inicio": 6525451,
+    "fim": 6535348,
+    "fita": "+"
+   },
+   {
+    "gene_ag": "LOC142979613",
+    "gene_ortologo": "LOC142979613",
+    "scaffold": "NC_134760.1",
+    "inicio": 6539298,
+    "fim": 6542059,
+    "fita": "+"
+   },
+   {
+    "gene_ag": "LOC142979614",
+    "gene_ortologo": "LOC142979614",
+    "scaffold": "NC_134760.1",
+    "inicio": 6554850,
+    "fim": 6559402,
+    "fita": "-"
+   }
+  ]
+ },
+ "GCF_003590095.1": {
+  "n_rbh_total": 11185,
+  "n_reserva_com_ortologo": 5,
+  "ortologos": [
+   {
+    "gene_ag": "LOC142976192",
+    "gene_ortologo": "LOC113499802",
+    "scaffold": "NC_039490.1",
+    "inicio": 1838808,
+    "fim": 1842133,
+    "fita": "-",
+    "identidade": "77.3",
+    "bitscore": "1236"
+   },
+   {
+    "gene_ag": "LOC142979297",
+    "gene_ortologo": "LOC113492197",
+    "scaffold": "NC_039478.1",
+    "inicio": 6768516,
+    "fim": 6771332,
+    "fita": "+",
+    "identidade": "84.2",
+    "bitscore": "1307"
+   },
+   {
+    "gene_ag": "LOC142979311",
+    "gene_ortologo": "LOC113492222",
+    "scaffold": "NC_039478.1",
+    "inicio": 6795091,
+    "fim": 6799184,
+    "fita": "+",
+    "identidade": "61.5",
+    "bitscore": "866"
+   },
+   {
+    "gene_ag": "LOC142979612",
+    "gene_ortologo": "LOC113500273",
+    "scaffold": "NC_039478.1",
+    "inicio": 6807745,
+    "fim": 6820022,
+    "fita": "-",
+    "identidade": "48.9",
+    "bitscore": "1301"
+   },
+   {
+    "gene_ag": "LOC142979614",
+    "gene_ortologo": "LOC113492209",
+    "scaffold": "NC_039478.1",
+    "inicio": 6783402,
+    "fim": 6788408,
+    "fita": "+",
+    "identidade": "68.0",
+    "bitscore": "949"
+   }
+  ],
+  "blocos": [
+   {
+    "scaffold": "NC_039478.1",
+    "n": 4,
+    "inicio": 6768516,
+    "fim": 6820022,
+    "extensao": 51506,
+    "genes_no_intervalo": 7,
+    "genes": [
+     "LOC142979297",
+     "LOC142979614",
+     "LOC142979311",
+     "LOC142979612"
+    ],
+    "ortologos": [
+     "LOC113492197",
+     "LOC113492209",
+     "LOC113492222",
+     "LOC113500273"
+    ]
+   },
+   {
+    "scaffold": "NC_039490.1",
+    "n": 1,
+    "inicio": 1838808,
+    "fim": 1842133,
+    "extensao": 3325,
+    "genes_no_intervalo": 1,
+    "genes": [
+     "LOC142976192"
+    ],
+    "ortologos": [
+     "LOC113499802"
+    ]
+   }
+  ]
+ },
+ "GCF_014839805.1": {
+  "n_rbh_total": 10991,
+  "n_reserva_com_ortologo": 5,
+  "ortologos": [
+   {
+    "gene_ag": "LOC142976192",
+    "gene_ortologo": "LOC115450025",
+    "scaffold": "NC_051133.1",
+    "inicio": 13604118,
+    "fim": 13607817,
+    "fita": "+",
+    "identidade": "70.8",
+    "bitscore": "1132"
+   },
+   {
+    "gene_ag": "LOC142979311",
+    "gene_ortologo": "LOC115455793",
+    "scaffold": "NC_051124.1",
+    "inicio": 7165443,
+    "fim": 7169835,
+    "fita": "-",
+    "identidade": "53.8",
+    "bitscore": "715"
+   },
+   {
+    "gene_ag": "LOC142979323",
+    "gene_ortologo": "LOC119192464",
+    "scaffold": "NW_023593816.1",
+    "inicio": 16716,
+    "fim": 19434,
+    "fita": "-",
+    "identidade": "79.4",
+    "bitscore": "1246"
+   },
+   {
+    "gene_ag": "LOC142979612",
+    "gene_ortologo": "LOC115455814",
+    "scaffold": "NC_051124.1",
+    "inicio": 7151897,
+    "fim": 7155173,
+    "fita": "+",
+    "identidade": "65.6",
+    "bitscore": "978"
+   },
+   {
+    "gene_ag": "LOC142979614",
+    "gene_ortologo": "LOC119188898",
+    "scaffold": "NC_051124.1",
+    "inicio": 7179069,
+    "fim": 7184606,
+    "fita": "-",
+    "identidade": "65.5",
+    "bitscore": "915"
+   }
+  ],
+  "blocos": [
+   {
+    "scaffold": "NC_051124.1",
+    "n": 3,
+    "inicio": 7151897,
+    "fim": 7184606,
+    "extensao": 32709,
+    "genes_no_intervalo": 5,
+    "genes": [
+     "LOC142979612",
+     "LOC142979311",
+     "LOC142979614"
+    ],
+    "ortologos": [
+     "LOC115455814",
+     "LOC115455793",
+     "LOC119188898"
+    ]
+   },
+   {
+    "scaffold": "NC_051133.1",
+    "n": 1,
+    "inicio": 13604118,
+    "fim": 13607817,
+    "extensao": 3699,
+    "genes_no_intervalo": 1,
+    "genes": [
+     "LOC142976192"
+    ],
+    "ortologos": [
+     "LOC115450025"
+    ]
+   },
+   {
+    "scaffold": "NW_023593816.1",
+    "n": 1,
+    "inicio": 16716,
+    "fim": 19434,
+    "extensao": 2718,
+    "genes_no_intervalo": 1,
+    "genes": [
+     "LOC142979323"
+    ],
+    "ortologos": [
+     "LOC119192464"
+    ]
+   }
+  ]
+ },
+ "GCF_023101765.2": {
+  "n_rbh_total": 11390,
+  "n_reserva_com_ortologo": 4,
+  "ortologos": [
+   {
+    "gene_ag": "LOC142976192",
+    "gene_ortologo": "LOC118276436",
+    "scaffold": "NC_064242.1",
+    "inicio": 195203,
+    "fim": 198485,
+    "fita": "+",
+    "identidade": "77.3",
+    "bitscore": "1228"
+   },
+   {
+    "gene_ag": "LOC142979297",
+    "gene_ortologo": "LOC118272014",
+    "scaffold": "NC_064216.1",
+    "inicio": 5829141,
+    "fim": 5832284,
+    "fita": "+",
+    "identidade": "83.1",
+    "bitscore": "1295"
+   },
+   {
+    "gene_ag": "LOC142979612",
+    "gene_ortologo": "LOC118272155",
+    "scaffold": "NC_064216.1",
+    "inicio": 5868050,
+    "fim": 5879908,
+    "fita": "-",
+    "identidade": "47.3",
+    "bitscore": "1285"
+   },
+   {
+    "gene_ag": "LOC142979614",
+    "gene_ortologo": "LOC118272152",
+    "scaffold": "NC_064216.1",
+    "inicio": 5836969,
+    "fim": 5852890,
+    "fita": "+",
+    "identidade": "69.2",
+    "bitscore": "990"
+   }
+  ],
+  "blocos": [
+   {
+    "scaffold": "NC_064216.1",
+    "n": 3,
+    "inicio": 5829141,
+    "fim": 5879908,
+    "extensao": 50767,
+    "genes_no_intervalo": 7,
+    "genes": [
+     "LOC142979297",
+     "LOC142979614",
+     "LOC142979612"
+    ],
+    "ortologos": [
+     "LOC118272014",
+     "LOC118272152",
+     "LOC118272155"
+    ]
+   },
+   {
+    "scaffold": "NC_064242.1",
+    "n": 1,
+    "inicio": 195203,
+    "fim": 198485,
+    "extensao": 3282,
+    "genes_no_intervalo": 1,
+    "genes": [
+     "LOC142976192"
+    ],
+    "ortologos": [
+     "LOC118276436"
+    ]
+   }
+  ]
+ },
+ "GCF_030269925.1": {
+  "n_rbh_total": 10684,
+  "n_reserva_com_ortologo": 6,
+  "ortologos": [
+   {
+    "gene_ag": "LOC142976192",
+    "gene_ortologo": "Sp1",
+    "scaffold": "NC_085129.1",
+    "inicio": 15570442,
+    "fim": 15575287,
+    "fita": "-",
+    "identidade": "66.5",
+    "bitscore": "1043"
+   },
+   {
+    "gene_ag": "LOC142979283",
+    "gene_ortologo": "LOC101742274",
+    "scaffold": "NC_085109.1",
+    "inicio": 6943813,
+    "fim": 6958812,
+    "fita": "+",
+    "identidade": "65.0",
+    "bitscore": "1005"
+   },
+   {
+    "gene_ag": "LOC142979310",
+    "gene_ortologo": "LOC101738457",
+    "scaffold": "NC_085109.1",
+    "inicio": 7020677,
+    "fim": 7025103,
+    "fita": "-",
+    "identidade": "48.8",
+    "bitscore": "639"
+   },
+   {
+    "gene_ag": "LOC142979311",
+    "gene_ortologo": "LOC101742121",
+    "scaffold": "NC_085109.1",
+    "inicio": 6985023,
+    "fim": 6988485,
+    "fita": "+",
+    "identidade": "44.8",
+    "bitscore": "572"
+   },
+   {
+    "gene_ag": "LOC142979612",
+    "gene_ortologo": "sp3",
+    "scaffold": "NC_085109.1",
+    "inicio": 7008545,
+    "fim": 7013431,
+    "fita": "-",
+    "identidade": "63.3",
+    "bitscore": "927"
+   },
+   {
+    "gene_ag": "LOC142979614",
+    "gene_ortologo": "LOC101738588",
+    "scaffold": "NC_085109.1",
+    "inicio": 6965297,
+    "fim": 6970263,
+    "fita": "+",
+    "identidade": "60.3",
+    "bitscore": "832"
+   }
+  ],
+  "blocos": [
+   {
+    "scaffold": "NC_085109.1",
+    "n": 5,
+    "inicio": 6943813,
+    "fim": 7025103,
+    "extensao": 81290,
+    "genes_no_intervalo": 9,
+    "genes": [
+     "LOC142979283",
+     "LOC142979614",
+     "LOC142979311",
+     "LOC142979612",
+     "LOC142979310"
+    ],
+    "ortologos": [
+     "LOC101742274",
+     "LOC101738588",
+     "LOC101742121",
+     "sp3",
+     "LOC101738457"
+    ]
+   },
+   {
+    "scaffold": "NC_085129.1",
+    "n": 1,
+    "inicio": 15570442,
+    "fim": 15575287,
+    "extensao": 4845,
+    "genes_no_intervalo": 1,
+    "genes": [
+     "LOC142976192"
+    ],
+    "ortologos": [
+     "Sp1"
+    ]
+   }
+  ]
+ },
+ "GCF_030705265.1": {
+  "n_rbh_total": 11346,
+  "n_reserva_com_ortologo": 6,
+  "ortologos": [
+   {
+    "gene_ag": "LOC142976192",
+    "gene_ortologo": "LOC110372266",
+    "scaffold": "NC_087126.1",
+    "inicio": 11989346,
+    "fim": 11992683,
+    "fita": "-",
+    "identidade": "77.1",
+    "bitscore": "1225"
+   },
+   {
+    "gene_ag": "LOC142979297",
+    "gene_ortologo": "LOC110380216",
+    "scaffold": "NC_087137.1",
+    "inicio": 5891499,
+    "fim": 5894556,
+    "fita": "+",
+    "identidade": "81.0",
+    "bitscore": "1257"
+   },
+   {
+    "gene_ag": "LOC142979310",
+    "gene_ortologo": "LOC110380213",
+    "scaffold": "NC_087137.1",
+    "inicio": 5838473,
+    "fim": 5841932,
+    "fita": "+",
+    "identidade": "66.1",
+    "bitscore": "946"
+   },
+   {
+    "gene_ag": "LOC142979311",
+    "gene_ortologo": "LOC135118076",
+    "scaffold": "NC_087137.1",
+    "inicio": 5861720,
+    "fim": 5864999,
+    "fita": "-",
+    "identidade": "61.2",
+    "bitscore": "852"
+   },
+   {
+    "gene_ag": "LOC142979323",
+    "gene_ortologo": "LOC110380215",
+    "scaffold": "NC_087137.1",
+    "inicio": 5873305,
+    "fim": 5885695,
+    "fita": "-",
+    "identidade": "81.8",
+    "bitscore": "1261"
+   },
+   {
+    "gene_ag": "LOC142979612",
+    "gene_ortologo": "LOC135118075",
+    "scaffold": "NC_087137.1",
+    "inicio": 5849941,
+    "fim": 5853019,
+    "fita": "+",
+    "identidade": "69.1",
+    "bitscore": "1015"
+   }
+  ],
+  "blocos": [
+   {
+    "scaffold": "NC_087137.1",
+    "n": 5,
+    "inicio": 5838473,
+    "fim": 5894556,
+    "extensao": 56083,
+    "genes_no_intervalo": 7,
+    "genes": [
+     "LOC142979310",
+     "LOC142979612",
+     "LOC142979311",
+     "LOC142979323",
+     "LOC142979297"
+    ],
+    "ortologos": [
+     "LOC110380213",
+     "LOC135118075",
+     "LOC135118076",
+     "LOC110380215",
+     "LOC110380216"
+    ]
+   },
+   {
+    "scaffold": "NC_087126.1",
+    "n": 1,
+    "inicio": 11989346,
+    "fim": 11992683,
+    "extensao": 3337,
+    "genes_no_intervalo": 1,
+    "genes": [
+     "LOC142976192"
+    ],
+    "ortologos": [
+     "LOC110372266"
+    ]
+   }
+  ]
+ }
+}

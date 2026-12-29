@@ -1,0 +1,209 @@
+Geneid,nome_refseq,TPM,pct_da_biblioteca,posicao_no_ranking
+gene-CPR21,CPR21,12369.53,1.237,5
+gene-CPR1,CPR1,6197.71,0.6198,15
+gene-CPR146,CPR146,445.3,0.0445,318
+gene-Cpr67B,Cpr67B,285.36,0.0285,413
+gene-LOC142972980,larval cuticle protein 1,272.75,0.0273,432
+gene-CPH5,CPH5,270.42,0.027,435
+gene-LOC142973353,flexible cuticle protein 12,119.16,0.0119,749
+gene-LOC142977602,larval cuticle protein LCP-17,66.79,0.0067,1119
+gene-LOC142973431,flexible cuticle protein 12,48.45,0.0048,1359
+gene-CPR56,CPR56,37.66,0.0038,1624
+gene-LOC142972965,endocuticle structural glycoprotein SgAbd-2-like,29.38,0.0029,1930
+gene-LOC142973108,uncharacterized LOC142973108,24.92,0.0025,2187
+gene-CPR92,CPR92,22.1,0.0022,2372
+gene-LOC142972979,larval cuticle protein 16/17-like,22.09,0.0022,2373
+gene-Cpr,Cpr,13.64,0.0014,3197
+gene-LOC142972953,uncharacterized LOC142972953,11.18,0.0011,3577
+gene-LOC142973840,flexible cuticle protein 12-like,9.15,0.0009,4008
+gene-LOC142973104,uncharacterized LOC142973104,8.36,0.0008,4187
+gene-LOC142980063,cuticle protein 3-like,7.08,0.0007,4542
+gene-LOC142972974,uncharacterized LOC142972974,7.05,0.0007,4554
+gene-CPR147,CPR147,6.78,0.0007,4627
+gene-CPR40,CPR40,6.07,0.0006,4849
+gene-LOC142973254,uncharacterized LOC142973254,5.58,0.0006,5041
+gene-CPR84,CPR84,5.35,0.0005,5139
+gene-CPR91,CPR91,5.3,0.0005,5156
+gene-LOC142977919,larval cuticle protein LCP-14,4.89,0.0005,5324
+gene-LOC142973430,flexible cuticle protein 12,4.54,0.0005,5450
+gene-LOC142975847,uncharacterized LOC142975847,4.42,0.0004,5507
+gene-CPR79,CPR79,4.25,0.0004,5578
+gene-CPR20,CPR20,3.92,0.0004,5733
+gene-LOC142973089,uncharacterized LOC142973089,3.34,0.0003,6049
+gene-LOC142987665,uncharacterized LOC142987665,2.81,0.0003,6401
+gene-LOC142973253,uncharacterized LOC142973253,2.79,0.0003,6417
+gene-LOC142973087,uncharacterized LOC142973087,2.75,0.0003,6444
+gene-LOC142984064,uncharacterized LOC142984064,2.69,0.0003,6489
+gene-CPR70,CPR70,2.5,0.0002,6620
+gene-LOC142973255,uncharacterized LOC142973255,2.41,0.0002,6684
+gene-LOC142973356,endocuticle structural glycoprotein SgAbd-5-like,2.37,0.0002,6733
+gene-LOC142978781,uncharacterized LOC142978781,2.33,0.0002,6767
+gene-LOC142987079,larval/pupal rigid cuticle protein 66-like,2.31,0.0002,6785
+gene-CPR33,CPR33,2.12,0.0002,6947
+gene-CPR23,CPR23,2.06,0.0002,6983
+gene-LOC142972924,uncharacterized LOC142972924,1.62,0.0002,7393
+gene-Cpr100A,Cpr100A,1.53,0.0002,7464
+gene-LOC142977603,larval cuticle protein LCP-17-like,1.49,0.0001,7509
+gene-CPH28,CPH28,1.42,0.0001,7605
+gene-CPR69,CPR69,1.26,0.0001,7763
+gene-LOC142973273,cuticle protein 19-like,1.17,0.0001,7863
+gene-LOC142987668,uncharacterized LOC142987668,1.14,0.0001,7913
+gene-Cpr73D,Cpr73D,1.01,0.0001,8091
+gene-LOC142984335,uncharacterized LOC142984335,0.96,0.0001,8152
+gene-CPR7,CPR7,0.95,0.0001,8172
+gene-CPR34,CPR34,0.94,0.0001,8191
+gene-LOC142987081,larval/pupal rigid cuticle protein 66-like,0.94,0.0001,8189
+gene-LOC142973357,endocuticle structural glycoprotein ABD-5-like,0.76,0.0001,8439
+gene-LOC142987667,uncharacterized LOC142987667,0.69,0.0001,8562
+gene-Cpr50Cb,Cpr50Cb,0.68,0.0001,8577
+gene-LOC142973272,uncharacterized LOC142973272,0.6,0.0001,8727
+gene-CPR62,CPR62,0.59,0.0001,8745
+gene-CPR41,CPR41,0.59,0.0001,8743
+gene-CPR55,CPR55,0.56,0.0001,8795
+gene-LOC142973279,uncharacterized LOC142973279,0.41,0.0,9125
+gene-LOC142984066,uncharacterized LOC142984066,0.37,0.0,9240
+gene-CPR15,CPR15,0.37,0.0,9254
+gene-LOC142972971,endocuticle structural glycoprotein ABD-4-like,0.34,0.0,9339
+gene-LOC142987676,larval/pupal rigid cuticle protein 66-like,0.34,0.0,9329
+gene-LOC142979713,uncharacterized LOC142979713,0.31,0.0,9407
+gene-CPH30,CPH30,0.29,0.0,9463
+gene-LOC142973362,endocuticle structural glycoprotein SgAbd-8-like,0.29,0.0,9458
+gene-LOC142972976,larval cuticle protein 1-like,0.25,0.0,9579
+gene-LOC142973271,uncharacterized LOC142973271,0.25,0.0,9593
+gene-CPR129,CPR129,0.23,0.0,9648
+gene-LOC142980121,cuticle protein 3-like,0.22,0.0,9715
+gene-LOC142973270,uncharacterized LOC142973270,0.22,0.0,9705
+gene-LOC142973266,uncharacterized LOC142973266,0.21,0.0,9757
+gene-CPR130,CPR130,0.17,0.0,9916
+gene-LOC142973290,endocuticle structural glycoprotein SgAbd-8-like,0.16,0.0,9981
+gene-LOC142987669,uncharacterized LOC142987669,0.15,0.0,10035
+gene-LOC142973351,endocuticle structural glycoprotein SgAbd-2-like,0.15,0.0,10021
+gene-CPR54,CPR54,0.14,0.0,10049
+gene-LOC142984067,uncharacterized LOC142984067,0.12,0.0,10179
+gene-LOC142979947,uncharacterized LOC142979947,0.08,0.0,10468
+gene-CPR6,CPR6,0.08,0.0,10469
+gene-LOC142972978,larval cuticle protein 1-like,0.08,0.0,10425
+gene-CPR83,CPR83,0.07,0.0,10527
+gene-CPR126,CPR126,0.07,0.0,10538
+gene-LOC142973107,uncharacterized LOC142973107,0.07,0.0,10543
+gene-CPR57,CPR57,0.06,0.0,10575
+gene-LOC142984065,uncharacterized LOC142984065,0.04,0.0,10753
+gene-LOC142984251,uncharacterized LOC142984251,0.02,0.0,10936
+gene-LOC142972975,larval cuticle protein 1-like,0.0,0.0,11014
+gene-LOC142972977,larval cuticle protein 16/17-like,0.0,0.0,11014
+gene-LOC142973074,uncharacterized LOC142973074,0.0,0.0,11014
+gene-Cpr64Ac,Cpr64Ac,0.0,0.0,11014
+gene-Cpr66D,Cpr66D,0.0,0.0,11014
+gene-LOC142972728,flexible cuticle protein 12-like,0.0,0.0,11014
+gene-CPR49,CPR49,0.0,0.0,11014
+gene-CPR65,CPR65,0.0,0.0,11014
+gene-CPR71,CPR71,0.0,0.0,11014
+gene-CPR72,CPR72,0.0,0.0,11014
+gene-CPR8,CPR8,0.0,0.0,11014
+gene-CPR48,CPR48,0.0,0.0,11014
+gene-CPR16,CPR16,0.0,0.0,11014
+gene-CPR25,CPR25,0.0,0.0,11014
+gene-CPR82,CPR82,0.0,0.0,11014
+gene-CPR73,CPR73,0.0,0.0,11014
+gene-CPR81,CPR81,0.0,0.0,11014
+gene-CPR132,CPR132,0.0,0.0,11014
+gene-CPR133,CPR133,0.0,0.0,11014
+gene-CPR135,CPR135,0.0,0.0,11014
+gene-CPR136,CPR136,0.0,0.0,11014
+gene-CPR139,CPR139,0.0,0.0,11014
+gene-CPR128,CPR128,0.0,0.0,11014
+gene-CPR125,CPR125,0.0,0.0,11014
+gene-CPR123,CPR123,0.0,0.0,11014
+gene-LOC142972958,endocuticle structural glycoprotein ABD-5-like,0.0,0.0,11014
+gene-LOC142972963,endocuticle structural glycoprotein SgAbd-5-like,0.0,0.0,11014
+gene-LOC142972962,endocuticle structural glycoprotein SgAbd-5-like,0.0,0.0,11014
+gene-LOC142972967,uncharacterized LOC142972967,0.0,0.0,11014
+gene-LOC142972968,uncharacterized LOC142972968,0.0,0.0,11014
+gene-LOC142972957,endocuticle structural glycoprotein ABD-5-like,0.0,0.0,11014
+gene-CPR94,CPR94,0.0,0.0,11014
+gene-CPR90,CPR90,0.0,0.0,11014
+gene-CPR9,CPR9,0.0,0.0,11014
+gene-CPR93,CPR93,0.0,0.0,11014
+gene-LOC142973103,uncharacterized LOC142973103,0.0,0.0,11014
+gene-LOC142973106,uncharacterized LOC142973106,0.0,0.0,11014
+gene-LOC142973112,uncharacterized LOC142973112,0.0,0.0,11014
+gene-LOC142973264,uncharacterized LOC142973264,0.0,0.0,11014
+gene-LOC142973262,uncharacterized LOC142973262,0.0,0.0,11014
+gene-LOC142973261,uncharacterized LOC142973261,0.0,0.0,11014
+gene-LOC142973115,uncharacterized LOC142973115,0.0,0.0,11014
+gene-LOC142973231,cuticle protein 19-like,0.0,0.0,11014
+gene-LOC142973099,cuticle protein 19-like,0.0,0.0,11014
+gene-LOC142973097,uncharacterized LOC142973097,0.0,0.0,11014
+gene-LOC142973098,cuticle protein 19,0.0,0.0,11014
+gene-LOC142973086,uncharacterized LOC142973086,0.0,0.0,11014
+gene-LOC142973084,cuticle protein 19-like,0.0,0.0,11014
+gene-LOC142973075,uncharacterized LOC142973075,0.0,0.0,11014
+gene-LOC142973077,cuticle protein 18.6-like,0.0,0.0,11014
+gene-LOC142973082,uncharacterized LOC142973082,0.0,0.0,11014
+gene-LOC142973083,uncharacterized LOC142973083,0.0,0.0,11014
+gene-LOC142973078,uncharacterized LOC142973078,0.0,0.0,11014
+gene-LOC142973080,uncharacterized LOC142973080,0.0,0.0,11014
+gene-LOC142973379,uncharacterized LOC142973379,0.0,0.0,11014
+gene-LOC142973361,larval cuticle protein LCP-17-like,0.0,0.0,11014
+gene-LOC142973355,endocuticle structural protein SgAbd-6-like,0.0,0.0,11014
+gene-LOC142973358,endocuticle structural glycoprotein ABD-5-like,0.0,0.0,11014
+gene-LOC142973287,uncharacterized LOC142973287,0.0,0.0,11014
+gene-LOC142973286,uncharacterized LOC142973286,0.0,0.0,11014
+gene-LOC142973284,cuticle protein 19-like,0.0,0.0,11014
+gene-LOC142973288,uncharacterized LOC142973288,0.0,0.0,11014
+gene-LOC142973283,cuticle protein 19-like,0.0,0.0,11014
+gene-LOC142973275,uncharacterized LOC142973275,0.0,0.0,11014
+gene-LOC142973277,uncharacterized LOC142973277,0.0,0.0,11014
+gene-LOC142973276,uncharacterized LOC142973276,0.0,0.0,11014
+gene-LOC142973278,uncharacterized LOC142973278,0.0,0.0,11014
+gene-LOC142973280,cuticle protein 19-like,0.0,0.0,11014
+gene-LOC142973281,cuticle protein 19-like,0.0,0.0,11014
+gene-LOC142973282,cuticle protein 19-like,0.0,0.0,11014
+gene-LOC142973269,uncharacterized LOC142973269,0.0,0.0,11014
+gene-LOC142973265,cuticle protein 7-like,0.0,0.0,11014
+gene-LOC142973268,uncharacterized LOC142973268,0.0,0.0,11014
+gene-LOC142973096,larval cuticle protein A2B-like,0.0,0.0,11014
+gene-LOC142973095,uncharacterized LOC142973095,0.0,0.0,11014
+gene-LOC142973094,uncharacterized LOC142973094,0.0,0.0,11014
+gene-LOC142973105,uncharacterized LOC142973105,0.0,0.0,11014
+gene-LOC142973100,larval cuticle protein A2B-like,0.0,0.0,11014
+gene-LOC142979844,uncharacterized LOC142979844,0.0,0.0,11014
+gene-LOC142979829,uncharacterized LOC142979829,0.0,0.0,11014
+gene-LOC142978908,uncharacterized LOC142978908,0.0,0.0,11014
+gene-LOC142977722,dynein regulatory complex subunit 2,0.0,0.0,11014
+gene-LOC142978906,uncharacterized LOC142978906,0.0,0.0,11014
+gene-LOC142976482,uncharacterized LOC142976482,0.0,0.0,11014
+gene-LOC142975587,uncharacterized LOC142975587,0.0,0.0,11014
+gene-LOC142978855,pupal cuticle protein Edg-84A-like,0.0,0.0,11014
+gene-LOC142982132,larval cuticle protein A3A-like,0.0,0.0,11014
+gene-LOC142982130,cuticle protein-like,0.0,0.0,11014
+gene-LOC142982129,uncharacterized LOC142982129,0.0,0.0,11014
+gene-LOC142982128,uncharacterized LOC142982128,0.0,0.0,11014
+gene-LOC142982127,uncharacterized LOC142982127,0.0,0.0,11014
+gene-LOC142982126,uncharacterized LOC142982126,0.0,0.0,11014
+gene-LOC142980271,uncharacterized LOC142980271,0.0,0.0,11014
+gene-LOC142979931,uncharacterized LOC142979931,0.0,0.0,11014
+gene-LOC142979913,uncharacterized LOC142979913,0.0,0.0,11014
+gene-LOC142979944,pupal cuticle protein 27-like,0.0,0.0,11014
+gene-LOC142979914,uncharacterized LOC142979914,0.0,0.0,11014
+gene-LOC142979921,uncharacterized LOC142979921,0.0,0.0,11014
+gene-LOC142979887,uncharacterized LOC142979887,0.0,0.0,11014
+gene-LOC142984055,uncharacterized LOC142984055,0.0,0.0,11014
+gene-LOC142982277,cuticle protein-like,0.0,0.0,11014
+gene-LOC142982135,larval cuticle protein A3A-like,0.0,0.0,11014
+gene-LOC142985310,endocuticle structural glycoprotein ABD-4-like,0.0,0.0,11014
+gene-LOC142984273,uncharacterized LOC142984273,0.0,0.0,11014
+gene-LOC142984190,uncharacterized LOC142984190,0.0,0.0,11014
+gene-LOC142984208,uncharacterized LOC142984208,0.0,0.0,11014
+gene-LOC142984129,uncharacterized LOC142984129,0.0,0.0,11014
+gene-LOC142982138,larval cuticle protein A3A-like,0.0,0.0,11014
+gene-LOC142982136,larval cuticle protein A3A-like,0.0,0.0,11014
+gene-LOC142987080,uncharacterized LOC142987080,0.0,0.0,11014
+gene-LOC142986279,cuticle protein 19-like,0.0,0.0,11014
+gene-LOC142987670,uncharacterized LOC142987670,0.0,0.0,11014
+gene-LOC142987672,uncharacterized LOC142987672,0.0,0.0,11014
+gene-LOC142987671,uncharacterized LOC142987671,0.0,0.0,11014
+gene-LOC142987674,larval/pupal rigid cuticle protein 66-like,0.0,0.0,11014
+gene-LOC142987675,larval/pupal rigid cuticle protein 66-like,0.0,0.0,11014
+gene-l(3)mbn,l(3)mbn,0.0,0.0,11014
+gene-resilin,resilin,0.0,0.0,11014

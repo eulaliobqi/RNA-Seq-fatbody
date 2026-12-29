@@ -1,0 +1,47 @@
+Geneid,nome_refseq,TPM,pct_da_biblioteca,posicao_no_ranking
+gene-LOC142980378,uncharacterized LOC142980378,1857.17,0.1857,130
+gene-LOC142983002,uncharacterized LOC142983002,475.03,0.0475,307
+gene-LOC142979903,antichymotrypsin-1-like,349.2,0.0349,363
+gene-LOC142972894,alaserpin,169.28,0.0169,590
+gene-LOC142974740,serine protease inhibitor 77Ba-like,147.63,0.0148,640
+gene-serpin-3,serpin-3,123.95,0.0124,725
+gene-serpin-4,serpin-4,93.55,0.0094,889
+gene-serpin-6,serpin-6,45.44,0.0045,1420
+gene-serpin-7,serpin-7,35.49,0.0035,1695
+gene-LOC142972888,uncharacterized LOC142972888,31.06,0.0031,1842
+gene-serpin-5,serpin-5,25.02,0.0025,2178
+gene-serpin-34,serpin-34,23.39,0.0023,2290
+gene-LOC142976031,uncharacterized LOC142976031,17.67,0.0018,2747
+gene-serpin-2,serpin-2,16.9,0.0017,2807
+gene-LOC142972877,antichymotrypsin-2,12.89,0.0013,3298
+gene-serpin-12,serpin-12,7.08,0.0007,4539
+gene-serpin-14,serpin-14,5.3,0.0005,5158
+gene-LOC142976367,serine protease inhibitor swm-1,5.04,0.0005,5254
+gene-LOC142972880,antichymotrypsin-2-like,4.79,0.0005,5362
+gene-serpin-13,serpin-13,2.09,0.0002,6967
+gene-LOC142980083,uncharacterized LOC142980083,1.9,0.0002,7113
+gene-LOC142972882,alaserpin-like,1.85,0.0002,7160
+gene-LOC142983228,serine protease inhibitor 77Ba-like,1.64,0.0002,7375
+gene-serpin-10,serpin-10,1.46,0.0001,7548
+gene-LOC142979888,antichymotrypsin-1-like,1.44,0.0001,7565
+gene-LOC142972885,alaserpin-like,1.31,0.0001,7710
+gene-LOC142972881,antichymotrypsin-2-like,1.14,0.0001,7904
+gene-LOC142972884,alaserpin,0.69,0.0001,8565
+gene-LOC142972890,uncharacterized LOC142972890,0.62,0.0001,8689
+gene-LOC142983001,uncharacterized LOC142983001,0.62,0.0001,8684
+gene-LOC142972879,serine protease inhibitor 3/4,0.58,0.0001,8760
+gene-LOC142972892,antichymotrypsin-2-like,0.57,0.0001,8785
+gene-LOC142972891,antichymotrypsin-2-like,0.54,0.0001,8847
+gene-LOC142972575,serine protease inhibitor 77Ba-like,0.45,0.0,9021
+gene-LOC142972886,antichymotrypsin-2-like,0.23,0.0,9664
+gene-LOC142972582,serine protease inhibitor 77Ba-like,0.21,0.0,9736
+gene-LOC142987750,ovalbumin-related protein X-like,0.19,0.0,9812
+gene-serpin-29,serpin-29,0.18,0.0,9892
+gene-serpin-32,serpin-32,0.14,0.0,10059
+gene-LOC142972887,alaserpin-like,0.13,0.0,10137
+gene-LOC142972893,antichymotrypsin-2-like,0.07,0.0,10512
+gene-LOC142978905,uncharacterized LOC142978905,0.02,0.0,10885
+gene-LOC142983139,iripin-3-like,0.0,0.0,11014
+gene-LOC142973323,antichymotrypsin-2,0.0,0.0,11014
+gene-LOC142973249,antichymotrypsin-2-like,0.0,0.0,11014
+gene-serpin-33,serpin-33,0.0,0.0,11014

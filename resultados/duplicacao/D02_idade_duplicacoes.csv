@@ -1,0 +1,11 @@
+gene,irmao,especies_irma,suporte,duplicacao,arranjo,dist_vizinho_pb
+gene-LOC142976188,gene-LOC142976192,Anticarsia_gemmatalis,100/100,posterior,tandem,2850
+gene-LOC142976192,gene-LOC142976188,Anticarsia_gemmatalis,100/100,posterior,tandem,2850
+gene-LOC142979283,gene-LOC142979323,Anticarsia_gemmatalis,95.5/99,posterior,tandem,3983
+gene-LOC142979297,gene-LOC142979323;gene-LOC142979283,Anticarsia_gemmatalis,95.7/98,posterior,tandem,6445
+gene-LOC142979310,AVC68642.1,Spodoptera_exigua,98.3/100,anterior,tandem,4215
+gene-LOC142979311,XP_026725401.1;XP_063895132.1,Helicoverpa_armigera;Trichoplusia_ni,98.6/99,anterior,tandem,478
+gene-LOC142979323,gene-LOC142979283,Anticarsia_gemmatalis,95.5/99,posterior,dispersa,444269
+gene-LOC142979612,gene-LOC142979613,Anticarsia_gemmatalis,99.8/100,posterior,tandem,3950
+gene-LOC142979613,gene-LOC142979612,Anticarsia_gemmatalis,99.8/100,posterior,tandem,478
+gene-LOC142979614,XP_026725380.1;XP_026725388.1,Trichoplusia_ni,100/100,anterior,tandem,3983

@@ -1,0 +1,13 @@
+gene_id,cromossomo,inicio,fim,TPM_corpo_gorduroso,TPM_mediana_intestino,nome_refseq,classe
+gene-PPO2,NC_134764.1,4101700,4109804,12.96572710019004,37.426313098573345,,fenoloxidase (imunidade)
+gene-PPO1,NC_134764.1,10859714,10869866,1.1013393763769919,2.620848664419605,,fenoloxidase (imunidade)
+gene-LOC142976188,NC_134754.1,13397938,13401213,1329.259954591847,0.4953381590846909,basic juvenile hormone-suppressible protein 1,hexamerina (reserva)
+gene-LOC142976192,NC_134754.1,13404063,13406869,3514.388648768596,1.0400776285171898,basic juvenile hormone-suppressible protein 1,hexamerina (reserva)
+gene-LOC142979310,NC_134760.1,6517664,6521236,861.265293713954,0.674250532206121,acidic juvenile hormone-suppressible protein 1,hexamerina (reserva)
+gene-LOC142979612,NC_134760.1,6525451,6535348,712.6030352595819,2.161760221597631,uncharacterized LOC142979612,hexamerina (reserva)
+gene-LOC142979613,NC_134760.1,6539298,6542059,3.241706194289872,0.06688350241484115,arylphorin subunit alpha,hexamerina (reserva)
+gene-LOC142979311,NC_134760.1,6542537,6546114,7.484462151577262,0.011643223002866701,hexamerin 70b,hexamerina (reserva)
+gene-LOC142979614,NC_134760.1,6554850,6559402,0.5577186629958691,0.04073563347420529,arylphorin,hexamerina (reserva)
+gene-LOC142979283,NC_134760.1,6563385,6566255,25528.26312548237,2.8711170515937665,basic juvenile hormone-suppressible protein 2,hexamerina (reserva)
+gene-LOC142979297,NC_134760.1,6572700,6575430,31899.69288001313,2.4498050887060896,basic juvenile hormone-suppressible protein 2,hexamerina (reserva)
+gene-LOC142979323,NC_134760.1,7019699,7022597,2165.9172956834286,2.5859205951603754,basic juvenile hormone-suppressible protein 2,hexamerina (reserva)

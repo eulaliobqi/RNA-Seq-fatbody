@@ -1,0 +1,6 @@
+Geneid,nome_refseq,TPM_medio_intestino,TPM_corpo_gorduroso,ID-1,ID-2,ID-3,ID-5,ID-7,ID-8,ID-9,ID-10,ID-12,ID-14,ID-15,ID-16,razao
+gene-Thor,Thor (símbolo da anotação),38.57,78.9,50.24,48.54,27.68,110.78,3.93,36.26,50.55,29.56,10.11,68.44,11.8,14.98,2.0
+gene-S6k,S6k (símbolo da anotação),13.96,28.67,19.16,15.74,29.6,33.02,15.51,10.64,10.1,4.46,6.51,9.98,6.54,6.22,2.1
+gene-LOC142984224,ribosomal protein S6 kinase alpha-5,9.03,8.48,14.7,12.19,23.06,9.37,37.3,3.68,2.48,1.36,0.43,1.5,1.26,1.01,0.9
+gene-LOC142983131,ribosomal protein S6 kinase-like 1,0.4,0.35,0.68,0.45,0.98,1.25,0.53,0.56,0.03,0.02,0.07,0.2,0.02,0.02,0.9
+gene-LOC142974027,ribosomal protein S6 kinase alpha-4-like,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.02,0.02,

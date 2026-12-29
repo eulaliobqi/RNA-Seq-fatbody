@@ -1,0 +1,25 @@
+BioProject — campos para o portal do NCBI
+(https://submit.ncbi.nlm.nih.gov/subs/bioproject/)
+
+Título
+  Fat body transcriptome of fifth-instar Anticarsia gemmatalis larvae
+
+Descrição pública
+  Single-library RNA-seq characterisation of the larval fat body (with
+  associated integument) of Anticarsia gemmatalis (Lepidoptera: Erebidae),
+  the velvetbean caterpillar. The library was sequenced alongside a midgut
+  protease-inhibitor experiment but lies outside that design: it has no
+  biological replicate and no paired treatment, and is reported as a
+  descriptive, within-library abundance profile. It provides the first
+  transcriptional baseline for this organ in this species, including its
+  storage-protein (hexamerin) repertoire and its endogenous protease
+  inhibitor complement.
+
+Tipo de dado      Transcriptome or Gene expression
+Escopo            Monoisolate
+Organismo         Anticarsia gemmatalis (taxid 100861)   <- CONFERIR o taxid no portal
+Relevância        Agricultural
+Publicação        [PENDENTE] vincular após aceite (PMID/DOI)
+
+Instituição       Universidade Federal de Viçosa, Viçosa, Minas Gerais, Brasil
+Financiamento     [PENDENTE] agência e número de processo

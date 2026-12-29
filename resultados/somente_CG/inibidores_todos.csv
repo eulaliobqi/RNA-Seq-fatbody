@@ -1,0 +1,188 @@
+Geneid,nome_refseq,TPM,pct_da_biblioteca,posicao_no_ranking
+gene-LOC142980378,uncharacterized LOC142980378,1857.17,0.1857,130
+gene-Bcp,Bcp,1039.84,0.104,195
+gene-LOC142982924,leech-derived tryptase inhibitor C-like,1019.81,0.102,200
+gene-LOC142972827,inducible metalloproteinase inhibitor protein,860.46,0.086,230
+gene-LOC142976167,uncharacterized LOC142976167,475.57,0.0476,306
+gene-LOC142983002,uncharacterized LOC142983002,475.03,0.0475,307
+gene-LOC142975935,uncharacterized LOC142975935,397.76,0.0398,339
+gene-LOC142979903,antichymotrypsin-1-like,349.2,0.0349,363
+gene-Ldlr,Ldlr,316.14,0.0316,385
+gene-LOC142979335,thrombin inhibitor rhodniin,218.19,0.0218,493
+gene-LOC142974958,cysteine proteinase-like,169.8,0.017,588
+gene-LOC142972894,alaserpin,169.28,0.0169,590
+gene-LOC142974229,serine protease inhibitor dipetalogastin-like,169.03,0.0169,591
+gene-LOC142974740,serine protease inhibitor 77Ba-like,147.63,0.0148,640
+gene-26-29-p,26-29-p,124.47,0.0124,724
+gene-serpin-3,serpin-3,123.95,0.0124,725
+gene-SPARC,SPARC,121.51,0.0122,739
+gene-LOC142979729,follistatin-A,119.26,0.0119,748
+gene-LOC142982556,uncharacterized LOC142982556,114.5,0.0115,777
+gene-LOC142982923,leech-derived tryptase inhibitor C-like,100.27,0.01,852
+gene-serpin-4,serpin-4,93.55,0.0094,889
+gene-LOC142980945,cathepsin L-like,76.64,0.0077,1025
+gene-LOC142973772,whey acidic protein-like,74.84,0.0075,1041
+gene-LOC142982830,waprin-Thr1,52.45,0.0052,1298
+gene-serpin-6,serpin-6,45.44,0.0045,1420
+gene-LOC142972828,zonadhesin,39.6,0.004,1569
+gene-LOC142979401,uncharacterized LOC142979401,36.55,0.0037,1658
+gene-serpin-7,serpin-7,35.49,0.0035,1695
+gene-LOC142972888,uncharacterized LOC142972888,31.06,0.0031,1842
+gene-LOC142976747,venom peptide CtAPI-like,27.16,0.0027,2044
+gene-LOC142982306,spondin-2,25.23,0.0025,2164
+gene-serpin-5,serpin-5,25.02,0.0025,2178
+gene-fat-spondin,fat-spondin,24.34,0.0024,2230
+gene-serpin-34,serpin-34,23.39,0.0023,2290
+gene-LOC142976363,zonadhesin-like,21.07,0.0021,2440
+gene-LOC142987437,thioester-containing protein 1,18.55,0.0019,2648
+gene-Kal1,Kal1,18.01,0.0018,2709
+gene-LOC142976031,uncharacterized LOC142976031,17.67,0.0018,2747
+gene-serpin-2,serpin-2,16.9,0.0017,2807
+gene-LOC142979427,serine protease inhibitor dipetalogastin-like,15.77,0.0016,2931
+gene-LOC142982701,uncharacterized LOC142982701,14.57,0.0015,3075
+gene-LOC142982803,serine protease inhibitor dipetalogastin,13.82,0.0014,3174
+gene-LOC142972877,antichymotrypsin-2,12.89,0.0013,3298
+gene-LOC142974583,uncharacterized LOC142974583,11.37,0.0011,3545
+gene-LOC142976075,uncharacterized LOC142976075,10.54,0.0011,3710
+gene-Oatp30B,Oatp30B,10.23,0.001,3771
+gene-LOC142986720,solute carrier organic anion transporter family member 4A1,9.63,0.001,3905
+gene-Cow,Cow,9.17,0.0009,4007
+gene-magu,magu,8.86,0.0009,4063
+gene-LOC142980579,cathepsin O,8.6,0.0009,4130
+gene-LOC142981253,papilin,7.28,0.0007,4496
+gene-LOC142987561,solute carrier organic anion transporter family member 74D,7.21,0.0007,4508
+gene-serpin-12,serpin-12,7.08,0.0007,4539
+gene-LOC142976219,uncharacterized LOC142976219,6.86,0.0007,4606
+gene-LOC142972830,serine protease inhibitor swm-1-like,6.5,0.0007,4720
+gene-Appl,Appl,6.39,0.0006,4753
+gene-LOC142979604,serine protease inhibitor dipetalogastin-like,6.28,0.0006,4783
+gene-Mcr,Mcr,5.8,0.0006,4947
+gene-serpin-14,serpin-14,5.3,0.0005,5158
+gene-LOC142976367,serine protease inhibitor swm-1,5.04,0.0005,5254
+gene-LOC142974767,cathepsin F-like,4.97,0.0005,5288
+gene-LOC142972880,antichymotrypsin-2-like,4.79,0.0005,5362
+gene-LOC142987118,uncharacterized LOC142987118,4.63,0.0005,5419
+gene-LOC142981232,uncharacterized LOC142981232,4.13,0.0004,5641
+gene-LOC142979468,von Willebrand factor-like,3.73,0.0004,5824
+gene-LOC142976368,venom serine protease inhibitor-like,3.58,0.0004,5908
+gene-cv-2,cv-2,3.42,0.0003,5999
+gene-LOC142979447,thrombin inhibitor rhodniin-like,3.25,0.0003,6099
+gene-LOC142976365,uncharacterized LOC142976365,2.89,0.0003,6346
+gene-LOC142984516,PI-stichotoxin-She2a-like,2.59,0.0003,6556
+gene-LOC142979828,uncharacterized LOC142979828,2.3,0.0002,6791
+gene-LOC142980561,cathepsin O-like,2.11,0.0002,6953
+gene-serpin-13,serpin-13,2.09,0.0002,6967
+gene-LOC142980083,uncharacterized LOC142980083,1.9,0.0002,7113
+gene-Reck,Reck,1.87,0.0002,7140
+gene-LOC142972882,alaserpin-like,1.85,0.0002,7160
+gene-nahoda,nahoda,1.82,0.0002,7191
+gene-LOC142983228,serine protease inhibitor 77Ba-like,1.64,0.0002,7375
+gene-LOC142974799,agrin,1.57,0.0002,7426
+gene-serpin-10,serpin-10,1.46,0.0001,7548
+gene-LOC142979888,antichymotrypsin-1-like,1.44,0.0001,7565
+gene-LOC142979209,thrombin inhibitor rhodniin-like,1.42,0.0001,7594
+gene-LOC142972885,alaserpin-like,1.31,0.0001,7710
+gene-LOC142974550,berghepain-1,1.26,0.0001,7765
+gene-LOC142987119,uncharacterized LOC142987119,1.25,0.0001,7767
+gene-LOC142972881,antichymotrypsin-2-like,1.14,0.0001,7904
+gene-LOC142974898,uncharacterized LOC142974898,1.1,0.0001,7949
+gene-LOC142975449,spondin-1,0.94,0.0001,8177
+gene-LOC142972829,SCO-spondin,0.93,0.0001,8207
+gene-LOC142980131,uncharacterized LOC142980131,0.9,0.0001,8233
+gene-LOC142976364,SCO-spondin-like,0.89,0.0001,8251
+gene-axo,axo,0.78,0.0001,8417
+gene-LOC142978717,uncharacterized LOC142978717,0.7,0.0001,8545
+gene-LOC142972884,alaserpin,0.69,0.0001,8565
+gene-Hml,Hml,0.64,0.0001,8657
+gene-LOC142981007,uncharacterized LOC142981007,0.63,0.0001,8665
+gene-LOC142979395,serine protease inhibitor dipetalogastin-like,0.62,0.0001,8681
+gene-LOC142983001,uncharacterized LOC142983001,0.62,0.0001,8684
+gene-LOC142972890,uncharacterized LOC142972890,0.62,0.0001,8689
+gene-LOC142972879,serine protease inhibitor 3/4,0.58,0.0001,8760
+gene-LOC142972892,antichymotrypsin-2-like,0.57,0.0001,8785
+gene-LOC142972891,antichymotrypsin-2-like,0.54,0.0001,8847
+gene-LOC142980573,cathepsin O-like,0.53,0.0001,8853
+gene-LOC142987123,cathepsin L-like,0.49,0.0,8931
+gene-LOC142987120,cathepsin L,0.48,0.0,8939
+gene-LOC142979446,thrombin inhibitor rhodniin-like,0.46,0.0,8996
+gene-LOC142978830,uncharacterized LOC142978830,0.46,0.0,8997
+gene-LOC142974567,uncharacterized LOC142974567,0.46,0.0,9008
+gene-LOC142972575,serine protease inhibitor 77Ba-like,0.45,0.0,9021
+gene-LOC142974702,uncharacterized LOC142974702,0.43,0.0,9072
+gene-Hasp,Hasp,0.41,0.0,9119
+gene-LOC142975311,spondin-1,0.4,0.0,9140
+gene-LOC142976612,amyloid-beta precursor protein-like,0.37,0.0,9233
+gene-LOC142987699,uncharacterized LOC142987699,0.34,0.0,9307
+gene-LOC142982871,cathepsin L-like peptidase,0.32,0.0,9372
+gene-LOC142974780,agrin,0.29,0.0,9458
+gene-LOC142984468,thyroglobulin,0.24,0.0,9614
+gene-LOC142972886,antichymotrypsin-2-like,0.23,0.0,9664
+gene-Catl-like,Catl-like,0.21,0.0,9748
+gene-LOC142972582,serine protease inhibitor 77Ba-like,0.21,0.0,9736
+gene-LOC142987750,ovalbumin-related protein X-like,0.19,0.0,9812
+gene-serpin-29,serpin-29,0.18,0.0,9892
+gene-LOC142974373,spondin-1,0.15,0.0,10011
+gene-LOC142976637,serine protease inhibitor dipetalogastin-like,0.14,0.0,10061
+gene-serpin-32,serpin-32,0.14,0.0,10059
+gene-LOC142976638,turripeptide Gsp9.3-like,0.14,0.0,10070
+gene-LOC142987697,cathepsin L-like,0.13,0.0,10111
+gene-LOC142977907,uncharacterized LOC142977907,0.13,0.0,10125
+gene-LOC142972887,alaserpin-like,0.13,0.0,10137
+gene-LOC142976588,C3 and PZP-like alpha-2-macroglobulin domain-containing protein 8,0.11,0.0,10273
+gene-LOC142982557,uncharacterized LOC142982557,0.07,0.0,10485
+gene-LOC142972893,antichymotrypsin-2-like,0.07,0.0,10512
+gene-LOC142986797,kunitz-type serine protease inhibitor A,0.06,0.0,10634
+gene-LOC142984006,cathepsin S,0.04,0.0,10720
+gene-LOC142983149,uncharacterized LOC142983149,0.04,0.0,10777
+gene-LOC142983150,uncharacterized LOC142983150,0.04,0.0,10777
+gene-LOC142978905,uncharacterized LOC142978905,0.02,0.0,10885
+gene-LOC142973323,antichymotrypsin-2,0.0,0.0,11014
+gene-LOC142972193,uncharacterized LOC142972193,0.0,0.0,11014
+gene-LOC142975482,uncharacterized LOC142975482,0.0,0.0,11014
+gene-LOC142974959,uncharacterized LOC142974959,0.0,0.0,11014
+gene-LOC142974769,uncharacterized LOC142974769,0.0,0.0,11014
+gene-LOC142974893,boophilin-H2,0.0,0.0,11014
+gene-LOC142974728,uncharacterized LOC142974728,0.0,0.0,11014
+gene-LOC142973837,uncharacterized LOC142973837,0.0,0.0,11014
+gene-LOC142974551,uncharacterized LOC142974551,0.0,0.0,11014
+gene-LOC142974703,uncharacterized LOC142974703,0.0,0.0,11014
+gene-LOC142974109,trypsin beta,0.0,0.0,11014
+gene-LOC142973249,antichymotrypsin-2-like,0.0,0.0,11014
+gene-LOC142976636,serine protease inhibitor dipetalogastin-like,0.0,0.0,11014
+gene-LOC142976757,kazal-type trypsin inhibitor-like,0.0,0.0,11014
+gene-LOC142977320,uncharacterized LOC142977320,0.0,0.0,11014
+gene-LOC142977330,uncharacterized LOC142977330,0.0,0.0,11014
+gene-LOC142977464,kunitz-type serine protease inhibitor homolog calcicludine-like,0.0,0.0,11014
+gene-LOC142979211,uncharacterized LOC142979211,0.0,0.0,11014
+gene-LOC142982771,cathepsin S-like,0.0,0.0,11014
+gene-LOC142982655,uncharacterized LOC142982655,0.0,0.0,11014
+gene-LOC142982654,uncharacterized LOC142982654,0.0,0.0,11014
+gene-LOC142981161,waprin-Thr1-like,0.0,0.0,11014
+gene-LOC142980712,uncharacterized LOC142980712,0.0,0.0,11014
+gene-LOC142979503,uncharacterized LOC142979503,0.0,0.0,11014
+gene-LOC142979520,uncharacterized LOC142979520,0.0,0.0,11014
+gene-LOC142980202,kunitz-type serine protease inhibitor B6-like,0.0,0.0,11014
+gene-LOC142979569,serine protease inhibitor swm-1-like,0.0,0.0,11014
+gene-LOC142979564,thrombin inhibitor rhodniin-like,0.0,0.0,11014
+gene-LOC142976693,inter-alpha-trypsin inhibitor-like,0.0,0.0,11014
+gene-LOC142978345,uncharacterized LOC142978345,0.0,0.0,11014
+gene-LOC142978503,trypsin inhibitor-like,0.0,0.0,11014
+gene-LOC142983139,iripin-3-like,0.0,0.0,11014
+gene-LOC142983147,uncharacterized LOC142983147,0.0,0.0,11014
+gene-LOC142983271,uncharacterized LOC142983271,0.0,0.0,11014
+gene-LOC142987082,uncharacterized LOC142987082,0.0,0.0,11014
+gene-LOC142986467,kunitz-type serine protease inhibitor A-like,0.0,0.0,11014
+gene-LOC142986620,kunitz-type serine protease inhibitor A,0.0,0.0,11014
+gene-LOC142983276,uncharacterized LOC142983276,0.0,0.0,11014
+gene-LOC142984445,trypsin inhibitor-like,0.0,0.0,11014
+gene-LOC142984410,trypsin inhibitor-like,0.0,0.0,11014
+gene-LOC142984595,uncharacterized LOC142984595,0.0,0.0,11014
+gene-LOC142984597,trypsin inhibitor-like,0.0,0.0,11014
+gene-LOC142982947,uncharacterized LOC142982947,0.0,0.0,11014
+gene-LOC142982893,thrombin inhibitor rhodniin-like,0.0,0.0,11014
+gene-LOC142982852,uncharacterized LOC142982852,0.0,0.0,11014
+gene-LOC142982853,uncharacterized LOC142982853,0.0,0.0,11014
+gene-LOC142982841,uncharacterized LOC142982841,0.0,0.0,11014
+gene-LOC142987821,uncharacterized LOC142987821,0.0,0.0,11014
+gene-LOC142987698,uncharacterized LOC142987698,0.0,0.0,11014
+gene-serpin-33,serpin-33,0.0,0.0,11014

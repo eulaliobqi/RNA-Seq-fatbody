@@ -1,0 +1,213 @@
+Geneid,nome_refseq,TPM_corpo_gorduroso,TPM_medio_intestino,TPM_max_intestino,razao,acima_de_todas_IM
+gene-LOC142979297,basic juvenile hormone-suppressible protein 2,31899.69,208.03,1945.93,153.3,True
+gene-LOC142979283,basic juvenile hormone-suppressible protein 2,25528.26,183.44,1655.77,139.2,True
+gene-LOC142987163,uncharacterized LOC142987163,18816.91,57.76,194.32,325.8,True
+gene-eEF1alpha1,eEF1alpha1 (símbolo da anotação),13663.39,2780.43,9146.74,4.9,True
+gene-CPR21,CPR21 (símbolo da anotação),12369.53,0.08,0.38,154619.1,True
+gene-LOC142977501,alpha-crystallin A chain,8862.02,164.72,1092.31,53.8,True
+gene-LOC142972296,troponin C,8724.01,430.87,1107.79,20.2,True
+gene-LOC142977614,uncharacterized LOC142977614,8262.45,15.48,66.81,533.8,True
+gene-RpS3A,RpS3A (símbolo da anotação),7845.36,1668.89,2415.62,4.7,True
+gene-Tua1,Tua1 (símbolo da anotação),7529.12,1097.77,4147.13,6.9,True
+gene-RpL23,RpL23 (símbolo da anotação),6949.69,3859.45,6443.14,1.8,True
+gene-RpL7A,RpL7A (símbolo da anotação),6268.98,1522.0,2691.57,4.1,True
+gene-CPR1,CPR1 (símbolo da anotação),6197.71,0.78,3.13,7945.8,True
+gene-Hexo1,Hexo1 (símbolo da anotação),6147.26,80.55,259.86,76.3,True
+gene-LOC142981833,uncharacterized LOC142981833,6120.22,0.01,0.13,612022.0,True
+gene-RpS25,RpS25 (símbolo da anotação),5861.31,2170.77,2900.28,2.7,True
+gene-RpL27A,RpL27A (símbolo da anotação),5765.63,2722.31,4372.8,2.1,True
+gene-RpL19,RpL19 (símbolo da anotação),5637.15,2365.67,3968.04,2.4,True
+gene-RpS6,RpS6 (símbolo da anotação),5509.27,1531.81,2708.09,3.6,True
+gene-RpS7,RpS7 (símbolo da anotação),5490.22,2136.09,3459.68,2.6,True
+gene-RpL31,RpL31 (símbolo da anotação),5356.77,2489.31,3919.76,2.2,True
+gene-RpL27,RpL27 (símbolo da anotação),5193.02,2905.91,4729.36,1.8,True
+gene-RpL5,RpL5 (símbolo da anotação),5088.94,1380.12,2191.25,3.7,True
+gene-LOC142979909,protein lethal(2)essential for life,4958.54,330.41,1512.45,15.0,True
+gene-RpS9,RpS9 (símbolo da anotação),4954.4,2120.75,3408.26,2.3,True
+gene-RpS15,RpS15 (símbolo da anotação),4950.77,2329.16,4272.71,2.1,True
+gene-RpS4,RpS4 (símbolo da anotação),4928.8,1485.65,2109.77,3.3,True
+gene-RpS27A,RpS27A (símbolo da anotação),4900.83,2192.62,3671.85,2.2,True
+gene-RpL6,RpL6 (símbolo da anotação),4881.34,1118.33,3088.06,4.4,True
+gene-RpLP0,RpLP0 (símbolo da anotação),4860.81,649.21,1950.78,7.5,True
+gene-LOC142980298,allergen Tha p 1-like,4812.43,0.19,2.24,25328.6,True
+gene-RpS8,RpS8 (símbolo da anotação),4798.33,1895.66,3043.72,2.5,True
+gene-RpL3,RpL3 (símbolo da anotação),4743.5,921.59,1936.67,5.1,True
+gene-RpL11,RpL11 (símbolo da anotação),4719.51,1543.4,2556.73,3.1,True
+gene-Cypa,Cypa (símbolo da anotação),4708.61,1414.5,2340.84,3.3,True
+gene-LOC142977059,uncharacterized LOC142977059,4684.22,87.25,481.48,53.7,True
+gene-RpL18,RpL18 (símbolo da anotação),4656.3,1436.09,2891.47,3.2,True
+gene-RpL21,RpL21 (símbolo da anotação),4611.68,2027.79,4133.27,2.3,True
+gene-RpS16,RpS16 (símbolo da anotação),4586.82,1801.67,3029.93,2.5,True
+gene-RpL10Ab,RpL10Ab (símbolo da anotação),4513.04,1160.82,2410.21,3.9,True
+gene-Ant,Ant (símbolo da anotação),4470.77,1274.49,2735.72,3.5,True
+gene-RpL4,RpL4 (símbolo da anotação),4456.33,892.83,2106.23,5.0,True
+gene-RpL7,RpL7 (símbolo da anotação),4444.95,1551.5,2681.77,2.9,True
+gene-RpL18A,RpL18A (símbolo da anotação),4441.09,972.58,2735.7,4.6,True
+gene-RpL13A,RpL13A (símbolo da anotação),4394.05,2032.67,3485.61,2.2,True
+gene-LOC142981513,apolipophorin-3,4360.34,78.32,425.31,55.7,True
+gene-RpL8,RpL8 (símbolo da anotação),4286.19,1299.09,1979.76,3.3,True
+gene-RpS2,RpS2 (símbolo da anotação),4273.55,1190.46,1865.33,3.6,True
+gene-RpS3,RpS3 (símbolo da anotação),4249.25,1637.12,2725.59,2.6,True
+gene-LOC142980294,ejaculatory bulb-specific protein 3-like,4221.38,0.42,3.41,10050.9,True
+gene-RpL17,RpL17 (símbolo da anotação),4145.27,1446.38,2923.58,2.9,True
+gene-RpL28,RpL28 (símbolo da anotação),4058.84,2280.28,3484.97,1.8,True
+gene-RpL12,RpL12 (símbolo da anotação),3865.26,1626.13,2567.71,2.4,True
+gene-RpL35A,RpL35A (símbolo da anotação),3849.49,1997.63,3524.01,1.9,True
+gene-RpS5,RpS5 (símbolo da anotação),3775.36,1590.89,2386.21,2.4,True
+gene-RpL9,RpL9 (símbolo da anotação),3762.12,2185.3,3667.91,1.7,True
+gene-RpS13,RpS13 (símbolo da anotação),3685.4,1511.63,2371.3,2.4,True
+gene-RpS11,RpS11 (símbolo da anotação),3668.06,1922.28,3543.72,1.9,True
+gene-RpS14,RpS14 (símbolo da anotação),3610.66,1360.93,2158.02,2.7,True
+gene-RpL34,RpL34 (símbolo da anotação),3591.27,2105.34,3469.79,1.7,True
+gene-Rack1,Rack1 (símbolo da anotação),3566.47,800.77,1697.17,4.5,True
+gene-RpS20,RpS20 (símbolo da anotação),3514.98,1465.91,2435.17,2.4,True
+gene-LOC142976192,basic juvenile hormone-suppressible protein 1,3514.39,98.76,1109.19,35.6,True
+gene-RpL36,RpL36 (símbolo da anotação),3480.92,1272.21,2956.19,2.7,True
+gene-LOC142982024,chitinase A-like,3400.03,5.61,17.16,606.1,True
+gene-eEF1beta,eEF1beta (símbolo da anotação),3332.97,1089.23,1577.95,3.1,True
+gene-RpL23A,RpL23A (símbolo da anotação),3327.03,871.57,1678.82,3.8,True
+gene-eEF2,eEF2 (símbolo da anotação),3308.46,894.7,2439.46,3.7,True
+gene-awd,awd (símbolo da anotação),3263.18,1435.92,2016.98,2.3,True
+gene-LOC142976989,uncharacterized LOC142976989,3227.34,0.69,5.35,4677.3,True
+gene-sta,sta (símbolo da anotação),3074.44,410.61,1136.19,7.5,True
+gene-LOC142972918,uncharacterized LOC142972918,3057.94,72.94,193.59,41.9,True
+gene-RpL15,RpL15 (símbolo da anotação),3049.12,963.91,1645.96,3.2,True
+gene-LOC142981600,uncharacterized LOC142981600,2851.48,0.0,0.0,,True
+gene-Mlc1,Mlc1 (símbolo da anotação),2793.77,371.04,1831.2,7.5,True
+gene-eEF1gamma,eEF1gamma (símbolo da anotação),2657.67,567.65,988.55,4.7,True
+gene-eIF4A,eIF4A (símbolo da anotação),2645.52,910.55,1432.32,2.9,True
+gene-RpS12,RpS12 (símbolo da anotação),2566.15,1244.6,2112.61,2.1,True
+gene-LOC142982507,tubulin beta-1 chain,2546.29,201.6,771.08,12.6,True
+gene-Prosbeta7,Prosbeta7 (símbolo da anotação),2519.99,210.46,546.04,12.0,True
+gene-Prosalpha2,Prosalpha2 (símbolo da anotação),2306.3,194.11,542.76,11.9,True
+gene-Prosbeta5,Prosbeta5 (símbolo da anotação),2188.77,168.57,436.91,13.0,True
+gene-LOC142979323,basic juvenile hormone-suppressible protein 2,2165.92,166.69,1682.99,13.0,True
+gene-LOC142977489,uncharacterized LOC142977489,2134.64,39.19,231.05,54.5,True
+gene-LOC142977148,proteasome subunit beta type-2,2115.6,344.47,582.01,6.1,True
+gene-eEF5,eEF5 (símbolo da anotação),2055.16,1085.97,1920.6,1.9,True
+gene-yps,yps (símbolo da anotação),2049.46,722.51,1301.29,2.8,True
+gene-ATPsynC,ATPsynC (símbolo da anotação),2045.73,510.99,1333.47,4.0,True
+gene-LOC142985400,uncharacterized LOC142985400,2034.61,0.05,0.32,40692.2,True
+gene-eIF1,eIF1 (símbolo da anotação),2029.82,964.38,1658.88,2.1,True
+gene-LOC142977869,troponin C,1951.03,0.35,0.85,5574.4,True
+gene-LOC142973802,uncharacterized LOC142973802,1928.37,2.07,12.76,931.6,True
+gene-Prosbeta3,Prosbeta3 (símbolo da anotação),1888.45,286.49,481.89,6.6,True
+gene-Prosalpha4,Prosalpha4 (símbolo da anotação),1882.48,311.79,451.29,6.0,True
+gene-Rpn11,Rpn11 (símbolo da anotação),1858.69,221.79,447.11,8.4,True
+gene-LOC142980378,uncharacterized LOC142980378,1857.17,0.0,0.0,,True
+gene-Prosalpha3,Prosalpha3 (símbolo da anotação),1836.4,206.99,292.82,8.9,True
+gene-Rpn6,Rpn6 (símbolo da anotação),1822.58,241.62,665.62,7.5,True
+gene-LOC142973709,uncharacterized LOC142973709,1776.66,26.91,113.07,66.0,True
+gene-Crt,Crt (símbolo da anotação),1713.32,106.82,266.17,16.0,True
+gene-chic,chic (símbolo da anotação),1695.19,962.5,1509.74,1.8,True
+gene-Prosbeta6,Prosbeta6 (símbolo da anotação),1688.48,246.29,364.04,6.9,True
+gene-Prosalpha7,Prosalpha7 (símbolo da anotação),1627.5,190.31,303.3,8.6,True
+gene-Sclp,Sclp (símbolo da anotação),1624.7,84.24,581.42,19.3,True
+gene-LOC142981259,uncharacterized LOC142981259,1591.95,0.0,0.0,,True
+gene-Pabp,Pabp (símbolo da anotação),1590.65,437.38,869.71,3.6,True
+gene-Rpt2,Rpt2 (símbolo da anotação),1585.62,246.98,661.42,6.4,True
+gene-Y-b,Y-b (símbolo da anotação),1580.81,61.48,326.96,25.7,True
+gene-Prosbeta2,Prosbeta2 (símbolo da anotação),1565.64,218.83,330.51,7.2,True
+gene-LOC142974688,actin-5C,1557.83,71.62,239.51,21.8,True
+gene-Ppib,Ppib (símbolo da anotação),1552.64,964.55,1445.2,1.6,True
+gene-Pomp,Pomp (símbolo da anotação),1538.69,226.85,372.14,6.8,True
+gene-Rpt5,Rpt5 (símbolo da anotação),1532.37,200.29,474.27,7.7,True
+gene-Fib-l,Fib-l (símbolo da anotação),1512.44,1.81,6.0,835.6,True
+gene-blw,blw (símbolo da anotação),1509.42,268.21,794.78,5.6,True
+gene-Rpn7,Rpn7 (símbolo da anotação),1490.13,189.87,404.24,7.8,True
+gene-Txl,Txl (símbolo da anotação),1445.28,201.86,546.21,7.2,True
+gene-CSP7,CSP7 (símbolo da anotação),1421.85,54.31,221.63,26.2,True
+gene-Rpt6,Rpt6 (símbolo da anotação),1404.23,178.21,408.34,7.9,True
+gene-LOC142972495,uncharacterized LOC142972495,1371.42,8.44,63.08,162.5,True
+gene-LOC142984531,protein obstructor-E,1367.3,4.53,19.45,301.8,True
+gene-LOC142980542,uncharacterized LOC142980542,1349.81,0.0,0.0,,True
+gene-LOC142976188,basic juvenile hormone-suppressible protein 1,1329.26,35.72,397.32,37.2,True
+gene-Rpn9,Rpn9 (símbolo da anotação),1315.1,95.06,252.87,13.8,True
+gene-Atpsyn-beta,Atpsyn-beta (símbolo da anotação),1313.41,215.46,563.55,6.1,True
+gene-LOC142972394,uncharacterized LOC142972394,1308.32,16.01,70.21,81.7,True
+gene-Prosbeta1,Prosbeta1 (símbolo da anotação),1299.13,185.06,306.54,7.0,True
+gene-CNBP,CNBP (símbolo da anotação),1292.58,533.64,1069.78,2.4,True
+gene-Rpt4,Rpt4 (símbolo da anotação),1289.47,168.29,439.65,7.7,True
+gene-Rpt3,Rpt3 (símbolo da anotação),1287.85,157.42,338.54,8.2,True
+gene-CatD,CatD (símbolo da anotação),1268.33,179.29,803.58,7.1,True
+gene-Prm,Prm (símbolo da anotação),1263.46,86.09,486.04,14.7,True
+gene-LOC142975902,general odorant-binding protein 68,1244.82,15.44,58.72,80.6,True
+gene-Rpt1,Rpt1 (símbolo da anotação),1239.84,117.41,315.86,10.6,True
+gene-Prp5,Prp5 (símbolo da anotação),1232.46,32.38,87.26,38.1,True
+gene-LOC142987604,"ornithine aminotransferase, mitochondrial",1206.69,10.4,110.69,116.0,True
+gene-sqd,sqd (símbolo da anotação),1194.95,238.44,621.29,5.0,True
+gene-LOC142978566,proteasome subunit alpha type-6,1190.87,144.09,281.53,8.3,True
+gene-Rpn10,Rpn10 (símbolo da anotação),1187.53,232.12,472.32,5.1,True
+gene-Rad23,Rad23 (símbolo da anotação),1183.41,183.62,330.29,6.4,True
+gene-LOC142985423,venom protease,1183.06,3.73,30.38,317.2,True
+gene-CP8,CP8 (símbolo da anotação),1172.0,76.71,594.26,15.3,True
+gene-Roc1a,Roc1a (símbolo da anotação),1162.93,580.22,1015.6,2.0,True
+gene-Rpn12,Rpn12 (símbolo da anotação),1124.85,199.88,380.63,5.6,True
+gene-LOC142983022,phenoloxidase-activating enzyme-like,1070.44,4.76,28.52,224.9,True
+gene-TER94,TER94 (símbolo da anotação),1069.36,146.31,414.74,7.3,True
+gene-LOC142983063,"ATP synthase subunit gamma, mitochondrial",1039.3,231.84,445.63,4.5,True
+gene-LOC142984570,uncharacterized LOC142984570,1029.01,216.03,436.03,4.8,True
+gene-LOC142982613,stress-associated endoplasmic reticulum protein 2,1024.76,461.63,966.31,2.2,True
+gene-LOC142982924,leech-derived tryptase inhibitor C-like,1019.81,1.36,8.44,749.9,True
+gene-14-3-3zeta,14-3-3zeta (símbolo da anotação),1012.87,606.21,859.99,1.7,True
+gene-LOC142983850,protein lethal(2)essential for life-like,992.69,22.74,68.1,43.7,True
+gene-CPG21,CPG21 (símbolo da anotação),986.62,0.2,2.11,4933.1,True
+gene-LOC142982770,"cytochrome c oxidase subunit 5B, mitochondrial",985.61,579.53,822.52,1.7,True
+gene-LOC142982570,"cytochrome c oxidase subunit 4 isoform 1, mitochondrial",981.04,317.66,728.28,3.1,True
+gene-LOC142977580,high mobility group protein D,978.78,323.42,967.81,3.0,True
+gene-Rpn2,Rpn2 (símbolo da anotação),976.93,98.27,265.2,9.9,True
+gene-kra,kra (símbolo da anotação),961.64,202.01,378.05,4.8,True
+gene-LOC142984620,"cytochrome c oxidase subunit 7C, mitochondrial-like",961.14,231.59,642.8,4.2,True
+gene-bic,bic (símbolo da anotação),958.0,223.11,472.99,4.3,True
+gene-Prosalpha6,Prosalpha6 (símbolo da anotação),957.57,79.34,148.9,12.1,True
+gene-LOC142973169,facilitated trehalose transporter Tret1,954.91,186.26,353.29,5.1,True
+gene-SERCA,SERCA (símbolo da anotação),953.08,51.86,271.34,18.4,True
+gene-Rpn3,Rpn3 (símbolo da anotação),949.42,144.01,299.14,6.6,True
+gene-Time,Time (símbolo da anotação),934.2,42.9,72.54,21.8,True
+gene-Nacalpha,Nacalpha (símbolo da anotação),931.06,283.55,405.24,3.3,True
+gene-ERp57,ERp57 (símbolo da anotação),916.24,81.04,194.22,11.3,True
+gene-Rpn1,Rpn1 (símbolo da anotação),898.73,68.97,191.0,13.0,True
+gene-Sap-r,Sap-r (símbolo da anotação),869.73,120.88,442.56,7.2,True
+gene-LOC142972827,inducible metalloproteinase inhibitor protein,860.46,7.15,23.14,120.3,True
+gene-Rpn13,Rpn13 (símbolo da anotação),859.21,122.17,278.02,7.0,True
+gene-Hsp83,Hsp83 (símbolo da anotação),859.18,233.74,841.92,3.7,True
+gene-COX7B,COX7B (símbolo da anotação),846.25,324.38,652.92,2.6,True
+gene-Rsf1,Rsf1 (símbolo da anotação),834.15,314.02,529.35,2.7,True
+gene-VIG,VIG (símbolo da anotação),820.66,173.79,397.2,4.7,True
+gene-LOC142986091,uncharacterized LOC142986091,819.9,36.46,136.9,22.5,True
+gene-apolpp,apolpp (símbolo da anotação),815.38,5.39,41.19,151.3,True
+gene-Tub1,Tub1 (símbolo da anotação),800.92,97.76,555.33,8.2,True
+gene-LOC142987707,uncharacterized LOC142987707,759.92,0.04,0.29,18998.0,True
+gene-Hsc70-3,Hsc70-3 (símbolo da anotação),750.82,82.74,377.89,9.1,True
+gene-eff,eff (símbolo da anotação),750.41,264.03,636.91,2.8,True
+gene-LOC142981823,"glucose dehydrogenase [FAD, quinone]-like",732.81,0.29,1.51,2526.9,True
+gene-Oscillin,Oscillin (símbolo da anotação),721.79,54.58,217.78,13.2,True
+gene-LOC142978537,ATP-dependent RNA helicase p62,712.43,205.63,350.67,3.5,True
+gene-CTL10,CTL10 (símbolo da anotação),709.84,6.44,18.95,110.2,True
+gene-LOC142974453,muscle LIM protein 1,703.06,121.89,589.41,5.8,True
+gene-LOC142980305,uncharacterized LOC142980305,681.86,2.07,12.76,329.4,True
+gene-Sem1,Sem1 (símbolo da anotação),681.6,131.74,224.26,5.2,True
+gene-DppIII,DppIII (símbolo da anotação),673.83,34.25,67.45,19.7,True
+gene-Uch,Uch (símbolo da anotação),668.93,130.0,236.65,5.1,True
+gene-tn,tn (símbolo da anotação),658.55,8.81,50.09,74.8,True
+gene-LOC142976213,circadian clock-controlled protein daywake,649.84,0.13,1.16,4998.8,True
+gene-LOC142985014,"phosphate carrier protein, mitochondrial",645.8,219.23,432.21,2.9,True
+gene-Prosalpha5,Prosalpha5 (símbolo da anotação),603.69,76.41,102.81,7.9,True
+gene-LOC142972513,uncharacterized LOC142972513,597.96,7.13,35.23,83.9,True
+gene-LOC142979463,lysozyme,597.34,16.59,69.8,36.0,True
+gene-UQCR-C1,UQCR-C1 (símbolo da anotação),593.93,181.81,353.97,3.3,True
+gene-LOC142980935,uncharacterized LOC142980935,591.67,37.25,244.87,15.9,True
+gene-14-3-3epsilon,14-3-3epsilon (símbolo da anotação),590.94,166.21,438.95,3.6,True
+gene-LOC142987680,"cytochrome b-c1 complex subunit Rieske, mitochondrial",584.22,196.45,413.67,3.0,True
+gene-LOC142973663,"ATP synthase subunit beta, mitochondrial",577.8,117.32,287.75,4.9,True
+gene-LOC142973657,venom allergen 5,564.38,11.28,68.92,50.0,True
+gene-Rpn8,Rpn8 (símbolo da anotação),560.61,195.07,347.67,2.9,True
+gene-LOC142984540,protein obstructor-E,559.94,0.04,0.32,13998.5,True
+gene-Cht5,Cht5 (símbolo da anotação),556.58,0.38,1.64,1464.7,True
+gene-Rpn5,Rpn5 (símbolo da anotação),554.89,65.32,118.39,8.5,True
+gene-LOC142985248,phenoloxidase-activating factor 2,553.78,15.7,68.72,35.3,True
+gene-LOC142982791,C-type lectin domain-containing protein 161-like,552.55,0.06,0.41,9209.2,True
+gene-Tm1,Tm1 (símbolo da anotação),533.62,213.95,514.09,2.5,True
+gene-LOC142976533,luciferin 4-monooxygenase,523.47,0.78,6.8,671.1,True
+gene-AnnIX,AnnIX (símbolo da anotação),503.59,162.34,299.72,3.1,True
+gene-LOC142972403,uncharacterized LOC142972403,502.16,51.57,200.14,9.7,True

@@ -1,0 +1,35 @@
+Geneid,nome_refseq,TPM,pct_da_biblioteca,posicao_no_ranking
+gene-Bcp,Bcp,1039.84,0.104,195
+gene-LOC142974958,cysteine proteinase-like,169.8,0.017,588
+gene-26-29-p,26-29-p,124.47,0.0124,724
+gene-LOC142980945,cathepsin L-like,76.64,0.0077,1025
+gene-LOC142974583,uncharacterized LOC142974583,11.37,0.0011,3545
+gene-LOC142980579,cathepsin O,8.6,0.0009,4130
+gene-LOC142974767,cathepsin F-like,4.97,0.0005,5288
+gene-LOC142987118,uncharacterized LOC142987118,4.63,0.0005,5419
+gene-LOC142980561,cathepsin O-like,2.11,0.0002,6953
+gene-LOC142974550,berghepain-1,1.26,0.0001,7765
+gene-LOC142987119,uncharacterized LOC142987119,1.25,0.0001,7767
+gene-LOC142974898,uncharacterized LOC142974898,1.1,0.0001,7949
+gene-LOC142978717,uncharacterized LOC142978717,0.7,0.0001,8545
+gene-LOC142981007,uncharacterized LOC142981007,0.63,0.0001,8665
+gene-LOC142980573,cathepsin O-like,0.53,0.0001,8853
+gene-LOC142987123,cathepsin L-like,0.49,0.0,8931
+gene-LOC142987120,cathepsin L,0.48,0.0,8939
+gene-LOC142974567,uncharacterized LOC142974567,0.46,0.0,9008
+gene-LOC142978830,uncharacterized LOC142978830,0.46,0.0,8997
+gene-LOC142974702,uncharacterized LOC142974702,0.43,0.0,9072
+gene-LOC142987699,uncharacterized LOC142987699,0.34,0.0,9307
+gene-LOC142982871,cathepsin L-like peptidase,0.32,0.0,9372
+gene-Catl-like,Catl-like,0.21,0.0,9748
+gene-LOC142987697,cathepsin L-like,0.13,0.0,10111
+gene-LOC142984006,cathepsin S,0.04,0.0,10720
+gene-LOC142983149,uncharacterized LOC142983149,0.04,0.0,10777
+gene-LOC142983150,uncharacterized LOC142983150,0.04,0.0,10777
+gene-LOC142974959,uncharacterized LOC142974959,0.0,0.0,11014
+gene-LOC142974703,uncharacterized LOC142974703,0.0,0.0,11014
+gene-LOC142974728,uncharacterized LOC142974728,0.0,0.0,11014
+gene-LOC142974551,uncharacterized LOC142974551,0.0,0.0,11014
+gene-LOC142974769,uncharacterized LOC142974769,0.0,0.0,11014
+gene-LOC142982771,cathepsin S-like,0.0,0.0,11014
+gene-LOC142987698,uncharacterized LOC142987698,0.0,0.0,11014

@@ -1,0 +1,2 @@
+a133dc776a704cc5360bc18c7be455b8 *ID-18_1.fastq.gz
+bba7e8e65a512ac2c35f7e9cc5c9975f *ID-18_2.fastq.gz

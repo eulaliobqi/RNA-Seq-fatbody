@@ -1,0 +1,10 @@
+{
+ "n_pares": 45,
+ "n_utilizaveis": 5,
+ "criterio": "dS < 1 e erro padrao de dS menor que a estimativa",
+ "omega_mediano": 0.0746,
+ "omega_min": 0.0226,
+ "omega_max": 0.1475,
+ "todos_abaixo_de_1": true,
+ "metodo": "Yang & Nielsen (2000), yn00 do PAML"
+}

@@ -1,0 +1,14 @@
+{
+ "genes_anotados": 15773,
+ "detectados": 11013,
+ "TPM_maior_1": 8104,
+ "TPM_maior_5": 5275,
+ "genes_50pct": 88,
+ "genes_90pct": 943,
+ "top10_pct": 14.35,
+ "top50_pct": 35.52,
+ "top100_pct": 53.85,
+ "gini": 0.9514,
+ "shannon_H": 6.409,
+ "genes_efetivos": 607
+}

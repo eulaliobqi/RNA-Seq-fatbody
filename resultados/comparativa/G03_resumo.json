@@ -1,0 +1,6 @@
+{
+ "n_especies": 4,
+ "n_boot": 2000,
+ "unidade_de_replicacao": "gene (ortologos 1:1), nao animal",
+ "sem_expressao_diferencial": true
+}

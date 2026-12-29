@@ -1,0 +1,28 @@
+# dependencias
+node_modules/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# TIFF de submissao: ~100 MB no total, regeneraveis com
+#   python codigo/24_figuras_CG_en.py  e  codigo/22_figuras_manuscrito_en.py
+*.tif
+
+# ontologia GO: download publico de 32 MB, ver README secao 6
+dados/go-basic.obo
+
+# sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+*~
+
+# -------------------------------------------------------------------------
+# Texto do manuscrito: retido ate a aceitacao na revista (decisao do autor,
+# 29/12/2026). O repositorio e publico e o artigo ainda nao foi submetido.
+# Entra num commit posterior. Ver README, secao "O que ainda nao esta aqui".
+manuscrito/
+abstract.md
+artigo.md
+artigo_v1_13dez.md.bak

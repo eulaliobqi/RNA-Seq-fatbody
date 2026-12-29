@@ -1,0 +1,19 @@
+especie,run,corpo_gorduroso,titulo,atributos
+Bombyx mori,SRR42336309,False,RNA_seq of silkworm,isolate=not applicable44; isolation_source=not applicable; tissue=fat
+Bombyx mori,SRR42336307,False,RNA_seq of silkworm,isolate=not applicable46; isolation_source=not applicable; tissue=fat
+Bombyx mori,SRR42336306,False,RNA_seq of silkworm,isolate=not applicable47; isolation_source=not applicable; tissue=fat
+Spodoptera frugiperda,SRR30666207,True,RNA-seq of Spodoptera frugiperda: larva,isolation_source=corn field; tissue=fat body
+Spodoptera frugiperda,SRR30666206,True,RNA-seq of Spodoptera frugiperda: larva,isolation_source=corn field; tissue=fat body
+Spodoptera frugiperda,SRR30666205,True,RNA-seq of Spodoptera frugiperda: larva,isolation_source=corn field; tissue=fat body
+Spodoptera exigua,SRR24860374,True,"GSM7465506: S. exigua, fat body, control, rep2 [22044R-01-11_S81]; Spodoptera exigua; RNA-",source_name=fat body; tissue=fat body; treatment=EtOH
+Spodoptera exigua,SRR24860373,True,"GSM7465507: S. exigua, fat body, control, rep3 [22044R-01-12_S82]; Spodoptera exigua; RNA-",source_name=fat body; tissue=fat body; treatment=EtOH
+Spodoptera exigua,SRR24860372,True,"GSM7465508: S. exigua, fat body, SFN, rep1 [22044R-01-13_S83]; Spodoptera exigua; RNA-Seq",source_name=fat body; tissue=fat body; treatment=SFN
+Helicoverpa armigera,SRR36907092,False,Cotton bollworm midgut xanthotoxin-treated replicate 4,isolate=not applicable; isolation_source=not collected; tissue=midgut; treatment=xanthotoxin; dev_stage=5th in
+Helicoverpa armigera,SRR36907091,True,Cotton bollworm fat body control replicate 4,isolate=not applicable; isolation_source=not collected; tissue=fat body; treatment=control; dev_stage=5th inst
+Helicoverpa armigera,SRR36907090,False,Cotton bollworm midgut control replicate 1,isolate=not applicable; isolation_source=not collected; tissue=midgut; treatment=control; dev_stage=5th instar
+Trichoplusia ni,SRR24860363,True,"GSM7465517: T. ni, fat body, SFN, rep1 [22044R-01-04_S74]; Trichoplusia ni; RNA-Seq",source_name=fat body; tissue=fat body; treatment=SFN
+Trichoplusia ni,SRR24860362,True,"GSM7465518: T. ni, fat body, SFN, rep2 [22044R-01-05_S75]; Trichoplusia ni; RNA-Seq",source_name=fat body; tissue=fat body; treatment=SFN
+Trichoplusia ni,SRR24860361,True,"GSM7465519: T. ni, fat body, SFN, rep3 [22044R-01-06_S76]; Trichoplusia ni; RNA-Seq",source_name=fat body; tissue=fat body; treatment=SFN
+Manduca sexta,SRR38842526,False,"RNA-seq of Manduca sexta Midgut: mixed bacterial immune elicitor, 24 h post injection, rep","isolate=not applicable; isolation_source=not applicable; tissue=Midgut; age=day-2, fifth instar larvae; treatm"
+Manduca sexta,SRR38842525,False,"RNA-seq of Manduca sexta Midgut: mixed bacterial immune elicitor, 24 h post injection, rep","isolate=not applicable; isolation_source=not applicable; tissue=Midgut; age=day-2, fifth instar larvae; treatm"
+Manduca sexta,SRR38842524,False,"RNA-seq of Manduca sexta Midgut: mixed bacterial immune elicitor, 24 h post injection, rep","isolate=not applicable; isolation_source=not applicable; tissue=Midgut; age=day-2, fifth instar larvae; treatm"

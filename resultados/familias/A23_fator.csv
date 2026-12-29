@@ -1,0 +1,6 @@
+Geneid,nome_refseq,TPM_medio_intestino,TPM_corpo_gorduroso,ID-1,ID-2,ID-3,ID-5,ID-7,ID-8,ID-9,ID-10,ID-12,ID-14,ID-15,ID-16,razao
+gene-Gata-beta,Gata-beta (símbolo da anotação),3.99,24.49,4.72,6.53,9.47,6.91,7.7,6.98,0.77,1.15,0.8,0.99,0.75,1.14,6.1
+gene-LOC142983062,GATA zinc finger domain-containing protein 1,11.36,15.54,9.62,8.58,12.01,12.83,11.18,7.72,14.38,12.68,13.53,11.88,11.21,10.64,1.4
+gene-GATAd,GATAd (símbolo da anotação),1.2,10.11,1.46,1.11,3.64,1.42,4.48,0.7,0.57,0.12,0.13,0.37,0.28,0.14,8.4
+gene-LOC142978875,transcription factor GATA-3,1.29,7.29,0.17,2.29,1.11,1.5,1.56,7.25,0.54,0.25,0.27,0.13,0.21,0.16,5.7
+gene-GatA,GatA (símbolo da anotação),1.54,2.05,1.39,0.26,0.92,1.98,0.29,0.71,1.67,1.1,2.48,0.66,4.79,2.25,1.3

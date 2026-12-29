@@ -1,0 +1,8 @@
+familia,n_genes,TPM_corpo_gorduroso,pct_do_transcriptoma,TPM_medio_intestino,razao_CG_sobre_IM
+hormônio juvenil: receptor Met/Gce e Kr-h1,40,247.72,0.0248,691.21,0.4
+ecdisona: receptor e resposta,7,230.76,0.0231,133.7,1.7
+transportadores de aminoácido,40,208.56,0.0209,342.83,0.6
+"insulina: receptor, PI3K, Akt, foxo",6,127.84,0.0128,68.06,1.9
+tradução: S6k e 4E-BP (Thor),5,116.41,0.0116,61.96,1.9
+fatores GATA,4,48.1,0.0048,17.83,2.7
+"TOR e complexo (raptor, rictor, Rheb)",5,19.18,0.0019,14.81,1.3

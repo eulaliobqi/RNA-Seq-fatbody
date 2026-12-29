@@ -1,0 +1,8 @@
+familia,n_genes,TPM_corpo_gorduroso,pct_do_transcriptoma,TPM_medio_intestino,razao_CG_sobre_IM
+serino-protease tipo tripsina (PF00089),320,7271.9,0.7272,115178.58,0.1
+peptidase C1 (catepsina tipo papaina),25,1719.97,0.172,1359.64,1.3
+serino-protease com dominio CLIP,15,1633.22,0.1633,19.48,83.8
+peptidase A1 (aspartica),2,1268.57,0.1269,179.69,7.1
+carboxipeptidase (M14),40,876.05,0.0876,3352.57,0.3
+aminopeptidase N (M1),22,352.72,0.0353,7741.55,0.0
+peptidase M13 / neprilisina,5,343.82,0.0344,3.33,103.3

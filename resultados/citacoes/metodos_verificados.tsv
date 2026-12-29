@@ -1,0 +1,10 @@
+ferramenta	citacao	periodico	volume_pagina	doi_ou_pmid	verificado_em
+KofamScan/KofamKOALA	Aramaki T, Blanc-Mathieu R, Endo H, Ohkubo K, Kanehisa M, Goto S, Ogata H (2020)	Bioinformatics	36(7):2251-2252	10.1093/bioinformatics/btz859	2026-12-28 Crossref
+ModelFinder	Kalyaanamoorthy S, Minh BQ, Wong TKF, von Haeseler A, Jermiin LS (2017)	Nature Methods	14(6):587-589	10.1038/nmeth.4285	2026-12-28 Crossref
+UFBoot2	Hoang DT, Chernomor O, von Haeseler A, Minh BQ, Vinh LS (2018)	Molecular Biology and Evolution	35(2):518-522	10.1093/molbev/msx281	2026-12-28 Crossref
+DIAMOND	Buchfink B, Reuter K, Drost HG (2021)	Nature Methods	18(4):366-368	10.1038/s41592-021-01101-x	2026-12-28 Crossref
+MAFFT v7	Katoh K, Standley DM (2013)	Molecular Biology and Evolution	30(4):772-780	10.1093/molbev/mst010	2026-12-28 Crossref
+trimAl	Capella-Gutierrez S, Silla-Martinez JM, Gabaldon T (2009)	Bioinformatics	25(15):1972-1973	10.1093/bioinformatics/btp348	2026-12-28 Crossref
+GSEA	Subramanian A, Tamayo P, Mootha VK, et al. (2005)	PNAS	[PENDENTE conferir vol/pag]	PMID 16199517	2026-12-28 PubMed
+IQ-TREE 3	Wong TKF et al. (2026) Mol Biol Evol 43(5)	10.1093/molbev/msag117	PMID 42085559	verificada 28/12/2026 via NCBI esummary
+GSEA	Subramanian A et al. (2005) PNAS 102(43):15545-15550	10.1073/pnas.0506580102	PMID 16199517	verificada 28/12/2026 via NCBI esummary

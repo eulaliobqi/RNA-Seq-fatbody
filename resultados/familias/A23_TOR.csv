@@ -1,0 +1,6 @@
+Geneid,nome_refseq,TPM_medio_intestino,TPM_corpo_gorduroso,ID-1,ID-2,ID-3,ID-5,ID-7,ID-8,ID-9,ID-10,ID-12,ID-14,ID-15,ID-16,razao
+gene-Rheb,Rheb (símbolo da anotação),7.23,4.89,5.24,10.77,24.68,8.53,14.7,2.81,5.08,3.11,1.96,5.39,2.18,2.34,0.7
+gene-Lst8,Lst8 (símbolo da anotação),2.61,4.38,3.03,1.62,4.25,5.41,2.64,1.57,2.74,2.06,2.04,2.12,1.99,1.85,1.7
+gene-raptor,raptor (símbolo da anotação),3.15,4.38,5.7,4.27,9.3,6.39,8.45,1.56,0.27,0.19,0.06,0.65,0.43,0.53,1.4
+gene-Tsc1,Tsc1 (símbolo da anotação),1.11,4.36,3.07,1.38,1.17,2.68,2.5,1.91,0.05,0.12,0.06,0.12,0.06,0.15,3.9
+gene-rictor,rictor (símbolo da anotação),0.71,1.18,1.09,0.6,1.83,1.5,1.28,0.83,0.26,0.16,0.1,0.26,0.28,0.28,1.7

@@ -1,0 +1,60 @@
+universo: 12500 genes anotados com TPM (9872 detectados, 4941 acima de 5 TPM)
+conjuntos testaveis (10-500 genes): 7264
+GSEA: 10000 permutacoes por tamanho de conjunto...
+  nulos: 25/433 tamanhos
+  nulos: 50/433 tamanhos
+  nulos: 75/433 tamanhos
+  nulos: 100/433 tamanhos
+  nulos: 125/433 tamanhos
+  nulos: 150/433 tamanhos
+  nulos: 175/433 tamanhos
+  nulos: 200/433 tamanhos
+  nulos: 225/433 tamanhos
+  nulos: 250/433 tamanhos
+  nulos: 275/433 tamanhos
+  nulos: 300/433 tamanhos
+  nulos: 325/433 tamanhos
+  nulos: 350/433 tamanhos
+  nulos: 375/433 tamanhos
+  nulos: 400/433 tamanhos
+  nulos: 425/433 tamanhos
+  nulos: 433/433 tamanhos
+
+GSEA: 525 conjuntos com q < 0,05 e NES > 0 (de 7264 testados)
+conjunto                                                n    NES         q
+cytosolic ribosome                                     92  12.96  2.30e-03
+peptide metabolic process                             405  12.88  2.30e-03
+translation                                           317  12.75  2.30e-03
+cytoplasmic translation                                98  12.67  2.30e-03
+peptide biosynthetic process                          323  12.53  2.30e-03
+obsolete amide biosynthetic process                   424  12.47  2.30e-03
+structural molecule activity                          472  12.06  2.30e-03
+translational initiation                              106  11.66  2.30e-03
+inner mitochondrial membrane protein complex          127  11.64  2.30e-03
+ribosome                                              188  11.10  2.30e-03
+respiratory chain complex                              78  10.97  2.30e-03
+establishment of protein localization to endoplasm     72  10.82  2.30e-03
+oxidative phosphorylation                             114  10.76  2.30e-03
+structural constituent of ribosome                    160  10.71  2.30e-03
+protein targeting to ER                                69  10.69  2.30e-03
+ribosomal subunit                                     162  10.68  2.30e-03
+mitochondrial protein-containing complex              249  10.56  2.30e-03
+cotranslational protein targeting to membrane          64  10.55  2.30e-03
+
+ORA: primeiro plano = 793 genes com TPM >= 100; fundo = 12500
+ORA: 670 conjuntos com q < 0,05
+cytoplasmic translation                               81/ 98 esp.   6.2 OR  78.23 q 9.26e-78
+cytosolic ribosome                                    77/ 92 esp.   5.8 OR  83.83 q 6.78e-75
+translational initiation                              76/106 esp.   6.7 OR  41.26 q 1.13e-64
+cotranslational protein targeting to membrane         56/ 64 esp.   4.1 OR 111.12 q 2.68e-56
+protein targeting to ER                               57/ 69 esp.   4.4 OR  75.48 q 1.99e-54
+establishment of protein localization to endoplasm    58/ 72 esp.   4.6 OR  65.91 q 2.95e-54
+translation                                          113/317 esp.  20.1 OR   9.37 q 1.65e-53
+SRP-dependent cotranslational protein targeting to    54/ 63 esp.   4.0 OR  94.98 q 1.92e-53
+peptide metabolic process                            126/405 esp.  25.7 OR   7.74 q 1.89e-52
+protein localization to endoplasmic reticulum         60/ 82 esp.   5.2 OR  43.48 q 6.53e-52
+structural constituent of ribosome                    80/160 esp.  10.2 OR  16.31 q 7.36e-51
+cytosolic large ribosomal subunit                     48/ 53 esp.   3.4 OR 150.79 q 4.37e-50
+
+concordancia: 403 conjuntos significativos nos DOIS testes (122 so GSEA, 267 so ORA)
+-> D:\claude\rna-seq-fatbody\resultados\enriquecimento

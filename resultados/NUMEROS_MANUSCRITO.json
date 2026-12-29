@@ -1,0 +1,117 @@
+{
+ "n_genes_anotados": 15773,
+ "n_detectados_CG": 11013,
+ "top10_pct": 14.4,
+ "top50_pct": 35.5,
+ "gini": 0.9514,
+ "shannon": 6.409,
+ "n50": 88,
+ "n90": 943,
+ "genes_TPM1": 8104,
+ "top10_IM_min": 16.0,
+ "top10_IM_max": 36.7,
+ "gini_IM_mediana": 0.9631,
+ "rank_top10": 1,
+ "rho_CG_min": 0.315,
+ "rho_CG_max": 0.491,
+ "rho_IM_min": 0.722,
+ "rho_IM_max": 0.949,
+ "ribo_pct": 31.07,
+ "ribo_IM": 15.13,
+ "ribo_n": 82,
+ "ribo_razao": 2.1,
+ "reserva_pct": 6.6,
+ "reserva_IM": 0.0,
+ "reserva_n": 10,
+ "reserva_razao": 4831.9,
+ "cuticula_pct": 2.04,
+ "cuticula_IM": 0.02,
+ "cuticula_n": 207,
+ "cuticula_razao": 98.3,
+ "musculo_pct": 1.36,
+ "musculo_IM": 0.4,
+ "musculo_n": 20,
+ "musculo_razao": 3.4,
+ "digestiva_pct": 1.0,
+ "digestiva_IM": 15.67,
+ "digestiva_n": 583,
+ "digestiva_razao": 0.1,
+ "inib_TPM": 11442.0,
+ "inib_familias": 11,
+ "inib_serpina": [
+  46,
+  3464.0,
+  1.1
+ ],
+ "inib_TIL": [
+  22,
+  2967.0,
+  37.3
+ ],
+ "inib_Kazal": [
+  42,
+  2764.0,
+  2.6
+ ],
+ "inib_pro-dominio": [
+  33,
+  1451.0,
+  0.4
+ ],
+ "inib_tireoglobulina": [
+  6,
+  339.0,
+  0.5
+ ],
+ "inib_WAP": [
+  13,
+  161.0,
+  2.0
+ ],
+ "inib_pacifastina": [
+  5,
+  115.0,
+  52.7
+ ],
+ "inib_cistatina": [
+  4,
+  78.0,
+  16.3
+ ],
+ "inib_KunitzBPTI": [
+  26,
+  74.0,
+  11.0
+ ],
+ "inib_alfa-2-macroglobulina": [
+  4,
+  27.0,
+  32.8
+ ],
+ "inib_antistasina": [
+  1,
+  4.0,
+  16.8
+ ],
+ "dig_n": 59,
+ "dig_IM": 113565.0,
+ "dig_CG": 12.4,
+ "dig_pct": 0.011,
+ "clip_TPM": 1633.0,
+ "clip_razao": 83.8,
+ "tryp_n": 320,
+ "hex_n": 10,
+ "hex_TPM": 66023.0,
+ "met_TPM": 64438.0,
+ "ary_TPM": 715.8,
+ "met_sobre_ary": 90.0,
+ "top1": [
+  "gene-LOC142979297",
+  31900.0
+ ],
+ "z_caojiang": 3498,
+ "z_projeto": 1371,
+ "z_ambos": 1371,
+ "sem_anot_n": 37,
+ "sem_anot_pct": 6.88
+}

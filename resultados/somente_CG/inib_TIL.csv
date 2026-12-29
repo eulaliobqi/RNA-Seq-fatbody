@@ -1,0 +1,23 @@
+Geneid,nome_refseq,TPM,pct_da_biblioteca,posicao_no_ranking
+gene-LOC142980378,uncharacterized LOC142980378,1857.17,0.1857,130
+gene-LOC142972827,inducible metalloproteinase inhibitor protein,860.46,0.086,230
+gene-LOC142982923,leech-derived tryptase inhibitor C-like,100.27,0.01,852
+gene-LOC142972828,zonadhesin,39.6,0.004,1569
+gene-LOC142972888,uncharacterized LOC142972888,31.06,0.0031,1842
+gene-LOC142976747,venom peptide CtAPI-like,27.16,0.0027,2044
+gene-LOC142976363,zonadhesin-like,21.07,0.0021,2440
+gene-LOC142972830,serine protease inhibitor swm-1-like,6.5,0.0007,4720
+gene-LOC142976367,serine protease inhibitor swm-1,5.04,0.0005,5254
+gene-LOC142979468,von Willebrand factor-like,3.73,0.0004,5824
+gene-LOC142976368,venom serine protease inhibitor-like,3.58,0.0004,5908
+gene-cv-2,cv-2,3.42,0.0003,5999
+gene-LOC142976365,uncharacterized LOC142976365,2.89,0.0003,6346
+gene-nahoda,nahoda,1.82,0.0002,7191
+gene-LOC142972829,SCO-spondin,0.93,0.0001,8207
+gene-LOC142976364,SCO-spondin-like,0.89,0.0001,8251
+gene-Hml,Hml,0.64,0.0001,8657
+gene-LOC142972890,uncharacterized LOC142972890,0.62,0.0001,8689
+gene-LOC142978905,uncharacterized LOC142978905,0.02,0.0,10885
+gene-LOC142979569,serine protease inhibitor swm-1-like,0.0,0.0,11014
+gene-LOC142979503,uncharacterized LOC142979503,0.0,0.0,11014
+gene-LOC142979520,uncharacterized LOC142979520,0.0,0.0,11014

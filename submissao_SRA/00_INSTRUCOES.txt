@@ -1,0 +1,40 @@
+COMO DEPOSITAR — passo a passo
+
+ARQUIVOS A ENVIAR (e só estes)
+  E:\Eulalio\RNA-Seq_A_gemmatalis_GORE3\ID-18_1.fastq.gz   md5 a133dc776a704cc5360bc18c7be455b8
+  E:\Eulalio\RNA-Seq_A_gemmatalis_GORE3\ID-18_2.fastq.gz   md5 bba7e8e65a512ac2c35f7e9cc5c9975f
+
+  ATENÇÃO — NÃO enviar os arquivos de
+  E:\Eulalio\RNA-Seq_pupa_A_gemmatalis_GORE3\18_*.fastq.gz
+  Apesar do nome parecido. são da amostra 18 do experimento de PUPA
+  (tratamento GORE3). não da ID-18 FatBody da larva. Provas: flowcell
+  25HG5CLT4 lane 5. contra 23NNGLLT4 lane 4 desta; e aquela pasta contém
+  as amostras 4. 6 e 11. que não existem no experimento da larva.
+
+ORDEM
+  1. BioProject  submit.ncbi.nlm.nih.gov/subs/bioproject/   -> 01_BioProject.txt
+  2. BioSample   submit.ncbi.nlm.nih.gov/subs/biosample/    -> 02_BioSample.tsv
+                 pacote "Invertebrate 1.0"
+  3. SRA         submit.ncbi.nlm.nih.gov/subs/sra/          -> 03_SRA_metadata.tsv
+                 enviar os 2 fastq.gz por Aspera ou FTP
+
+O QUE FALTA PREENCHER ([PENDENTE])
+  - data de coleta e origem/linhagem da colônia
+  - idade dentro do 5o ínstar
+  - sexo (ou "not determined")
+  - kit de preparo da biblioteca (define library_selection)
+  - modelo do sequenciador — confirmar com a Macrogen
+  - agência e número de processo do financiamento
+
+DEPOIS
+  Inserir o número de acesso em:
+    - Declaração de disponibilidade de dados do manuscrito
+    - Métodos. seção de sequenciamento
+  Pode-se pedir ao NCBI que o acesso só se torne público na data da publicação.
+
+NÚMEROS CONFERIDOS (vão para os Métodos)
+  pares brutos ...................... 33.478.105
+  pares após filtragem .............. 31.925.253  (95.36%)
+  leituras atribuídas a genes ....... 51.917.334  (83.58%)
+  comprimento ....................... 2 x 151 pb
+  genoma de referência .............. GCF_050436995.1 (ilAntGemm2 primary)

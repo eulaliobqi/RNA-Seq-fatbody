@@ -1,0 +1,408 @@
+IQ-TREE version 3.1.1 for Linux x86 64-bit built Apr  8 2026
+Developed by Bui Quang Minh, Thomas Wong, Nhan Ly-Trong, Huaiyan Ren
+Contributed by Lam-Tung Nguyen, Dominik Schrempf, Chris Bielow,
+Olga Chernomor, Michael Woodhams, Diep Thi Hoang, Heiko Schmidt
+
+Host:    debian (AVX2, FMA3, 188 GB RAM)
+Command: iqtree -s hexamerinas_trim.faa -m MFP -B 1000 -alrt 1000 -T 16 -o GRUPO_EXTERNO|CCA94914.1|hemocyanin_subunit_IIIb,GRUPO_EXTERNO|CAJ91100.1|hemocyanin_subunit_VI,GRUPO_EXTERNO|CAJ91099.1|hemocyanin_subunit_IV,GRUPO_EXTERNO|CAJ91098.1|hemocyanin_subunit_IIIa,GRUPO_EXTERNO|CAJ91097.1|hemocyanin_subunit_II -pre hexamerinas_ml --seed 1 -quiet
+Seed:    1 (Using SPRNG - Scalable Parallel Random Number Generator)
+Time:    Mon Dec 28 17:03:42 2026
+Kernel:  AVX+FMA - 16 threads (32 CPU cores detected)
+
+Reading alignment file hexamerinas_trim.faa ... Fasta format detected
+Reading fasta file: done in 0.000881544 secs using 79.63% CPU
+Alignment most likely contains protein sequences
+Constructing alignment: done in 0.0011462 secs using 99.81% CPU
+Alignment has 63 sequences with 668 columns, 663 distinct patterns
+639 parsimony-informative, 13 singleton sites, 16 constant sites
+                                                                                          Gap/Ambiguity  Composition  p-value
+Analyzing sequences: done in 0.000237975 secs
+   1  Anticarsia_gemmatalis|gene-LOC142976188|basic_juvenile_hormone-suppressible_protein_1       0.15%    failed      0.00%
+   2  Anticarsia_gemmatalis|gene-LOC142976192|basic_juvenile_hormone-suppressible_protein_1       0.15%    failed      0.00%
+   3  Anticarsia_gemmatalis|gene-LOC142979310|acidic_juvenile_hormone-suppressible_protein_1      0.75%    failed      0.00%
+   4  Anticarsia_gemmatalis|gene-LOC142979612|uncharacterized_LOC142979612                        0.60%    failed      0.12%
+   5  Anticarsia_gemmatalis|gene-LOC142979613|arylphorin_subunit_alpha                            0.60%    failed      1.46%
+   6  Anticarsia_gemmatalis|gene-LOC142979311|hexamerin_70b                                       5.99%    failed      0.56%
+   7  Anticarsia_gemmatalis|gene-LOC142979614|arylphorin                                          6.44%    failed      1.39%
+   8  Anticarsia_gemmatalis|gene-LOC142979283|basic_juvenile_hormone-suppressible_protein_2       0.00%    failed      0.00%
+   9  Anticarsia_gemmatalis|gene-LOC142979297|basic_juvenile_hormone-suppressible_protein_2       0.15%    failed      0.00%
+  10  Anticarsia_gemmatalis|gene-LOC142979323|basic_juvenile_hormone-suppressible_protein_2       0.00%    failed      0.00%
+  11  Manduca_sexta|XP_030040374.2|arylphorin_subunit_alpha-like                                  4.94%    failed      0.20%
+  12  Manduca_sexta|XP_030040373.2|arylphorin_subunit_beta                                        0.00%    failed      0.00%
+  13  Manduca_sexta|XP_037292937.1|arylphorin_subunit_beta-like                                   6.14%    passed     18.67%
+  14  Manduca_sexta|XP_030040408.1|arylphorin_subunit_alpha                                       0.00%    failed      0.00%
+  15  Manduca_sexta|AAA29322.1|methionine-rich_storage_protein_3                                  0.15%    failed      2.33%
+  16  Manduca_sexta|AAA29321.1|methionine-rich_storage_protein_2                                  0.15%    failed      2.29%
+  17  Bombyx_mori|P20613.2|RecName                                                                1.50%    passed     13.20%
+  18  Bombyx_mori|P09179.1|RecName                                                                0.15%    failed      0.00%
+  19  Bombyx_mori|NP_001106747.2|sex-specific_storage-protein_1_precursor                         0.15%    failed      0.00%
+  20  Bombyx_mori|NP_001037590.1|sex-specific_storage-protein_2_precursor                         0.00%    failed      2.57%
+  21  Bombyx_mori|XP_012550567.3|arylphorin_subunit_beta                                          6.14%    failed      0.64%
+  22  Bombyx_mori|AAA27848.1|storage_protein_SP2                                                  1.50%    passed     13.20%
+  23  Spodoptera_exigua|AVC68642.1|riboflavin-binding_hexamerin                                   0.75%    failed      0.00%
+  24  Spodoptera_exigua|AVC68641.1|moderately_methionine_rich_storage_protein_a                   0.00%    failed      0.06%
+  25  Spodoptera_exigua|AVC68639.1|moderately_methionine_rich_storage_protein_b                   0.00%    failed      0.08%
+  26  Spodoptera_exigua|AVC68638.1|methionine-rich_storage_protein                                0.15%    failed      0.00%
+  27  Spodoptera_exigua|ABX55887.1|methionine-rich_storage_protein                                0.15%    failed      0.00%
+  28  Spodoptera_frugiperda|XP_035444562.2|arylphorin_subunit_alpha                               1.20%    failed      0.00%
+  29  Spodoptera_frugiperda|XP_035444544.2|arylphorin_subunit_beta-like                           1.50%    failed      0.00%
+  30  Spodoptera_frugiperda|QLC28947.1|arylphorin                                                 1.20%    failed      0.00%
+  31  Helicoverpa_armigera|XP_063895132.1|arylphorin_subunit_beta-like                            5.99%    failed      0.01%
+  32  Helicoverpa_armigera|XP_021195807.3|arylphorin_subunit_alpha                                1.20%    failed      0.00%
+  33  Helicoverpa_armigera|XP_063895131.1|arylphorin_subunit_alpha-like                           1.35%    failed      0.00%
+  34  Helicoverpa_armigera|AEO51737.1|arylphorin                                                  1.35%    failed      0.00%
+  35  Trichoplusia_ni|XP_026725423.1|arylphorin_subunit_alpha-like                                1.95%    failed      0.00%
+  36  Trichoplusia_ni|XP_026725401.1|arylphorin_subunit_alpha-like                                5.69%    passed      7.78%
+  37  Trichoplusia_ni|XP_026725388.1|arylphorin_subunit_alpha-like_isoform_X2                     6.29%    passed     24.26%
+  38  Trichoplusia_ni|XP_026725380.1|arylphorin_subunit_alpha-like_isoform_X1                     5.54%    passed     21.11%
+  39  Colias_eurytheme|XP_089967939.1|basic_juvenile_hormone-suppressible_protein_2-li            0.00%    failed      0.14%
+  40  Colias_eurytheme|XP_089967847.1|acidic_juvenile_hormone-suppressible_protein_1-l            0.30%    failed      0.34%
+  41  Colias_eurytheme|XP_089967614.1|basic_juvenile_hormone-suppressible_protein_2-li            0.15%    passed     23.73%
+  42  Colias_eurytheme|XP_089965653.1|basic_juvenile_hormone-suppressible_protein_1-li            0.15%    failed      0.18%
+  43  Bombyx_mandarina|XP_028040988.2|basic_juvenile_hormone-suppressible_protein_2               1.05%    failed      2.30%
+  44  Colias_philodice|XP_089562259.1|acidic_juvenile_hormone-suppressible_protein_1-l            0.30%    failed      0.28%
+  45  Colias_philodice|XP_089562254.1|basic_juvenile_hormone-suppressible_protein_2-li            0.00%    failed      0.19%
+  46  Colias_philodice|XP_089561568.1|basic_juvenile_hormone-suppressible_protein_2-li            0.15%    passed     24.76%
+  47  Colias_philodice|XP_089559512.1|basic_juvenile_hormone-suppressible_protein_1-li            0.15%    failed      0.18%
+  48  Hesperophylax_consimilis|XP_089497043.1|basic_juvenile_hormone-suppressible_protein_2-li    0.15%    failed      0.00%
+  49  Hesperophylax_consimilis|XP_089494388.1|basic_juvenile_hormone-suppressible_protein_2-li    0.00%    failed      0.04%
+  50  Hesperophylax_consimilis|XP_089494387.1|basic_juvenile_hormone-suppressible_protein_2-li    0.00%    failed      0.00%
+  51  Hesperophylax_consimilis|XP_089493932.1|basic_juvenile_hormone-suppressible_protein_2-li    0.00%    failed      0.01%
+  52  Hesperophylax_consimilis|XP_089494933.1|basic_juvenile_hormone-suppressible_protein_2-li    0.90%    failed      0.00%
+  53  Galleria_mellonella|AAA19801.1|hexamerin                                                    1.05%    failed      0.03%
+  54  Corcyra_cephalonica|AHL24706.1|riboflavin_binding_hexamerin                                 1.05%    failed      0.01%
+  55  Corcyra_cephalonica|ADE44158.1|methionine-rich_hexamerin                                    8.68%    passed      8.11%
+  56  Corcyra_cephalonica|ADC68623.1|hexamerin_2                                                  0.00%    failed      0.00%
+  57  Corcyra_cephalonica|AAG44960.1|hexamerin_2                                                  0.00%    failed      0.00%
+  58  Corcyra_cephalonica|AAG44959.1|hexamerin_2                                                  0.00%    failed      0.00%
+  59  GRUPO_EXTERNO|CCA94914.1|hemocyanin_subunit_IIIb                                           10.63%    failed      0.00%
+  60  GRUPO_EXTERNO|CAJ91100.1|hemocyanin_subunit_VI                                              9.88%    failed      0.00%
+  61  GRUPO_EXTERNO|CAJ91099.1|hemocyanin_subunit_IV                                             11.08%    failed      0.00%
+  62  GRUPO_EXTERNO|CAJ91098.1|hemocyanin_subunit_IIIa                                           10.93%    failed      0.00%
+  63  GRUPO_EXTERNO|CAJ91097.1|hemocyanin_subunit_II                                             10.33%    failed      0.00%
+****  TOTAL                                                                                       2.17%  54 sequences failed composition chi2 test (p-value<5%; df=19)
+NOTE: Bombyx_mori|AAA27848.1|storage_protein_SP2 is identical to Bombyx_mori|P20613.2|RecName but kept for subsequent analysis
+NOTE: Spodoptera_frugiperda|QLC28947.1|arylphorin is identical to Spodoptera_frugiperda|XP_035444562.2|arylphorin_subunit_alpha but kept for subsequent analysis
+Checking for duplicate sequences: done in 0.000422847 secs using 54.87% CPU
+
+
+Create initial parsimony tree by phylogenetic likelihood library (PLL)... 0.021 seconds
+Perform fast likelihood tree search using LG+I+G model...
+Estimate model parameters (epsilon = 5.000)
+Perform nearest neighbor interchange...
+Estimate model parameters (epsilon = 1.000)
+1. Initial log-likelihood: -41753.607
+Optimal log-likelihood: -41753.458
+Proportion of invariable sites: 0.019
+Gamma shape alpha: 1.929
+Parameters optimization took 1 rounds (0.031 sec)
+Time for fast ML tree search: 0.309 seconds
+
+NOTE: ModelFinder requires 69 MB RAM!
+ModelFinder will test up to 1232 protein models (sample size: 668 epsilon: 0.100) ...
+ No. Model         -LnL         df  AIC          AICc         BIC
+  1  LG            42805.509    123 85857.018    85913.092    86411.045
+  2  LG+I          42666.375    124 85580.750    85637.841    86139.282
+  3  LG+G4         41770.896    124 83789.792    83846.882    84348.323
+  4  LG+I+G4       41753.451    125 83756.902    83815.020    84319.938
+  5  LG+R2         41897.473    125 84044.946    84103.064    84607.982
+  6  LG+R3         41772.866    127 83799.731    83859.939    84371.776
+  7  LG+R4         41727.129    129 83712.257    83774.599    84293.310
+  8  LG+R5         41725.089    131 83712.178    83776.701    84302.240
+ 14  LG+I+R2       41850.658    126 83953.316    84012.473    84520.856
+ 15  LG+I+R3       41760.020    128 83776.041    83837.310    84352.590
+ 16  LG+I+R4       41724.214    130 83708.429    83771.855    84293.986
+ 17  LG+I+R5       41723.787    132 83711.575    83777.205    84306.141
+ 29  LG+F+R4       41504.723    148 83305.446    83390.425    83972.081
+ 30  LG+F+R5       41502.848    150 83305.697    83393.318    83981.340
+ 38  LG+F+I+R4     41503.258    149 83304.517    83390.810    83975.656
+ 51  WAG+R4        41824.493    129 83906.987    83969.329    84488.040
+ 52  WAG+R5        41821.281    131 83904.561    83969.084    84494.623
+ 60  WAG+I+R4      41819.164    130 83898.329    83961.755    84483.886
+ 73  WAG+F+R4      41608.446    148 83512.892    83597.871    84179.527
+ 74  WAG+F+R5      41605.854    150 83511.708    83599.329    84187.352
+ 82  WAG+F+I+R4    41604.113    149 83506.226    83592.519    84177.365
+ 95  JTT+R4        42037.868    129 84333.735    84396.077    84914.788
+ 96  JTT+R5        42034.290    131 84330.580    84395.103    84920.642
+104  JTT+I+R4      42031.433    130 84322.866    84386.293    84908.424
+117  JTT+F+R4      41702.613    148 83701.226    83786.205    84367.861
+118  JTT+F+R5      41699.447    150 83698.894    83786.515    84374.537
+126  JTT+F+I+R4    41697.454    149 83692.908    83779.202    84364.047
+139  Q.PFAM+R4     41774.211    129 83806.421    83868.763    84387.474
+140  Q.PFAM+R5     41770.722    131 83803.445    83867.967    84393.507
+148  Q.PFAM+I+R4   41772.115    130 83804.229    83867.656    84389.787
+161  Q.PFAM+F+R4   41492.017    148 83280.035    83365.014    83946.669
+162  Q.PFAM+F+R5   41489.510    150 83279.021    83366.642    83954.664
+170  Q.PFAM+F+I+R4 41491.508    149 83281.016    83367.309    83952.155
+183  Q.BIRD+R4     42911.818    129 86081.636    86143.978    86662.689
+184  Q.BIRD+R5     42904.500    131 86071.001    86135.523    86661.063
+192  Q.BIRD+I+R4   42907.644    130 86075.288    86138.714    86660.845
+205  Q.BIRD+F+R4   42407.940    148 85111.880    85196.858    85778.514
+206  Q.BIRD+F+R5   42400.593    150 85101.185    85188.806    85776.828
+214  Q.BIRD+F+I+R4 42405.848    149 85109.696    85195.989    85780.834
+227  Q.MAMMAL+R4   42613.945    129 85485.889    85548.231    86066.943
+228  Q.MAMMAL+R5   42607.917    131 85477.835    85542.357    86067.897
+236  Q.MAMMAL+I+R4 42609.030    130 85478.060    85541.487    86063.618
+249  Q.MAMMAL+F+R4 42128.416    148 84552.831    84637.810    85219.466
+250  Q.MAMMAL+F+R5 42121.913    150 84543.826    84631.447    85219.470
+258  Q.MAMMAL+F+I+R4 42126.100    149 84550.201    84636.494    85221.340
+271  Q.INSECT+R4   41780.494    129 83818.989    83881.331    84400.042
+272  Q.INSECT+R5   41775.629    131 83813.257    83877.780    84403.319
+280  Q.INSECT+I+R4 41775.744    130 83811.488    83874.915    84397.046
+293  Q.INSECT+F+R4 41623.638    148 83543.277    83628.255    84209.911
+294  Q.INSECT+F+R5 41618.975    150 83537.950    83625.570    84213.593
+302  Q.INSECT+F+I+R4 41620.686    149 83539.373    83625.666    84210.511
+315  Q.PLANT+R4    42087.784    129 84433.568    84495.910    85014.621
+316  Q.PLANT+R5    42082.147    131 84426.295    84490.817    85016.357
+324  Q.PLANT+I+R4  42082.984    130 84425.968    84489.394    85011.525
+337  Q.PLANT+F+R4  41849.360    148 83994.720    84079.699    84661.355
+338  Q.PLANT+F+R5  41844.959    150 83989.917    84077.538    84665.560
+346  Q.PLANT+F+I+R4 41846.164    149 83990.328    84076.622    84661.467
+359  Q.YEAST+R4    41810.034    129 83878.068    83940.410    84459.121
+360  Q.YEAST+R5    41803.354    131 83868.708    83933.231    84458.770
+368  Q.YEAST+I+R4  41806.683    130 83873.366    83936.792    84458.923
+381  Q.YEAST+F+R4  41521.765    148 83339.531    83424.510    84006.165
+382  Q.YEAST+F+R5  41517.598    150 83335.197    83422.818    84010.840
+390  Q.YEAST+F+I+R4 41519.869    149 83337.738    83424.031    84008.877
+403  JTTDCMUT+R4   42031.889    129 84321.777    84384.119    84902.830
+404  JTTDCMUT+R5   42026.886    131 84315.772    84380.295    84905.834
+412  JTTDCMUT+I+R4 42026.565    130 84313.130    84376.556    84898.687
+425  JTTDCMUT+F+R4 41708.799    148 83713.598    83798.577    84380.233
+426  JTTDCMUT+F+R5 41704.440    150 83708.881    83796.502    84384.524
+434  JTTDCMUT+F+I+R4 41704.246    149 83706.492    83792.785    84377.631
+447  DCMUT+R4      42459.029    129 85176.059    85238.401    85757.112
+448  DCMUT+R5      42450.633    131 85163.265    85227.787    85753.327
+456  DCMUT+I+R4    42451.330    130 85162.659    85226.086    85748.217
+469  DCMUT+F+R4    41998.913    148 84293.826    84378.805    84960.461
+470  DCMUT+F+R5    41992.937    150 84285.873    84373.494    84961.516
+478  DCMUT+F+I+R4  41992.403    149 84282.806    84369.099    84953.945
+491  VT+R4         41906.921    129 84071.842    84134.184    84652.895
+492  VT+R5         41902.179    131 84066.358    84130.881    84656.420
+500  VT+I+R4       41903.709    130 84067.418    84130.845    84652.976
+513  VT+F+R4       41646.423    148 83588.846    83673.824    84255.480
+514  VT+F+R5       41642.299    150 83584.598    83672.218    84260.241
+522  VT+F+I+R4     41643.668    149 83585.336    83671.629    84256.475
+535  PMB+R4        42157.713    129 84573.427    84635.769    85154.480
+536  PMB+R5        42154.732    131 84571.465    84635.987    85161.527
+544  PMB+I+R4      42156.058    130 84572.116    84635.543    85157.674
+557  PMB+F+R4      41988.009    148 84272.019    84356.998    84938.653
+558  PMB+F+R5      41984.503    150 84269.006    84356.627    84944.649
+566  PMB+F+I+R4    41985.880    149 84269.760    84356.053    84940.898
+579  BLOSUM62+R4   42098.512    129 84455.025    84517.367    85036.078
+580  BLOSUM62+R5   42095.260    131 84452.520    84517.042    85042.582
+588  BLOSUM62+I+R4 42097.098    130 84454.195    84517.622    85039.753
+601  BLOSUM62+F+R4 41946.525    148 84189.050    84274.029    84855.684
+602  BLOSUM62+F+R5 41942.883    150 84185.766    84273.386    84861.409
+610  BLOSUM62+F+I+R4 41944.650    149 84187.300    84273.593    84858.439
+623  DAYHOFF+R4    42460.539    129 85179.077    85241.419    85760.130
+624  DAYHOFF+R5    42451.398    131 85164.795    85229.318    85754.857
+632  DAYHOFF+I+R4  42452.977    130 85165.954    85229.381    85751.512
+645  DAYHOFF+F+R4  42000.245    148 84296.491    84381.469    84963.125
+646  DAYHOFF+F+R5  41993.834    150 84287.668    84375.289    84963.311
+654  DAYHOFF+F+I+R4 41994.053    149 84286.106    84372.399    84957.245
+667  MTREV+R4      43533.595    129 87325.189    87387.531    87906.242
+668  MTREV+R5      43525.880    131 87313.760    87378.283    87903.822
+676  MTREV+I+R4    43532.439    130 87324.879    87388.305    87910.436
+689  MTREV+F+R4    42315.172    148 84926.344    85011.322    85592.978
+690  MTREV+F+R5    42308.424    150 84916.848    85004.469    85592.491
+698  MTREV+F+I+R4  42311.746    149 84921.492    85007.785    85592.631
+711  MTART+R4      43982.296    129 88222.592    88284.934    88803.645
+712  MTART+R5      43956.537    131 88175.073    88239.596    88765.135
+720  MTART+I+R4    43978.529    130 88217.058    88280.484    88802.616
+733  MTART+F+R4    42705.823    148 85707.645    85792.624    86374.280
+734  MTART+F+R5    42688.218    150 85676.437    85764.057    86352.080
+742  MTART+F+I+R4  42706.916    149 85711.832    85798.126    86382.971
+755  MTZOA+R4      43112.900    129 86483.800    86546.142    87064.853
+756  MTZOA+R5      43096.660    131 86455.320    86519.842    87045.382
+764  MTZOA+I+R4    43116.427    130 86492.855    86556.281    87078.412
+777  MTZOA+F+R4    42104.526    148 84505.051    84590.030    85171.686
+778  MTZOA+F+R5    42093.856    150 84487.713    84575.334    85163.356
+786  MTZOA+F+I+R4  42103.973    149 84505.945    84592.239    85177.084
+799  MTMET+R4      43318.990    129 86895.980    86958.322    87477.033
+800  MTMET+R5      43310.832    131 86883.663    86948.186    87473.725
+808  MTMET+I+R4    43319.088    130 86898.176    86961.603    87483.734
+821  MTMET+F+R4    42155.394    148 84606.788    84691.766    85273.422
+822  MTMET+F+R5    42147.014    150 84594.028    84681.649    85269.672
+830  MTMET+F+I+R4  42152.713    149 84603.427    84689.720    85274.565
+843  MTVER+R4      44095.246    129 88448.492    88510.834    89029.545
+844  MTVER+R5      44083.178    131 88428.355    88492.878    89018.417
+852  MTVER+I+R4    44093.344    130 88446.689    88510.115    89032.246
+865  MTVER+F+R4    42942.086    148 86180.172    86265.151    86846.807
+866  MTVER+F+R5    42930.034    150 86160.068    86247.689    86835.712
+874  MTVER+F+I+R4  42936.564    149 86171.129    86257.422    86842.268
+887  MTINV+R4      43367.954    129 86993.908    87056.250    87574.961
+888  MTINV+R5      43362.566    131 86987.132    87051.654    87577.194
+896  MTINV+I+R4    43366.853    130 86993.705    87057.132    87579.263
+909  MTINV+F+R4    41836.117    148 83968.234    84053.213    84634.869
+910  MTINV+F+R5    41830.599    150 83961.197    84048.818    84636.840
+918  MTINV+F+I+R4  41832.349    149 83962.699    84048.992    84633.838
+931  MTMAM+R4      44584.689    129 89427.378    89489.720    90008.431
+932  MTMAM+R5      44560.392    131 89382.784    89447.306    89972.846
+940  MTMAM+I+R4    44580.072    130 89420.144    89483.571    90005.702
+953  MTMAM+F+R4    43423.184    148 87142.367    87227.346    87809.002
+954  MTMAM+F+R5    43407.579    150 87115.158    87202.779    87790.801
+962  MTMAM+F+I+R4  43419.709    149 87137.418    87223.712    87808.557
+975  FLAVI+R4      43799.378    129 87856.756    87919.098    88437.809
+976  FLAVI+R5      43791.885    131 87845.771    87910.293    88435.832
+984  FLAVI+I+R4    43795.617    130 87851.234    87914.661    88436.792
+997  FLAVI+F+R4    43507.597    148 87311.193    87396.172    87977.828
+998  FLAVI+F+R5    43501.484    150 87302.969    87390.589    87978.612
+1006  FLAVI+F+I+R4  43503.785    149 87305.570    87391.864    87976.709
+1019  HIVB+R4       43064.671    129 86387.341    86449.683    86968.394
+1020  HIVB+R5       43061.506    131 86385.013    86449.535    86975.075
+1028  HIVB+I+R4     43057.564    130 86375.129    86438.555    86960.686
+1041  HIVB+F+R4     42685.188    148 85666.375    85751.354    86333.010
+1042  HIVB+F+R5     42680.906    150 85661.812    85749.433    86337.455
+1050  HIVB+F+I+R4   42678.955    149 85655.909    85742.203    86327.048
+1063  HIVW+R4       44863.505    129 89985.011    90047.353    90566.064
+1064  HIVW+R5       44857.458    131 89976.916    90041.439    90566.978
+1072  HIVW+I+R4     44855.854    130 89971.707    90035.134    90557.265
+1085  HIVW+F+R4     43868.685    148 88033.370    88118.348    88700.004
+1086  HIVW+F+R5     43863.607    150 88027.214    88114.835    88702.857
+1094  HIVW+F+I+R4   43862.031    149 88022.061    88108.355    88693.200
+1107  FLU+R4        42724.195    129 85706.390    85768.732    86287.443
+1108  FLU+R5        42722.418    131 85706.836    85771.358    86296.898
+1116  FLU+I+R4      42719.971    130 85699.943    85763.369    86285.500
+1129  FLU+F+R4      42488.991    148 85273.982    85358.961    85940.617
+1130  FLU+F+R5      42485.382    150 85270.765    85358.386    85946.408
+1138  FLU+F+I+R4    42486.349    149 85270.698    85356.991    85941.836
+1151  RTREV+R4      42165.947    129 84589.894    84652.236    85170.947
+1152  RTREV+R5      42162.080    131 84586.159    84650.682    85176.221
+1160  RTREV+I+R4    42164.378    130 84588.755    84652.182    85174.313
+1173  RTREV+F+R4    41720.192    148 83736.383    83821.362    84403.018
+1174  RTREV+F+R5    41716.132    150 83732.265    83819.886    84407.908
+1182  RTREV+F+I+R4  41718.599    149 83735.198    83821.492    84406.337
+1195  CPREV+R4      42327.487    129 84912.974    84975.316    85494.027
+1196  CPREV+R5      42319.105    131 84900.210    84964.733    85490.272
+1204  CPREV+I+R4    42322.645    130 84905.290    84968.717    85490.848
+1217  CPREV+F+R4    42046.359    148 84388.717    84473.696    85055.352
+1218  CPREV+F+R5    42037.170    150 84374.340    84461.960    85049.983
+1226  CPREV+F+I+R4  42039.591    149 84377.182    84463.475    85048.321
+Akaike Information Criterion:           Q.PFAM+F+R5
+Corrected Akaike Information Criterion: Q.PFAM+F+R4
+Bayesian Information Criterion:         Q.PFAM+F+R4
+Best-fit model: Q.PFAM+F+R4 chosen according to BIC
+
+All model information printed to hexamerinas_ml.model.gz
+CPU time for ModelFinder: 729.198 seconds (0h:12m:9s)
+Wall-clock time for ModelFinder: 62.362 seconds (0h:1m:2s)
+Generating 1000 samples for ultrafast bootstrap (seed: 1)...
+
+NOTE: 29 MB RAM (0 GB) is required!
+Estimate model parameters (epsilon = 0.100)
+1. Initial log-likelihood: -41503.621
+2. Current log-likelihood: -41491.031
+3. Current log-likelihood: -41490.828
+Optimal log-likelihood: -41490.752
+Site proportion and rates:  (0.099,0.117) (0.341,0.485) (0.389,1.176) (0.171,2.131)
+Parameters optimization took 3 rounds (0.225 sec)
+Wrote distance file to... 
+Computing ML distances based on estimated model parameters...
+Calculating distance matrix: done in 0.03074 secs using 1531% CPU
+Computing ML distances took 0.030807 sec (of wall-clock time) 0.471045 sec (of CPU time)
+Setting up auxiliary I and S matrices: done in 0.000998686 secs using 190% CPU
+Constructing RapidNJ tree: done in 0.123066 secs using 89.82% CPU
+Computing RapidNJ tree took 0.124158 sec (of wall-clock time) 0.112665 sec (of CPU time)
+Log-likelihood of RapidNJ tree: -41530.928
+--------------------------------------------------------------------
+|             INITIALIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Generating 98 parsimony trees... 0.854 second
+Computing log-likelihood of 98 initial trees ... 1.340 seconds
+Current best score: -41490.752
+
+Do NNI search on 20 best initial trees
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 1: -41484.658
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 3: -41480.167
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 4: -41479.854
+Iteration 10 / LogL: -41485.804 / Time: 0h:1m:7s
+Iteration 20 / LogL: -41480.466 / Time: 0h:1m:9s
+Finish initializing candidate tree set (8)
+Current best tree score: -41479.854 / CPU time: 7.020
+Number of iterations: 20
+--------------------------------------------------------------------
+|               OPTIMIZING CANDIDATE TREE SET                      |
+--------------------------------------------------------------------
+Estimate model parameters (epsilon = 0.100)
+BETTER TREE FOUND at iteration 22: -41478.667
+Iteration 30 / LogL: -42003.517 / Time: 0h:1m:13s (0h:0m:34s left)
+Iteration 40 / LogL: -41478.795 / Time: 0h:1m:16s (0h:0m:29s left)
+Estimate model parameters (epsilon = 0.100)
+UPDATE BEST LOG-LIKELIHOOD: -41478.551
+Iteration 50 / LogL: -41480.671 / Time: 0h:1m:19s (0h:0m:25s left)
+Log-likelihood cutoff on original alignment: -41526.769
+Iteration 60 / LogL: -41478.966 / Time: 0h:1m:22s (0h:0m:21s left)
+Iteration 70 / LogL: -41480.161 / Time: 0h:1m:26s (0h:0m:17s left)
+Iteration 80 / LogL: -41485.299 / Time: 0h:1m:29s (0h:0m:14s left)
+Iteration 90 / LogL: -41479.575 / Time: 0h:1m:32s (0h:0m:10s left)
+Iteration 100 / LogL: -41478.985 / Time: 0h:1m:35s (0h:0m:7s left)
+Log-likelihood cutoff on original alignment: -41527.619
+NOTE: Bootstrap correlation coefficient of split occurrence frequencies: 0.999
+Iteration 110 / LogL: -41480.500 / Time: 0h:1m:38s (0h:0m:29s left)
+Iteration 120 / LogL: -41478.757 / Time: 0h:1m:41s (0h:0m:26s left)
+TREE SEARCH COMPLETED AFTER 123 ITERATIONS / Time: 0h:1m:42s
+
+--------------------------------------------------------------------
+|                    FINALIZING TREE SEARCH                        |
+--------------------------------------------------------------------
+Performs final model parameters optimization
+Estimate model parameters (epsilon = 0.010)
+1. Initial log-likelihood: -41478.551
+2. Current log-likelihood: -41478.533
+3. Current log-likelihood: -41478.506
+4. Current log-likelihood: -41478.491
+5. Current log-likelihood: -41478.476
+6. Current log-likelihood: -41478.461
+7. Current log-likelihood: -41478.446
+8. Current log-likelihood: -41478.432
+9. Current log-likelihood: -41478.419
+10. Current log-likelihood: -41478.404
+11. Current log-likelihood: -41478.391
+12. Current log-likelihood: -41478.379
+13. Current log-likelihood: -41478.365
+14. Current log-likelihood: -41478.351
+15. Current log-likelihood: -41478.339
+16. Current log-likelihood: -41478.328
+17. Current log-likelihood: -41478.315
+18. Current log-likelihood: -41478.304
+19. Current log-likelihood: -41478.293
+20. Current log-likelihood: -41478.282
+21. Current log-likelihood: -41478.272
+Optimal log-likelihood: -41478.258
+Site proportion and rates:  (0.093,0.110) (0.341,0.476) (0.386,1.163) (0.180,2.104)
+Parameters optimization took 21 rounds (1.204 sec)
+BEST SCORE FOUND : -41478.258
+
+Testing tree branches by SH-like aLRT with 1000 replicates...
+0.095 sec.
+Creating bootstrap support values...
+Split supports printed to NEXUS file hexamerinas_ml.splits.nex
+Total tree length: 21.560
+
+Total number of iterations: 123
+CPU time used for tree search: 288.145 sec (0h:4m:48s)
+Wall-clock time used for tree search: 39.157 sec (0h:0m:39s)
+Total CPU time used: 1036.508 sec (0h:17m:16s)
+Total wall-clock time used: 103.405 sec (0h:1m:43s)
+
+Computing bootstrap consensus tree...
+Reading input file hexamerinas_ml.splits.nex...
+63 taxa and 201 splits.
+Consensus tree written to hexamerinas_ml.contree
+Reading input trees file hexamerinas_ml.contree
+Log-likelihood of consensus tree: -41478.264
+
+Analysis results written to: 
+  IQ-TREE report:                hexamerinas_ml.iqtree
+  Maximum-likelihood tree:       hexamerinas_ml.treefile
+  Likelihood distances:          hexamerinas_ml.mldist
+
+Ultrafast bootstrap approximation results written to:
+  Split support values:          hexamerinas_ml.splits.nex
+  Consensus tree:                hexamerinas_ml.contree
+  Screen log file:               hexamerinas_ml.log
+
+Date and Time: Mon Dec 28 17:05:26 2026

@@ -1,0 +1,6 @@
+especie,run,tecido,tratamento,estagio,Gb,controle
+Manduca sexta,SRR38842519,Fat body,mixed bacterial immune elicitor,"day-2, fifth instar larvae",4.15,False
+Helicoverpa armigera,SRR36907091,fat body,control,5th instar larvae,7.55,True
+Spodoptera frugiperda,SRR30666184,fat body,,,6.57,True
+Spodoptera exigua,SRR24860373,fat body,EtOH,,6.74,True
+Trichoplusia ni,SRR24860364,fat body,EtOH,,7.96,True

@@ -1,0 +1,46 @@
+Geneid,nome_refseq,TPM,pct_da_biblioteca,posicao_no_ranking
+gene-LOC142982924,leech-derived tryptase inhibitor C-like,1019.81,0.102,200
+gene-LOC142976167,uncharacterized LOC142976167,475.57,0.0476,306
+gene-LOC142975935,uncharacterized LOC142975935,397.76,0.0398,339
+gene-LOC142979335,thrombin inhibitor rhodniin,218.19,0.0218,493
+gene-LOC142974229,serine protease inhibitor dipetalogastin-like,169.03,0.0169,591
+gene-SPARC,SPARC,121.51,0.0122,739
+gene-LOC142979729,follistatin-A,119.26,0.0119,748
+gene-LOC142982923,leech-derived tryptase inhibitor C-like,100.27,0.01,852
+gene-LOC142979401,uncharacterized LOC142979401,36.55,0.0037,1658
+gene-LOC142979427,serine protease inhibitor dipetalogastin-like,15.77,0.0016,2931
+gene-LOC142982701,uncharacterized LOC142982701,14.57,0.0015,3075
+gene-LOC142982803,serine protease inhibitor dipetalogastin,13.82,0.0014,3174
+gene-LOC142976075,uncharacterized LOC142976075,10.54,0.0011,3710
+gene-Oatp30B,Oatp30B,10.23,0.001,3771
+gene-LOC142986720,solute carrier organic anion transporter family member 4A1,9.63,0.001,3905
+gene-Cow,Cow,9.17,0.0009,4007
+gene-magu,magu,8.86,0.0009,4063
+gene-LOC142987561,solute carrier organic anion transporter family member 74D,7.21,0.0007,4508
+gene-LOC142976219,uncharacterized LOC142976219,6.86,0.0007,4606
+gene-LOC142979604,serine protease inhibitor dipetalogastin-like,6.28,0.0006,4783
+gene-LOC142979447,thrombin inhibitor rhodniin-like,3.25,0.0003,6099
+gene-Reck,Reck,1.87,0.0002,7140
+gene-LOC142974799,agrin,1.57,0.0002,7426
+gene-LOC142979209,thrombin inhibitor rhodniin-like,1.42,0.0001,7594
+gene-LOC142979395,serine protease inhibitor dipetalogastin-like,0.62,0.0001,8681
+gene-LOC142979446,thrombin inhibitor rhodniin-like,0.46,0.0,8996
+gene-LOC142974780,agrin,0.29,0.0,9458
+gene-LOC142976638,turripeptide Gsp9.3-like,0.14,0.0,10070
+gene-LOC142976637,serine protease inhibitor dipetalogastin-like,0.14,0.0,10061
+gene-LOC142977907,uncharacterized LOC142977907,0.13,0.0,10125
+gene-LOC142976636,serine protease inhibitor dipetalogastin-like,0.0,0.0,11014
+gene-LOC142974109,trypsin beta,0.0,0.0,11014
+gene-LOC142975482,uncharacterized LOC142975482,0.0,0.0,11014
+gene-LOC142977330,uncharacterized LOC142977330,0.0,0.0,11014
+gene-LOC142977320,uncharacterized LOC142977320,0.0,0.0,11014
+gene-LOC142976757,kazal-type trypsin inhibitor-like,0.0,0.0,11014
+gene-LOC142979211,uncharacterized LOC142979211,0.0,0.0,11014
+gene-LOC142982654,uncharacterized LOC142982654,0.0,0.0,11014
+gene-LOC142979564,thrombin inhibitor rhodniin-like,0.0,0.0,11014
+gene-LOC142982655,uncharacterized LOC142982655,0.0,0.0,11014
+gene-LOC142982841,uncharacterized LOC142982841,0.0,0.0,11014
+gene-LOC142983271,uncharacterized LOC142983271,0.0,0.0,11014
+gene-LOC142982893,thrombin inhibitor rhodniin-like,0.0,0.0,11014
+gene-LOC142987821,uncharacterized LOC142987821,0.0,0.0,11014
+gene-LOC142983276,uncharacterized LOC142983276,0.0,0.0,11014

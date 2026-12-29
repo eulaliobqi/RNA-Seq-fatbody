@@ -1,0 +1,7 @@
+grupo,n_genes,TPM,pct_da_biblioteca,TPM_maior_gene,melhor_posicao
+tipo tripsina (PF00089),321,7272.6,0.7273,1928.4,126
+peptidase C1 (catepsina),28,1872.2,0.1872,1039.8,195
+com domínio CLIP,15,1633.2,0.1633,1070.4,192
+carboxipeptidase M14,42,897.2,0.0897,473.6,308
+aminopeptidase M1,22,352.7,0.0353,179.4,569
+peptidase M13,5,343.8,0.0344,340.3,370

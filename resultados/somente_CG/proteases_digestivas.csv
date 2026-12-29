@@ -1,0 +1,183 @@
+Geneid,nome_refseq,TPM,pct_da_biblioteca,posicao_no_ranking
+gene-LOC142979967,carboxypeptidase B,318.23,0.0318,384
+gene-LOC142981811,chymotrypsin-like elastase family member 2A,112.88,0.0113,788
+gene-LOC142973897,chymotrypsinogen B-like,93.06,0.0093,892
+gene-LOC142973825,chymotrypsinogen A-like,66.93,0.0067,1117
+gene-LOC142985010,trypsin-1-like,65.39,0.0065,1129
+gene-LOC142985106,trypsin-like,31.67,0.0032,1811
+gene-LOC142977952,trypsin-7,29.13,0.0029,1945
+gene-LOC142977508,trypsin beta,16.16,0.0016,2883
+gene-LOC142973773,aminopeptidase N,6.48,0.0006,4731
+gene-LOC142981666,chymotrypsin-like protease CTRL-1,3.93,0.0004,5726
+gene-LOC142983450,aminopeptidase N-like,3.91,0.0004,5736
+gene-LOC142976211,trypsin CFT-1,3.84,0.0004,5773
+gene-LOC142985132,putative trypsin-6,2.2,0.0002,6892
+gene-LOC142972360,carboxypeptidase A4,1.51,0.0002,7491
+gene-LOC142974115,trypsin-3-like,1.29,0.0001,7732
+gene-LOC142973000,chymotrypsinogen 2,1.13,0.0001,7918
+gene-LOC142977211,trypsin CFT-1-like,0.59,0.0001,8747
+gene-LOC142973774,aminopeptidase N,0.48,0.0,8956
+gene-LOC142975421,trypsin CFT-1,0.34,0.0,9306
+gene-LOC142983168,chymotrypsin-1,0.33,0.0,9355
+gene-LOC142977262,chymotrypsin-1-like,0.3,0.0,9445
+gene-LOC142977164,chymotrypsin-1-like,0.27,0.0,9539
+gene-LOC142980668,carboxypeptidase B,0.25,0.0,9613
+gene-LOC142977368,chymotrypsin-1-like,0.24,0.0,9623
+gene-LOC142976242,"trypsin, alkaline C-like",0.24,0.0,9632
+gene-LOC142984628,trypsin-4,0.22,0.0,9701
+gene-LOC142980480,"trypsin, alkaline C",0.21,0.0,9756
+gene-LOC142978042,trypsin CFT-1-like,0.2,0.0,9798
+gene-LOC142982909,trypsin-7,0.2,0.0,9775
+gene-LOC142975428,trypsin CFT-1-like,0.18,0.0,9869
+gene-LOC142980487,"trypsin, alkaline C-like",0.18,0.0,9884
+gene-LOC142976566,chymotrypsin-like elastase family member 2A,0.17,0.0,9928
+gene-LOC142979321,carboxypeptidase B,0.15,0.0,10027
+gene-LOC142983947,trypsin-like,0.13,0.0,10147
+gene-LOC142982350,trypsin-1-like,0.13,0.0,10135
+gene-LOC142976225,trypsin CFT-1-like,0.13,0.0,10165
+gene-LOC142977254,chymotrypsin-2,0.12,0.0,10184
+gene-LOC142982056,"trypsin, alkaline C",0.12,0.0,10191
+gene-LOC142974236,trypsin,0.1,0.0,10306
+gene-LOC142973877,trypsin-4,0.1,0.0,10341
+gene-LOC142980872,carboxypeptidase B-like,0.08,0.0,10417
+gene-LOC142976563,trypsin-4,0.07,0.0,10495
+gene-LOC142979968,zinc carboxypeptidase A 1,0.05,0.0,10713
+gene-LOC142987075,chymotrypsin-1-like,0.04,0.0,10788
+gene-LOC142975131,"trypsin, alkaline C-like",0.0,0.0,11014
+gene-LOC142975056,"trypsin, alkaline B-like",0.0,0.0,11014
+gene-LOC142974258,trypsin-3-like,0.0,0.0,11014
+gene-LOC142974259,trypsin-7-like,0.0,0.0,11014
+gene-LOC142974260,trypsin-1,0.0,0.0,11014
+gene-LOC142973763,aminopeptidase N,0.0,0.0,11014
+gene-LOC142973589,chymotrypsin-like protease CTRL-1,0.0,0.0,11014
+gene-LOC142974109,trypsin beta,0.0,0.0,11014
+gene-LOC142974114,trypsin-7-like,0.0,0.0,11014
+gene-LOC142974113,trypsin-2-like,0.0,0.0,11014
+gene-LOC142976409,"trypsin, alkaline A-like",0.0,0.0,11014
+gene-LOC142976399,"trypsin, alkaline A-like",0.0,0.0,11014
+gene-LOC142976395,"trypsin, alkaline A-like",0.0,0.0,11014
+gene-LOC142976388,"trypsin, alkaline A-like",0.0,0.0,11014
+gene-LOC142976384,trypsin CFT-1-like,0.0,0.0,11014
+gene-LOC142976380,"trypsin, alkaline C-like",0.0,0.0,11014
+gene-LOC142976375,trypsin CFT-1,0.0,0.0,11014
+gene-LOC142976357,"trypsin, alkaline C-like",0.0,0.0,11014
+gene-LOC142976342,"trypsin, alkaline A-like",0.0,0.0,11014
+gene-LOC142976326,"trypsin, alkaline A",0.0,0.0,11014
+gene-LOC142976321,"trypsin, alkaline B-like",0.0,0.0,11014
+gene-LOC142976311,"trypsin, alkaline A-like",0.0,0.0,11014
+gene-LOC142976303,"trypsin, alkaline C-like",0.0,0.0,11014
+gene-LOC142976292,"trypsin, alkaline A",0.0,0.0,11014
+gene-LOC142976275,"trypsin, alkaline A",0.0,0.0,11014
+gene-LOC142976267,"trypsin, alkaline C-like",0.0,0.0,11014
+gene-LOC142976261,trypsin CFT-1,0.0,0.0,11014
+gene-LOC142976249,trypsin CFT-1-like,0.0,0.0,11014
+gene-LOC142976001,chymotrypsinogen A-like,0.0,0.0,11014
+gene-LOC142976218,"trypsin, alkaline C-like",0.0,0.0,11014
+gene-LOC142975714,trypsin CFT-1-like,0.0,0.0,11014
+gene-LOC142975505,trypsin CFT-1-like,0.0,0.0,11014
+gene-LOC142975571,"trypsin, alkaline B-like",0.0,0.0,11014
+gene-LOC142975585,"trypsin, alkaline A",0.0,0.0,11014
+gene-LOC142975433,"trypsin, alkaline C-like",0.0,0.0,11014
+gene-LOC142975272,trypsin CFT-1-like,0.0,0.0,11014
+gene-LOC142975488,trypsin CFT-1-like,0.0,0.0,11014
+gene-LOC142974261,trypsin-1-like,0.0,0.0,11014
+gene-LOC142974262,trypsin-1-like,0.0,0.0,11014
+gene-LOC142974890,zinc carboxypeptidase A 1,0.0,0.0,11014
+gene-LOC142977034,"trypsin, alkaline A-like",0.0,0.0,11014
+gene-LOC142977033,"trypsin, alkaline C-like",0.0,0.0,11014
+gene-LOC142978152,trypsin-7-like,0.0,0.0,11014
+gene-LOC142977899,trypsin CFT-1-like,0.0,0.0,11014
+gene-LOC142977367,chymotrypsin-2,0.0,0.0,11014
+gene-LOC142977352,trypsin CFT-1-like,0.0,0.0,11014
+gene-LOC142977196,chymotrypsin-2-like,0.0,0.0,11014
+gene-LOC142977178,chymotrypsin-2-like,0.0,0.0,11014
+gene-LOC142979320,carboxypeptidase B,0.0,0.0,11014
+gene-LOC142978937,chymotrypsin BII,0.0,0.0,11014
+gene-LOC142979785,trypsin-like,0.0,0.0,11014
+gene-LOC142979531,trypsin-1,0.0,0.0,11014
+gene-LOC142980475,"trypsin, alkaline C-like",0.0,0.0,11014
+gene-LOC142979971,carboxypeptidase B-like,0.0,0.0,11014
+gene-LOC142980476,"trypsin, alkaline C-like",0.0,0.0,11014
+gene-LOC142980477,"trypsin, alkaline C-like",0.0,0.0,11014
+gene-LOC142978153,trypsin-7-like,0.0,0.0,11014
+gene-LOC142978154,trypsin-3-like,0.0,0.0,11014
+gene-LOC142980479,"trypsin, alkaline B-like",0.0,0.0,11014
+gene-LOC142980478,"trypsin, alkaline C-like",0.0,0.0,11014
+gene-LOC142976894,chymotrypsin-like serine proteinase,0.0,0.0,11014
+gene-LOC142976892,chymotrypsin-1-like,0.0,0.0,11014
+gene-LOC142976586,chymotrypsin-1,0.0,0.0,11014
+gene-LOC142976526,"trypsin, alkaline B-like",0.0,0.0,11014
+gene-LOC142976510,"trypsin, alkaline C-like",0.0,0.0,11014
+gene-LOC142976519,"trypsin, alkaline B-like",0.0,0.0,11014
+gene-LOC142977340,trypsin beta,0.0,0.0,11014
+gene-LOC142977036,"trypsin, alkaline C-like",0.0,0.0,11014
+gene-LOC142976413,"trypsin, alkaline A",0.0,0.0,11014
+gene-LOC142976419,"trypsin, alkaline A-like",0.0,0.0,11014
+gene-LOC142976493,"trypsin, alkaline A-like",0.0,0.0,11014
+gene-LOC142976503,"trypsin, alkaline B-like",0.0,0.0,11014
+gene-LOC142976426,"trypsin, alkaline C-like",0.0,0.0,11014
+gene-LOC142976487,trypsin CFT-1-like,0.0,0.0,11014
+gene-LOC142980777,"trypsin, alkaline C-like",0.0,0.0,11014
+gene-LOC142980776,"trypsin, alkaline C-like",0.0,0.0,11014
+gene-LOC142980775,"trypsin, alkaline C-like",0.0,0.0,11014
+gene-LOC142980747,carboxypeptidase B,0.0,0.0,11014
+gene-LOC142980679,carboxypeptidase B,0.0,0.0,11014
+gene-LOC142980669,carboxypeptidase B-like,0.0,0.0,11014
+gene-LOC142980663,carboxypeptidase B-like,0.0,0.0,11014
+gene-LOC142980604,"trypsin, alkaline C-like",0.0,0.0,11014
+gene-LOC142980483,"trypsin, alkaline C-like",0.0,0.0,11014
+gene-LOC142980519,carboxypeptidase B-like,0.0,0.0,11014
+gene-LOC142980486,"trypsin, alkaline C-like",0.0,0.0,11014
+gene-LOC142980485,"trypsin, alkaline C-like",0.0,0.0,11014
+gene-LOC142980481,"trypsin, alkaline C-like",0.0,0.0,11014
+gene-LOC142980484,"trypsin, alkaline C-like",0.0,0.0,11014
+gene-LOC142980783,trypsin CFT-1-like,0.0,0.0,11014
+gene-LOC142980778,"trypsin, alkaline C-like",0.0,0.0,11014
+gene-LOC142982051,"trypsin, alkaline C-like",0.0,0.0,11014
+gene-LOC142981896,trypsin Blo t 3-like,0.0,0.0,11014
+gene-LOC142982094,"trypsin, alkaline C-like",0.0,0.0,11014
+gene-LOC142982116,"trypsin, alkaline A",0.0,0.0,11014
+gene-LOC142982269,"trypsin, alkaline C-like",0.0,0.0,11014
+gene-LOC142982271,"trypsin, alkaline C-like",0.0,0.0,11014
+gene-LOC142982120,"trypsin, alkaline C-like",0.0,0.0,11014
+gene-LOC142982251,"trypsin, alkaline C-like",0.0,0.0,11014
+gene-LOC142980981,zinc carboxypeptidase A 1,0.0,0.0,11014
+gene-LOC142980871,carboxypeptidase B-like,0.0,0.0,11014
+gene-LOC142980855,zinc carboxypeptidase A 1-like,0.0,0.0,11014
+gene-LOC142981611,carboxypeptidase B,0.0,0.0,11014
+gene-LOC142981761,"trypsin, alkaline A",0.0,0.0,11014
+gene-LOC142981693,trypsin 5G1,0.0,0.0,11014
+gene-LOC142980782,"trypsin, alkaline C",0.0,0.0,11014
+gene-LOC142980779,"trypsin, alkaline B-like",0.0,0.0,11014
+gene-LOC142982885,trypsin 3A1,0.0,0.0,11014
+gene-LOC142982860,trypsin-1-like,0.0,0.0,11014
+gene-LOC142982650,trypsin iota,0.0,0.0,11014
+gene-LOC142982637,trypsin-1-like,0.0,0.0,11014
+gene-LOC142982352,chymotrypsin-1-like,0.0,0.0,11014
+gene-LOC142982384,chymotrypsin-2,0.0,0.0,11014
+gene-LOC142982287,"trypsin, alkaline C-like",0.0,0.0,11014
+gene-LOC142982298,"trypsin, alkaline C-like",0.0,0.0,11014
+gene-LOC142983603,"trypsin, alkaline B-like",0.0,0.0,11014
+gene-LOC142983728,aminopeptidase N-like,0.0,0.0,11014
+gene-LOC142983898,trypsin 3A1-like,0.0,0.0,11014
+gene-LOC142983126,chymotrypsin-like elastase family member 2A,0.0,0.0,11014
+gene-LOC142983572,trypsin CFT-1-like,0.0,0.0,11014
+gene-LOC142983577,"trypsin, alkaline B-like",0.0,0.0,11014
+gene-LOC142983594,"trypsin, alkaline B-like",0.0,0.0,11014
+gene-LOC142983524,aminopeptidase N-like,0.0,0.0,11014
+gene-LOC142984074,carboxypeptidase B-like,0.0,0.0,11014
+gene-LOC142984023,trypsin beta,0.0,0.0,11014
+gene-LOC142983985,trypsin-1,0.0,0.0,11014
+gene-LOC142983918,trypsin-1-like,0.0,0.0,11014
+gene-LOC142983873,trypsin CFT-1,0.0,0.0,11014
+gene-LOC142984834,trypsin,0.0,0.0,11014
+gene-LOC142986390,chymotrypsin-2,0.0,0.0,11014
+gene-LOC142984473,trypsin delta,0.0,0.0,11014
+gene-LOC142986406,trypsin delta,0.0,0.0,11014
+gene-LOC142986498,trypsin V-A-like,0.0,0.0,11014
+gene-LOC142986973,trypsin-5-like,0.0,0.0,11014
+gene-LOC142986583,trypsin-2-like,0.0,0.0,11014
+gene-LOC142987072,trypsin delta-like,0.0,0.0,11014
+gene-LOC142987073,chymotrypsin-1-like,0.0,0.0,11014
+gene-LOC142987074,chymotrypsin-1-like,0.0,0.0,11014
+gene-LOC142987076,chymotrypsin-like,0.0,0.0,11014

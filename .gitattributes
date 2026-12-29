@@ -1,0 +1,8 @@
+* text=auto eol=lf
+
+*.png  binary
+*.pdf  binary
+*.tif  binary
+*.docx binary
+*.npy  binary
+*.faa  text

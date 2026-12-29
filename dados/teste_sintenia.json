@@ -1,0 +1,44 @@
+{
+ "Anticarsia_gemmatalis": {
+  "n_genes": 8,
+  "extensao_obs": 504933,
+  "mediana_nula": 9620683,
+  "p_unilateral": 0.00904954752262387,
+  "scaffold": "NC_134760.1"
+ },
+ "GCF_003590095.1": {
+  "n_genes": 4,
+  "extensao_obs": 51506,
+  "mediana_nula": 7864636,
+  "p_unilateral": 0.039248037598120095,
+  "scaffold": "NC_039478.1"
+ },
+ "GCF_014839805.1": {
+  "n_genes": 3,
+  "extensao_obs": 32709,
+  "mediana_nula": 6796631,
+  "p_unilateral": 0.05689715514224289,
+  "scaffold": "NC_051124.1"
+ },
+ "GCF_023101765.2": {
+  "n_genes": 3,
+  "extensao_obs": 50767,
+  "mediana_nula": 5960633,
+  "p_unilateral": 0.004749762511874406,
+  "scaffold": "NC_064216.1"
+ },
+ "GCF_030269925.1": {
+  "n_genes": 5,
+  "extensao_obs": 81290,
+  "mediana_nula": 10647429,
+  "p_unilateral": 0.0007499625018749063,
+  "scaffold": "NC_085109.1"
+ },
+ "GCF_030705265.1": {
+  "n_genes": 5,
+  "extensao_obs": 56083,
+  "mediana_nula": 7762884,
+  "p_unilateral": 0.0006499675016249188,
+  "scaffold": "NC_087137.1"
+ }
+}

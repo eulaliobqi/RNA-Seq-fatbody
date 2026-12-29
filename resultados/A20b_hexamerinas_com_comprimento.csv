@@ -1,0 +1,11 @@
+gene_id,TPM,nome_refseq,aromaticos_pct,Met_pct,classe_por_composicao,n_aa,razao_vs_mediana,suspeito
+gene-LOC142979297,31899.7,basic juvenile hormone-suppressible protein 2,12.03,6.28,"muito rica em Met (5,8-12%)",748,1.03,False
+gene-LOC142979283,25528.3,basic juvenile hormone-suppressible protein 2,11.87,5.33,"moderadamente rica em Met (3,4-5,4%)",750,1.03,False
+gene-LOC142976192,3514.4,basic juvenile hormone-suppressible protein 1,9.04,7.71,"muito rica em Met (5,8-12%)",752,1.04,False
+gene-LOC142979323,2165.9,basic juvenile hormone-suppressible protein 2,12.12,5.06,"moderadamente rica em Met (3,4-5,4%)",751,1.03,False
+gene-LOC142976188,1329.3,basic juvenile hormone-suppressible protein 1,9.04,7.58,"muito rica em Met (5,8-12%)",752,1.04,False
+gene-LOC142979310,861.3,acidic juvenile hormone-suppressible protein 1,11.58,1.55,fora dos limiares,708,0.98,False
+gene-LOC142979612,712.6,uncharacterized protein LOC142979612,18.75,2.52,arilforina (>15% aromaticos),1387,1.91,True
+gene-LOC142979311,7.5,hexamerin 70b,12.84,2.39,fora dos limiares,670,0.92,False
+gene-LOC142979613,3.2,arylphorin subunit alpha,18.17,2.29,arilforina (>15% aromaticos),699,0.96,False
+gene-LOC142979614,0.6,arylphorin,7.74,2.93,fora dos limiares,1227,1.69,True

@@ -1,0 +1,11 @@
+{
+ "n_universo": 12500,
+ "n_conjuntos": 7264,
+ "n_perm": 10000,
+ "corte_ORA_TPM": 100.0,
+ "gsea_sig": 525,
+ "ora_sig": 670,
+ "ambos": 403,
+ "so_gsea": 122,
+ "so_ora": 267
+}

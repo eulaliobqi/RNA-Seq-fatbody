@@ -1,0 +1,4 @@
+--- contagem de leituras ---
+ID-18_1: 33478105 leituras
+ID-18_2: 33478105 leituras
+CONCLUIDO

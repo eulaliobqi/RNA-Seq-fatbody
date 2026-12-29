@@ -1,0 +1,7 @@
+Geneid,nome_refseq,TPM,pct_da_biblioteca,posicao_no_ranking
+gene-Ldlr,Ldlr,316.14,0.0316,385
+gene-Cow,Cow,9.17,0.0009,4007
+gene-magu,magu,8.86,0.0009,4063
+gene-LOC142981232,uncharacterized LOC142981232,4.13,0.0004,5641
+gene-LOC142984468,thyroglobulin,0.24,0.0,9614
+gene-LOC142978345,uncharacterized LOC142978345,0.0,0.0,11014

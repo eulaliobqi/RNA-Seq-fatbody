@@ -1,0 +1,21 @@
+Geneid,nome_refseq,TPM,pct_da_biblioteca,posicao_no_ranking
+gene-LOC142972296,troponin C,8724.01,0.8724,7
+gene-LOC142977869,troponin C,1951.03,0.1951,124
+gene-LOC142974688,actin-5C,1557.83,0.1558,149
+gene-LOC142974453,muscle LIM protein 1,703.06,0.0703,256
+gene-LOC142974687,"actin, cytoplasmic A3a",259.12,0.0259,443
+gene-LOC142975336,muscle-specific protein 20,202.66,0.0203,523
+gene-LOC142975335,myophilin,96.82,0.0097,874
+gene-LOC142986333,"paramyosin, short form-like",35.2,0.0035,1701
+gene-LOC142978848,actin-binding Rho-activating protein,14.62,0.0015,3069
+gene-LOC142981322,actin maturation protease,9.07,0.0009,4023
+gene-LOC142976826,unconventional myosin-Ia,5.44,0.0005,5095
+gene-LOC142972370,actin-binding protein IPP,4.23,0.0004,5593
+gene-LOC142976376,"myosin regulatory light chain, smooth muscle",3.6,0.0004,5901
+gene-LOC142979028,unconventional myosin-IXa,2.86,0.0003,6364
+gene-LOC142979377,actin nucleation-promoting factor WAS,1.96,0.0002,7057
+gene-LOC142973622,myosin-IIIb,1.28,0.0001,7737
+gene-LOC142987256,myosin-VIIa,0.95,0.0001,8162
+gene-LOC142973754,myophilin,0.15,0.0,10003
+gene-LOC142980758,contactin-5-like,0.0,0.0,11014
+gene-LOC142987805,"troponin C, isoallergen Bla g 6.0101",0.0,0.0,11014

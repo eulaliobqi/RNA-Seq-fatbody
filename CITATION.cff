@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "Se usar este material, cite o repositório como abaixo. Quando o artigo for publicado, cite o artigo."
+title: "Transcriptoma do corpo gorduroso de larva de Anticarsia gemmatalis: código, dados e manuscrito"
+abstract: >-
+  Caracterização descritiva do transcriptoma do corpo gorduroso de larva de
+  Anticarsia gemmatalis (Lepidoptera: Erebidae) a partir de uma única biblioteca
+  de RNA-Seq, com todo o código de análise, os dados intermediários, as figuras e
+  o manuscrito. Inclui a atribuição de classe de dez proteínas de reserva por
+  domínio Pfam, composição de aminoácidos e filogenia de máxima verossimilhança;
+  a microssintenia do agrupamento gênico em seis genomas lepidópteros; o dN/dS
+  par a par entre os parálogos; a transcriptômica comparativa contra quatro
+  espécies; e o repertório endógeno de inibidores de protease do órgão.
+type: software
+authors:
+  - family-names: "dos Santos"
+    given-names: "Eulálio G. D."
+    affiliation: "Departamento de Bioquímica e Biologia Molecular, Universidade Federal de Viçosa, Viçosa, Minas Gerais, Brasil"
+repository-code: "https://github.com/eulaliobqi/RNA-Seq-fatbody"
+license: MIT
+license-url: "https://github.com/eulaliobqi/RNA-Seq-fatbody/blob/main/LICENSE"
+keywords:
+  - Anticarsia gemmatalis
+  - corpo gorduroso
+  - fat body
+  - transcriptoma
+  - RNA-Seq
+  - hexamerina
+  - proteína de reserva
+  - inibidor de protease
+  - serpina
+  - Lepidoptera
+  - controle de pragas
+date-released: "2026-12-29"

@@ -1,0 +1,26 @@
+,valor
+biblioteca,ID-18 (corpo gorduroso com integumento associado)
+n_bibliotecas,1
+n_animais,1
+instar,5o (ultimo) instar larval
+plataforma,Illumina
+leitura,paired-end 2 x 151 pb
+pares_brutos,33478105
+leituras_brutas,66956210
+pares_pos_filtragem,31925253
+leituras_pos_filtragem,63850506
+pct_retido_apos_filtragem,95.36
+comprimento_mediano_pb,151.0
+comprimento_medio_pos_trim_pb,146.4
+gc_pct,47.0
+duplicacao_R1_pct,86.6
+duplicacao_R2_pct,87.2
+leituras_contadas_featureCounts,62114583
+leituras_atribuidas_a_genes,51917334
+pct_atribuido,83.58
+leituras_multimapeadas,6707562
+pct_multimapeado,10.8
+leituras_sem_feature,3140455
+pct_sem_feature,5.06
+genoma_referencia,GCF_050436995.1 (ilAntGemm2 primary)
+genes_anotados,15773
