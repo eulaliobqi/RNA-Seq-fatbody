@@ -45,6 +45,9 @@ for i, d in enumerate(D, 1):
     print(f"{i}. [{len(d):2d}] {d}")
 assert not ruim, f"acima do limite: {ruim}"
 print(f"\n{len(D)} destaques, o mais longo com {max(len(d) for d in D)} caracteres: dentro do limite")
+# manuscrito/ pode nao existir num clone do repositorio publico, onde o texto
+# do artigo esta retido ate a aceitacao: os destaques sao gerados assim mesmo.
+os.makedirs(os.path.join(BASE, "manuscrito"), exist_ok=True)
 io.open(os.path.join(BASE, "manuscrito", "destaques.txt"), "w",
         encoding="utf-8").write("\n".join(D) + "\n")
 

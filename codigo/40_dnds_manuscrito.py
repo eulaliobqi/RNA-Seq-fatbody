@@ -153,6 +153,8 @@ def blocos_de_primeiro_nivel(s, chave):
 
 
 def acrescenta_paragrafo(arq, chave, titulo_contem, texto):
+    if not os.path.exists(arq):            # clone publico sem manuscrito/
+        print(f"  {os.path.basename(arq)}: ausente, pulado"); return
     s = io.open(arq, encoding="utf-8", newline="").read()
     # O texto e gravado ESCAPADO (\uXXXX). Comparar a forma crua so funciona em
     # ingles, que e ASCII; em portugues a guarda nunca casava e o paragrafo era
@@ -175,6 +177,8 @@ def acrescenta_paragrafo(arq, chave, titulo_contem, texto):
 
 
 def insere_tabela(arq, lang):
+    if not os.path.exists(arq):
+        print(f"  {os.path.basename(arq)}: ausente, pulado"); return
     s = io.open(arq, encoding="utf-8", newline="").read()
     rot = "Table 10." if lang == "en" else "Tabela 10."
     if esc(rot) in s:

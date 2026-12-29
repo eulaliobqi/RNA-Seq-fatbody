@@ -150,6 +150,8 @@ def esc(x):
     return json.dumps(x, ensure_ascii=True)
 
 def insere_tabelas(arq, lang):
+    if not os.path.exists(arq):            # clone publico sem manuscrito/
+        print(f"  {os.path.basename(arq)}: ausente, pulado"); return
     s = io.open(arq, encoding="utf-8", newline="").read()
     if '"Table 8."' in s or '"Tabela 8."' in s:
         print(f"  {os.path.basename(arq)}: Tabelas 8 e 9 ja presentes, pulado"); return
