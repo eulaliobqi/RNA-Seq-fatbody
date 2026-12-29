@@ -41,7 +41,9 @@ figuras/     3 figuras (.png e .pdf)
 Reexecutar: `python codigo/01_*.py` … `04_*.py`, na ordem, a partir da raiz.
 
 Manuscrito nos dois idiomas: `node manuscrito/build.js` (sem argumento gera os dois).
-Figuras: `python codigo/24_figuras_CG_en.py` e `codigo/22_*.py`, idem.
+Figuras: `python codigo/41_figuras_revista.py` (as sete, nos dois idiomas).
+Os scripts 22, 24 e a parte gráfica do 37 estão aposentados: escrevem em
+`figuras_v1/` e não valem mais para o manuscrito.
 Auditoria: `codigo/25_auditoria_manuscrito.py` (EN) e `codigo/27_auditoria_PT.py` (PT).
 Estado atual e o que ficou pendente: `ESTADO.md`.
 

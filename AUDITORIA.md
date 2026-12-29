@@ -196,14 +196,30 @@ português segue com 32 verificações, 0 falhas.
 
 ## 4. O que ficou pendente, e por quê
 
-**Onze das 32 referências não são citadas no corpo do texto.** São os artigos de
-ferramenta — fastp, featureCounts, Salmon, InterProScan, KofamScan, DIAMOND,
-MAFFT, trimAl, ModelFinder, UFBoot2, IQ-TREE 3. Os Métodos citam cada programa
-por **nome e versão**, sem autor-ano. A maioria das revistas da Elsevier exige
-que toda referência da lista apareça no texto. Não foi corrigido aqui de
-propósito: a revista ainda não foi escolhida, e a próxima tarefa deste projeto é
-justamente ajustar os Métodos ao guia da revista escolhida. Está registrado para
-ser resolvido junto com a formatação.
+~~**Onze das 32 referências não são citadas no corpo do texto.**~~
+**RESOLVIDO em 29/12/2026, com a revista já escolhida (*J Insect Physiol*).** Ao
+atacar isso a contagem subiu: eram **doze**, não onze — além dos onze artigos de
+ferramenta, **Benjamini & Hochberg (1995)** também nunca era citada, embora o
+procedimento apareça pelo nome nos Métodos. E a verificação no sentido inverso,
+que não havia sido feita, achou mais dois defeitos:
+
+- **`Yang and Nielsen (2000)` era citada no texto e não existia na lista.** Isso
+  é mais grave que o anterior: uma citação sem entrada é erro de submissão em
+  qualquer revista.
+- **Quatro programas citados nos Métodos não tinham referência nenhuma:**
+  FastQC, MultiQC, gffread e o próprio PAML — este último dá a versão de todos
+  os outros programas e não dava a dele.
+- **A lista estava em dois blocos alfabéticos**, 19 biológicas seguidas de 13 de
+  ferramenta, resquício de quando as de ferramenta foram acrescentadas em bloco.
+  Nenhuma revista Elsevier aceita isso.
+
+A lista passou de 32 para **37 entradas**, em uma única sequência alfabética,
+todas citadas, e toda citação do texto com entrada correspondente. Os quatro DOI
+novos foram conferidos no Crossref. A versão do PAML (4.10.10) foi lida do
+`conda-meta` do ambiente que `codigo/servidor/dnds_servidor.sh` ativa, não
+digitada. A auditoria ganhou a seção **J. REFERÊNCIAS**, que verifica as três
+coisas nos dois sentidos — e que foi testada negativamente, para não ser uma
+guarda que nunca morde.
 
 **`resultados/NUMEROS_MANUSCRITO.json` está obsoleto.** Nenhum script o lê e
 nenhum número do manuscrito sai dele; ele guarda valores da fase anterior do
@@ -231,10 +247,109 @@ python codigo/23_somente_corpo_gorduroso.py
 python codigo/38_tabela_familias.py
 python codigo/31_destaques.py
 node  manuscrito/build.js
-python codigo/25_auditoria_manuscrito.py    # espera-se: 117 OK, 0 falhas
+python codigo/41_figuras_revista.py         # as seis figuras, nos dois idiomas
+python codigo/25_auditoria_manuscrito.py    # espera-se: 147 OK, 0 falhas
 python codigo/27_auditoria_PT.py            # espera-se:  32 OK, 0 falhas
 ```
 
 Os scripts de recálculo independente usados nesta auditoria não ficam no
 repositório de propósito: uma auditoria que vira parte do projeto deixa de ser
 independente na próxima vez. O que ficou são os quatro guardas da seção 3.
+
+
+---
+
+## Rodada de 29/12/2026 — as figuras
+
+A auditoria anterior conferiu o texto e as tabelas contra os CSV, mas **não
+olhou as figuras**. Olhando, duas delas publicavam número que o texto já tinha
+corrigido:
+
+| figura | trazia | valor conferido | origem do erro |
+|---|---|---|---|
+| Figura 2 | `n = 181` inibidores | **187** | `n_genes` digitado no script 24, linha 185 |
+| Figura 5C | `0,11%` e posição `363` | **0,0763%** e posição **384** | `vals` e `ranks` digitados no script 24, linha 302 |
+
+São os valores de antes da correção das onze serpinas. O texto, a Tabela 4 e o
+`FAMILIAS_resumo.json` já diziam 187 / 0,0763% / 384 desde 28/12. A regra 2 do
+projeto — nenhum número vai para o texto sem ser conferido no CSV — não estava
+valendo dentro das figuras.
+
+Um terceiro defeito é de natureza diferente: **a Figura 4 mostrava a árvore
+errada**. Desenhava `hexamerinas_nj.nwk`, de neighbour-joining, enquanto os
+Métodos, os Resultados e a própria legenda descrevem a árvore de máxima
+verossimilhança do IQ-TREE (Q.PFAM+F+R4, lnL −41.478,26) e afirmavam que os nós
+traziam SH-aLRT / bootstrap ultrarrápido. A figura não trazia suporte nenhum.
+O arquivo certo, `hexamerinas_ml.treefile`, existia desde 28/12.
+
+E uma correção de número: o manuscrito dizia SH-aLRT **95,5**–100 e UFBoot
+96–100 para "todo nó que atribui um gene a uma classe". Os dois intervalos vêm
+de conjuntos de nós diferentes (95,5 é o mínimo dos nós-pai; 96 é o mínimo dos
+nós que unem o gene a uma referência). Sob um critério único — o menor clado
+que contém o gene e ao menos uma referência nomeada de outra espécie, seis nós
+— o intervalo é **95,1–100 e 96–100**. Corrigido no texto e na legenda.
+
+### Guardas acrescentados (seção K da auditoria)
+
+Recalculam da fonte, não do texto: 321 genes com domínio de tripsina, 116
+detectados, 57,5% nos três maiores, 187 inibidores únicos, os seis nós de
+atribuição e seu intervalo de suporte, e — para cada uma das seis figuras — a
+existência do TIFF, do PDF e do PNG e a ausência de fonte Type 3 no PDF.
+Testados negativamente: escondido o TIFF da Figura 6, a auditoria falha e
+nomeia o arquivo.
+
+### Segunda passada do mesmo dia — anotação, GO e KEGG
+
+A pergunta que abriu esta passada foi: onde estão, no manuscrito, os resultados
+de anotação, enriquecimento, GO e KEGG? Resposta: **só em texto corrido**.
+A seção 3.12 é a mais densa em números do artigo inteiro e não tinha figura nem
+tabela; a 3.11, sobre a fração não anotada, também não.
+
+**Erro encontrado e corrigido.** Os Métodos e a seção 3.12 chamavam os 7.264
+conjuntos testados de "conjuntos do Gene Ontology". Não são: **6.560 são termos
+GO e 704 são domínios Pfam** — o script 28 sempre testou os dois juntos.
+O mesmo valia para os 403 significativos nos dois testes: **380 GO e 23 Pfam**.
+Corrigido nos dois idiomas.
+
+**Renumeração obrigatória.** O enriquecimento é citado na seção 3.12 e a
+sintenia só na 3.13. Pela ordem de aparição, o enriquecimento passou a ser a
+**Figura 6** e a sintenia, a **Figura 7**. Conferido por leitura do `.docx`
+pronto: a ordem de primeira citação no corpo é 1→7, sem salto, e as sete são
+citadas.
+
+**Dois números que pareciam errados e não estavam.** O `525` da seção 3.12 é
+`q_BH < 0,05` **e** `NES > 0` (script 28, linha 145); recalcular só por `q_BH`
+dá 617 e teria produzido uma correção falsa. O "um gene em sete sem domínio e
+sem nome informativo" dá 2.238/15.773 = 14,2% = 1 em 7,0 pela definição do
+próprio projeto (`codigo/09`, bloco A16); um regex mais estrito dá 1 em 5,2,
+mas não é o critério usado no artigo.
+
+**Dado estagnado no disco.** O `codigo/36_kegg.py` já gravava a coluna
+`nao_se_aplica`, mas os CSV em `resultados/kegg/` eram anteriores à correção.
+Reexecutado: a figura agora lê a marca do CSV em vez de repetir a regra.
+As contagens não mudaram (38 / 19 / 14).
+
+### Guardas acrescentados nesta passada
+
+A seção K passou de seis para sete figuras e ganhou a conferência do
+enriquecimento, toda recalculada da fonte: 7.264 = 6.560 GO + 704 Pfam;
+525 / 670 / 403; dos 403, 380 GO e 23 Pfam; 38 / 19 / 14 vias KEGG com a marca
+`nao_se_aplica` lida do CSV; e a cobertura da anotação (15.773 genes, 12.303
+com Pfam, 5.583 com nome informativo, 2.238 sem nada).
+
+### Um terceiro defeito do mesmo tipo, achado ao reconstruir o Word
+
+O `manuscrito/build.js` trazia a **lista de figuras digitada**, e ela ainda
+apontava para `fig_sintenia.png`. Depois da renumeração, o `.docx` saiu com
+**seis imagens para sete legendas** e um marcador `[figura ausente]` no lugar
+da sexta — sem erro, sem aviso. É a mesma falha que gerou os números errados
+nas Figuras 2 e 5C: um valor digitado à mão onde havia uma fonte para ler.
+
+Corrigido na raiz: o `build.js` agora **lê o diretório**, ordena por número e
+**aborta** se a contagem não bater com a das legendas. Testado negativamente —
+escondido o PNG da Figura 7, a construção para em vez de entregar um Word
+incompleto. Guarda nova na seção K: o `.docx` de cada idioma tem de carregar
+sete imagens, e o texto não pode conter o marcador de figura ausente.
+
+**Resultado: 159 verificações OK, 0 falhas** (eram 147 na passada anterior e
+121 antes das figuras). A auditoria do português segue em 32 OK, 0 falhas.

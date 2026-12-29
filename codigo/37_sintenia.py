@@ -5,6 +5,11 @@
 
 Entrada: dados/sintenia_bruta.json (ortologos reciprocos e posicoes, do
 servidor), dados/teste_sintenia.json e dados/teste_cluster7.json (permutacao).
+
+   SUPERSEDIDO em 29/12/2026 por codigo/41_figuras_revista.py, que gera as
+   seis figuras do manuscrito no padrao da revista. Este script continua
+   aqui pelo historico, mas escreve em figuras_v1/ para nao sobrescrever
+   as figuras boas. Ver ESTADO.md.
 """
 import sys
 if hasattr(sys.stdout, "reconfigure"):   # console Windows em cp1252
@@ -115,7 +120,7 @@ def desenha(lang):
     ax.set_title(L["tit"], fontsize=10.4, pad=10, color="#1b2838")
     ax.text(0, y + 0.35, L["leg"], fontsize=7.6, color="#5d6d7e")
     plt.tight_layout()
-    pa = os.path.join(BASE, "figuras_en" if lang == "en" else "figuras_pt")
+    pa = os.path.join(BASE, "figuras_v1", "en" if lang == "en" else "pt")
     os.makedirs(pa, exist_ok=True)
     for ext in ("png", "pdf"):
         fig.savefig(os.path.join(pa, f"fig_sintenia.{ext}"), dpi=300,

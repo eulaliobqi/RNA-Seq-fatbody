@@ -210,7 +210,8 @@ integumento associado* — nunca como corpo gorduroso puro.
 │   ├── familias/         uma tabela por família gênica
 │   ├── sintenia/ duplicacao/ dnds/ comparativa/ imunidade/
 │
-├── figuras_en/ figuras_pt/   as 6 figuras do manuscrito (.png e .pdf), nos dois idiomas
+├── figuras_en/ figuras_pt/   as 7 figuras do manuscrito (.tif 600 dpi, .pdf vetorial, .png), nos dois idiomas
+├── figuras_v1/               figuras da versão anterior, mantidas só pelo histórico
 ├── figuras/                  figuras da fase 1; histórico
 ├── filogenia/                sequências, alinhamento aparado, árvore ML e log do IQ-TREE
 ├── manuscrito/               ★ o entregável — RETIDO ate a aceitacao (caixa no topo)
@@ -264,8 +265,7 @@ números inconsistentes, não um erro.
 ```bash
 python codigo/34_familias_canonicas.py      # ★ fonte única de verdade, roda primeiro
 python codigo/23_somente_corpo_gorduroso.py # perfil da biblioteca
-python codigo/24_figuras_CG_en.py           # Figuras 1, 2, 3, 5 (EN e PT)
-python codigo/22_figuras_manuscrito_en.py   # Figura 4
+python codigo/41_figuras_revista.py         # as 7 figuras, EN e PT
 python codigo/31_destaques.py               # os 5 destaques, dos CSV
 python codigo/38_tabela_familias.py         # Tabela 4
 python codigo/39_comparativa_manuscrito.py  # Tabelas 8 e 9

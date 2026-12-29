@@ -6,8 +6,12 @@ __pycache__/
 venv/
 
 # TIFF de submissao: ~100 MB no total, regeneraveis com
-#   python codigo/24_figuras_CG_en.py  e  codigo/22_figuras_manuscrito_en.py
+#   python codigo/41_figuras_revista.py
 *.tif
+
+# figuras da versao 1, substituidas em 29/12 e mantidas so para conferencia
+# local; regeneraveis pelos scripts 22, 24 e 37, que seguem no repositorio
+figuras_v1/
 
 # ontologia GO: download publico de 32 MB, ver README secao 6
 dados/go-basic.obo

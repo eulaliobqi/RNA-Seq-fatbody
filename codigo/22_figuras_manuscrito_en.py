@@ -10,6 +10,11 @@ gera APENAS a arvore, que nao usa as bibliotecas de intestino.
 Frontiers: 300 dpi, RGB, largura 85 mm (1 coluna) ou 180 mm (2 colunas),
 altura <= 1 pagina, menor texto >= 8 pt, linhas >= 2 pt, paineis (A), (B)...
 Saida em .tif (formato aceito) e .pdf.
+
+   SUPERSEDIDO em 29/12/2026 por codigo/41_figuras_revista.py, que gera as
+   seis figuras do manuscrito no padrao da revista. Este script continua
+   aqui pelo historico, mas escreve em figuras_v1/ para nao sobrescrever
+   as figuras boas. Ver ESTADO.md.
 """
 import sys
 if hasattr(sys.stdout, "reconfigure"):   # console Windows em cp1252
@@ -86,7 +91,7 @@ def gera():
 
 for _l in IDIOMAS:
     LANG = _l
-    FIG = os.path.join(BASE, "figuras_en" if _l == "en" else "figuras_pt")
+    FIG = os.path.join(BASE, "figuras_v1", "en" if _l == "en" else "pt")
     os.makedirs(FIG, exist_ok=True)
     print(f"[{_l}] -> {os.path.basename(FIG)}/")
     gera()

@@ -1,0 +1,1342 @@
+gene_id,familia,grupo,TPM,posicao,nome_refseq
+gene-LOC142976188,proteína de reserva (hexamerina),reserva,1329.26,166,basic juvenile hormone-suppressible protein 1
+gene-LOC142976192,proteína de reserva (hexamerina),reserva,3514.39,80,basic juvenile hormone-suppressible protein 1
+gene-LOC142979283,proteína de reserva (hexamerina),reserva,25528.26,2,basic juvenile hormone-suppressible protein 2
+gene-LOC142979297,proteína de reserva (hexamerina),reserva,31899.69,1,basic juvenile hormone-suppressible protein 2
+gene-LOC142979310,proteína de reserva (hexamerina),reserva,861.27,229,acidic juvenile hormone-suppressible protein 1
+gene-LOC142979311,proteína de reserva (hexamerina),reserva,7.48,4433,hexamerin 70b
+gene-LOC142979323,proteína de reserva (hexamerina),reserva,2165.92,115,basic juvenile hormone-suppressible protein 2
+gene-LOC142979612,proteína de reserva (hexamerina),reserva,712.6,253,uncharacterized LOC142979612
+gene-LOC142979613,proteína de reserva (hexamerina),reserva,3.24,6109,arylphorin subunit alpha
+gene-LOC142979614,proteína de reserva (hexamerina),reserva,0.56,8801,arylphorin
+gene-PPO1,profenoloxidase (PPO),melanização,1.1,7948,
+gene-PPO2,profenoloxidase (PPO),melanização,12.97,3284,
+gene-LOC142974027,proteína ribossomal,tradução,0.0,11014,ribosomal protein S6 kinase alpha-4-like
+gene-LOC142983131,proteína ribossomal,tradução,0.35,9294,ribosomal protein S6 kinase-like 1
+gene-LOC142984224,proteína ribossomal,tradução,8.48,4155,ribosomal protein S6 kinase alpha-5
+gene-RpL10,proteína ribossomal,tradução,4700.04,42,
+gene-RpL10Ab,proteína ribossomal,tradução,4513.04,48,
+gene-RpL11,proteína ribossomal,tradução,4719.51,40,
+gene-RpL12,proteína ribossomal,tradução,3865.26,66,
+gene-RpL13,proteína ribossomal,tradução,3451.6,82,
+gene-RpL13A,proteína ribossomal,tradução,4394.05,53,
+gene-RpL14,proteína ribossomal,tradução,4374.17,54,
+gene-RpL15,proteína ribossomal,tradução,3049.12,99,
+gene-RpL17,proteína ribossomal,tradução,4145.27,61,
+gene-RpL18,proteína ribossomal,tradução,4656.3,45,
+gene-RpL18A,proteína ribossomal,tradução,4441.09,52,
+gene-RpL19,proteína ribossomal,tradução,5637.15,22,
+gene-RpL21,proteína ribossomal,tradução,4611.68,46,
+gene-RpL22,proteína ribossomal,tradução,4058.09,63,
+gene-RpL23,proteína ribossomal,tradução,6949.69,12,
+gene-RpL23A,proteína ribossomal,tradução,3327.03,87,
+gene-RpL24,proteína ribossomal,tradução,4673.14,44,
+gene-RpL26,proteína ribossomal,tradução,3093.29,94,
+gene-RpL27,proteína ribossomal,tradução,5193.02,27,
+gene-RpL27A,proteína ribossomal,tradução,5765.63,21,
+gene-RpL28,proteína ribossomal,tradução,4058.84,62,
+gene-RpL29,proteína ribossomal,tradução,2324.99,112,
+gene-RpL3,proteína ribossomal,tradução,4743.5,39,
+gene-RpL30,proteína ribossomal,tradução,3229.74,91,
+gene-RpL31,proteína ribossomal,tradução,5356.77,26,
+gene-RpL32,proteína ribossomal,tradução,3648.78,74,
+gene-RpL34,proteína ribossomal,tradução,3591.27,76,
+gene-RpL35,proteína ribossomal,tradução,4161.75,60,
+gene-RpL35A,proteína ribossomal,tradução,3849.49,67,
+gene-RpL36,proteína ribossomal,tradução,3480.92,81,
+gene-RpL36A,proteína ribossomal,tradução,3274.79,89,
+gene-RpL37A,proteína ribossomal,tradução,1545.72,151,
+gene-RpL38,proteína ribossomal,tradução,1677.31,139,
+gene-RpL39,proteína ribossomal,tradução,1330.57,165,
+gene-RpL4,proteína ribossomal,tradução,4456.33,50,
+gene-RpL40,proteína ribossomal,tradução,3443.42,83,
+gene-RpL5,proteína ribossomal,tradução,5088.94,29,
+gene-RpL6,proteína ribossomal,tradução,4881.34,35,
+gene-RpL7,proteína ribossomal,tradução,4444.95,51,
+gene-RpL7A,proteína ribossomal,tradução,6268.98,13,
+gene-RpL8,proteína ribossomal,tradução,4286.19,56,
+gene-RpL9,proteína ribossomal,tradução,3762.12,69,
+gene-RpLP0,proteína ribossomal,tradução,4860.81,36,
+gene-RpLP1,proteína ribossomal,tradução,4026.49,64,
+gene-RpLP2,proteína ribossomal,tradução,3756.08,70,
+gene-RpS10b,proteína ribossomal,tradução,2573.39,107,
+gene-RpS11,proteína ribossomal,tradução,3668.06,73,
+gene-RpS12,proteína ribossomal,tradução,2566.15,108,
+gene-RpS13,proteína ribossomal,tradução,3685.4,72,
+gene-RpS14,proteína ribossomal,tradução,3610.66,75,
+gene-RpS15,proteína ribossomal,tradução,4950.77,32,
+gene-RpS15A,proteína ribossomal,tradução,3584.94,77,
+gene-RpS16,proteína ribossomal,tradução,4586.82,47,
+gene-RpS17,proteína ribossomal,tradução,3071.27,96,
+gene-RpS18,proteína ribossomal,tradução,3022.48,100,
+gene-RpS19a,proteína ribossomal,tradução,364.11,351,
+gene-RpS2,proteína ribossomal,tradução,4273.55,57,
+gene-RpS20,proteína ribossomal,tradução,3514.98,79,
+gene-RpS21,proteína ribossomal,tradução,1949.98,125,
+gene-RpS23,proteína ribossomal,tradução,5541.52,23,
+gene-RpS24,proteína ribossomal,tradução,3058.83,97,
+gene-RpS25,proteína ribossomal,tradução,5861.31,20,
+gene-RpS26,proteína ribossomal,tradução,5124.26,28,
+gene-RpS27,proteína ribossomal,tradução,3188.64,93,
+gene-RpS27A,proteína ribossomal,tradução,4900.83,34,
+gene-RpS28b,proteína ribossomal,tradução,3971.52,65,
+gene-RpS29,proteína ribossomal,tradução,640.45,271,
+gene-RpS3,proteína ribossomal,tradução,4249.25,58,
+gene-RpS30,proteína ribossomal,tradução,3372.99,85,
+gene-RpS3A,proteína ribossomal,tradução,7845.36,9,
+gene-RpS4,proteína ribossomal,tradução,4928.8,33,
+gene-RpS5,proteína ribossomal,tradução,3775.36,68,
+gene-RpS6,proteína ribossomal,tradução,5509.27,24,
+gene-RpS7,proteína ribossomal,tradução,5490.22,25,
+gene-RpS8,proteína ribossomal,tradução,4798.33,38,
+gene-RpS9,proteína ribossomal,tradução,4954.4,31,
+gene-LOC142977148,proteassoma,proteólise,2115.6,117,proteasome subunit beta type-2
+gene-LOC142977167,proteassoma,proteólise,0.0,11014,proteasome subunit beta type-2
+gene-LOC142978566,proteassoma,proteólise,1190.87,183,proteasome subunit alpha type-6
+gene-LOC142979838,proteassoma,proteólise,0.0,11014,uncharacterized LOC142979838
+gene-LOC142982640,proteassoma,proteólise,0.14,10095,proteasome subunit alpha type-7-1-like
+gene-Prosalpha2,proteassoma,proteólise,2306.3,113,
+gene-Prosalpha3,proteassoma,proteólise,1836.4,131,
+gene-Prosalpha4,proteassoma,proteólise,1882.48,128,
+gene-Prosalpha5,proteassoma,proteólise,603.69,276,
+gene-Prosalpha6,proteassoma,proteólise,957.57,216,
+gene-Prosalpha7,proteassoma,proteólise,1627.5,140,
+gene-Prosbeta1,proteassoma,proteólise,1299.13,170,
+gene-Prosbeta2,proteassoma,proteólise,1565.64,148,
+gene-Prosbeta3,proteassoma,proteólise,1888.45,127,
+gene-Prosbeta5,proteassoma,proteólise,2188.77,114,
+gene-Prosbeta6,proteassoma,proteólise,1688.48,137,
+gene-Prosbeta7,proteassoma,proteólise,2519.99,110,
+gene-EloB,ubiquitina,proteólise,86.62,928,
+gene-Herp,ubiquitina,proteólise,1.86,7154,
+gene-LOC142973209,ubiquitina,proteólise,15.18,3000,ubiquitin-like protein 4A
+gene-LOC142975841,ubiquitina,proteólise,1.76,7241,ubiquitin domain-containing protein 2
+gene-LOC142976039,ubiquitina,proteólise,0.23,9657,uncharacterized LOC142976039
+gene-LOC142976781,ubiquitina,proteólise,16.35,2870,transmembrane and ubiquitin-like domain-containing protein 1
+gene-LOC142976830,ubiquitina,proteólise,0.0,11014,IQ motif and ubiquitin-like domain-containing protein
+gene-LOC142978384,ubiquitina,proteólise,398.91,337,ubiquitin domain-containing protein UBFD1
+gene-LOC142978729,ubiquitina,proteólise,455.8,312,polyubiquitin-C
+gene-LOC142979003,ubiquitina,proteólise,1065.58,194,polyubiquitin-C
+gene-LOC142979083,ubiquitina,proteólise,116.07,766,ubiquitin-like protein 7
+gene-LOC142979516,ubiquitina,proteólise,25.71,2142,uncharacterized LOC142979516
+gene-LOC142980441,ubiquitina,proteólise,4.34,5550,NEDD8 ultimate buster 1
+gene-LOC142986341,ubiquitina,proteólise,2.13,6944,E3 ubiquitin-protein ligase UHRF1
+gene-LOC142986676,ubiquitina,proteólise,35.76,1678,uncharacterized LOC142986676
+gene-LOC142987553,ubiquitina,proteólise,13.9,3160,uncharacterized LOC142987553
+gene-Nedd8,ubiquitina,proteólise,236.4,471,
+gene-Rad23,ubiquitina,proteólise,1183.41,186,
+gene-RpL40,ubiquitina,proteólise,3443.42,83,
+gene-RpS27A,ubiquitina,proteólise,4900.83,34,
+gene-RpS30,ubiquitina,proteólise,3372.99,85,
+gene-Sc2,ubiquitina,proteólise,70.11,1081,
+gene-Sf3a1,ubiquitina,proteólise,33.9,1744,
+gene-TBCB,ubiquitina,proteólise,22.41,2344,
+gene-Tbce,ubiquitina,proteólise,37.48,1630,
+gene-Ublcp1,ubiquitina,proteólise,4.29,5564,
+gene-Ubqn,ubiquitina,proteólise,44.03,1445,
+gene-Yod1,ubiquitina,proteólise,28.01,2000,
+gene-mlt,ubiquitina,proteólise,12.68,3336,
+gene-rngo,ubiquitina,proteólise,450.94,316,
+gene-stx,ubiquitina,proteólise,12.83,3311,
+gene-ubl,ubiquitina,proteólise,36.81,1648,
+gene-BAEE,protease tipo tripsina (todas),protease,96.68,877,
+gene-CLIP11,protease tipo tripsina (todas),protease,485.25,302,
+gene-CLIP3,protease tipo tripsina (todas),protease,6.92,4587,
+gene-CLIP4,protease tipo tripsina (todas),protease,22.46,2342,
+gene-Coc,protease tipo tripsina (todas),protease,0.24,9616,
+gene-Corin,protease tipo tripsina (todas),protease,0.02,10934,
+gene-LOC142972333,protease tipo tripsina (todas),protease,3.14,6175,atrial natriuretic peptide-converting enzyme
+gene-LOC142972507,protease tipo tripsina (todas),protease,0.0,11014,granzyme-like protein 1
+gene-LOC142973000,protease tipo tripsina (todas),protease,1.13,7918,chymotrypsinogen 2
+gene-LOC142973331,protease tipo tripsina (todas),protease,0.87,8285,hemolymph lipopolysaccharide-binding protein-like
+gene-LOC142973589,protease tipo tripsina (todas),protease,0.0,11014,chymotrypsin-like protease CTRL-1
+gene-LOC142973725,protease tipo tripsina (todas),protease,43.92,1449,prostasin
+gene-LOC142973802,protease tipo tripsina (todas),protease,1928.37,126,uncharacterized LOC142973802
+gene-LOC142973825,protease tipo tripsina (todas),protease,66.93,1117,chymotrypsinogen A-like
+gene-LOC142973832,protease tipo tripsina (todas),protease,0.0,11014,serine protease SP24D-like
+gene-LOC142973877,protease tipo tripsina (todas),protease,0.1,10341,trypsin-4
+gene-LOC142973897,protease tipo tripsina (todas),protease,93.06,892,chymotrypsinogen B-like
+gene-LOC142974088,protease tipo tripsina (todas),protease,0.0,11014,inactive CLIP domain-containing serine protease A3
+gene-LOC142974109,protease tipo tripsina (todas),protease,0.0,11014,trypsin beta
+gene-LOC142974113,protease tipo tripsina (todas),protease,0.0,11014,trypsin-2-like
+gene-LOC142974114,protease tipo tripsina (todas),protease,0.0,11014,trypsin-7-like
+gene-LOC142974115,protease tipo tripsina (todas),protease,1.29,7732,trypsin-3-like
+gene-LOC142974202,protease tipo tripsina (todas),protease,0.04,10745,uncharacterized LOC142974202
+gene-LOC142974236,protease tipo tripsina (todas),protease,0.1,10306,trypsin
+gene-LOC142974258,protease tipo tripsina (todas),protease,0.0,11014,trypsin-3-like
+gene-LOC142974259,protease tipo tripsina (todas),protease,0.0,11014,trypsin-7-like
+gene-LOC142974260,protease tipo tripsina (todas),protease,0.0,11014,trypsin-1
+gene-LOC142974261,protease tipo tripsina (todas),protease,0.0,11014,trypsin-1-like
+gene-LOC142974262,protease tipo tripsina (todas),protease,0.0,11014,trypsin-1-like
+gene-LOC142975017,protease tipo tripsina (todas),protease,0.12,10174,phenoloxidase-activating enzyme
+gene-LOC142975056,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline B-like"
+gene-LOC142975112,protease tipo tripsina (todas),protease,13.17,3262,uncharacterized LOC142975112
+gene-LOC142975131,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142975207,protease tipo tripsina (todas),protease,0.0,11014,transmembrane protease serine 9-like
+gene-LOC142975259,protease tipo tripsina (todas),protease,0.0,11014,brachyurin
+gene-LOC142975272,protease tipo tripsina (todas),protease,0.0,11014,trypsin CFT-1-like
+gene-LOC142975290,protease tipo tripsina (todas),protease,325.82,377,phenoloxidase-activating enzyme 1
+gene-LOC142975421,protease tipo tripsina (todas),protease,0.34,9306,trypsin CFT-1
+gene-LOC142975428,protease tipo tripsina (todas),protease,0.18,9869,trypsin CFT-1-like
+gene-LOC142975433,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142975488,protease tipo tripsina (todas),protease,0.0,11014,trypsin CFT-1-like
+gene-LOC142975505,protease tipo tripsina (todas),protease,0.0,11014,trypsin CFT-1-like
+gene-LOC142975571,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline B-like"
+gene-LOC142975585,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline A"
+gene-LOC142975714,protease tipo tripsina (todas),protease,0.0,11014,trypsin CFT-1-like
+gene-LOC142976001,protease tipo tripsina (todas),protease,0.0,11014,chymotrypsinogen A-like
+gene-LOC142976211,protease tipo tripsina (todas),protease,3.84,5773,trypsin CFT-1
+gene-LOC142976218,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142976225,protease tipo tripsina (todas),protease,0.13,10165,trypsin CFT-1-like
+gene-LOC142976242,protease tipo tripsina (todas),protease,0.24,9632,"trypsin, alkaline C-like"
+gene-LOC142976249,protease tipo tripsina (todas),protease,0.0,11014,trypsin CFT-1-like
+gene-LOC142976261,protease tipo tripsina (todas),protease,0.0,11014,trypsin CFT-1
+gene-LOC142976267,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142976275,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline A"
+gene-LOC142976292,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline A"
+gene-LOC142976297,protease tipo tripsina (todas),protease,0.0,11014,kallikrein 1-related peptidase b9
+gene-LOC142976298,protease tipo tripsina (todas),protease,0.0,11014,complement factor D-like
+gene-LOC142976303,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142976311,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline A-like"
+gene-LOC142976326,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline A"
+gene-LOC142976342,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline A-like"
+gene-LOC142976357,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142976359,protease tipo tripsina (todas),protease,0.0,11014,achelase-1-like
+gene-LOC142976372,protease tipo tripsina (todas),protease,0.0,11014,prostasin
+gene-LOC142976375,protease tipo tripsina (todas),protease,0.0,11014,trypsin CFT-1
+gene-LOC142976380,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142976384,protease tipo tripsina (todas),protease,0.0,11014,trypsin CFT-1-like
+gene-LOC142976388,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline A-like"
+gene-LOC142976395,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline A-like"
+gene-LOC142976399,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline A-like"
+gene-LOC142976409,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline A-like"
+gene-LOC142976413,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline A"
+gene-LOC142976419,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline A-like"
+gene-LOC142976426,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142976446,protease tipo tripsina (todas),protease,7.06,4553,scolexin B
+gene-LOC142976487,protease tipo tripsina (todas),protease,0.0,11014,trypsin CFT-1-like
+gene-LOC142976493,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline A-like"
+gene-LOC142976503,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline B-like"
+gene-LOC142976510,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142976519,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline B-like"
+gene-LOC142976526,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline B-like"
+gene-LOC142976563,protease tipo tripsina (todas),protease,0.07,10495,trypsin-4
+gene-LOC142976566,protease tipo tripsina (todas),protease,0.17,9928,chymotrypsin-like elastase family member 2A
+gene-LOC142976586,protease tipo tripsina (todas),protease,0.0,11014,chymotrypsin-1
+gene-LOC142976595,protease tipo tripsina (todas),protease,0.0,11014,uncharacterized LOC142976595
+gene-LOC142976816,protease tipo tripsina (todas),protease,144.44,652,transmembrane protease serine 9-like
+gene-LOC142976817,protease tipo tripsina (todas),protease,184.52,557,transmembrane protease serine 9-like
+gene-LOC142976887,protease tipo tripsina (todas),protease,45.76,1413,collagenase
+gene-LOC142976888,protease tipo tripsina (todas),protease,0.0,11014,brachyurin-like
+gene-LOC142976889,protease tipo tripsina (todas),protease,0.0,11014,brachyurin-like
+gene-LOC142976890,protease tipo tripsina (todas),protease,0.33,9341,brachyurin-like
+gene-LOC142976891,protease tipo tripsina (todas),protease,0.0,11014,brachyurin-like
+gene-LOC142976892,protease tipo tripsina (todas),protease,0.0,11014,chymotrypsin-1-like
+gene-LOC142976894,protease tipo tripsina (todas),protease,0.0,11014,chymotrypsin-like serine proteinase
+gene-LOC142976976,protease tipo tripsina (todas),protease,0.18,9857,uncharacterized LOC142976976
+gene-LOC142976981,protease tipo tripsina (todas),protease,0.0,11014,collagenase
+gene-LOC142976993,protease tipo tripsina (todas),protease,0.0,11014,brachyurin
+gene-LOC142977012,protease tipo tripsina (todas),protease,0.0,11014,collagenase-like
+gene-LOC142977033,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142977034,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline A-like"
+gene-LOC142977036,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142977114,protease tipo tripsina (todas),protease,1.34,7686,CLIP domain-containing serine protease B4
+gene-LOC142977152,protease tipo tripsina (todas),protease,0.0,11014,brachyurin
+gene-LOC142977164,protease tipo tripsina (todas),protease,0.27,9539,chymotrypsin-1-like
+gene-LOC142977178,protease tipo tripsina (todas),protease,0.0,11014,chymotrypsin-2-like
+gene-LOC142977192,protease tipo tripsina (todas),protease,0.33,9342,brachyurin
+gene-LOC142977193,protease tipo tripsina (todas),protease,0.0,11014,collagenase-like
+gene-LOC142977194,protease tipo tripsina (todas),protease,0.0,11014,brachyurin
+gene-LOC142977195,protease tipo tripsina (todas),protease,0.0,11014,collagenase
+gene-LOC142977196,protease tipo tripsina (todas),protease,0.0,11014,chymotrypsin-2-like
+gene-LOC142977211,protease tipo tripsina (todas),protease,0.59,8747,trypsin CFT-1-like
+gene-LOC142977212,protease tipo tripsina (todas),protease,0.0,11014,collagenase-like
+gene-LOC142977213,protease tipo tripsina (todas),protease,0.0,11014,collagenase
+gene-LOC142977217,protease tipo tripsina (todas),protease,0.0,11014,collagenase-like
+gene-LOC142977237,protease tipo tripsina (todas),protease,0.0,11014,brachyurin-like
+gene-LOC142977241,protease tipo tripsina (todas),protease,0.0,11014,collagenase-like
+gene-LOC142977254,protease tipo tripsina (todas),protease,0.12,10184,chymotrypsin-2
+gene-LOC142977262,protease tipo tripsina (todas),protease,0.3,9445,chymotrypsin-1-like
+gene-LOC142977338,protease tipo tripsina (todas),protease,0.0,11014,collagenase-like
+gene-LOC142977339,protease tipo tripsina (todas),protease,0.06,10591,collagenase
+gene-LOC142977340,protease tipo tripsina (todas),protease,0.0,11014,trypsin beta
+gene-LOC142977341,protease tipo tripsina (todas),protease,0.0,11014,collagenase
+gene-LOC142977342,protease tipo tripsina (todas),protease,0.0,11014,collagenase-like
+gene-LOC142977343,protease tipo tripsina (todas),protease,0.0,11014,collagenase-like
+gene-LOC142977344,protease tipo tripsina (todas),protease,0.0,11014,collagenase
+gene-LOC142977345,protease tipo tripsina (todas),protease,0.0,11014,collagenase
+gene-LOC142977352,protease tipo tripsina (todas),protease,0.0,11014,trypsin CFT-1-like
+gene-LOC142977353,protease tipo tripsina (todas),protease,0.0,11014,uncharacterized LOC142977353
+gene-LOC142977357,protease tipo tripsina (todas),protease,0.0,11014,transmembrane protease serine 9-like
+gene-LOC142977366,protease tipo tripsina (todas),protease,0.0,11014,uncharacterized LOC142977366
+gene-LOC142977367,protease tipo tripsina (todas),protease,0.0,11014,chymotrypsin-2
+gene-LOC142977368,protease tipo tripsina (todas),protease,0.24,9623,chymotrypsin-1-like
+gene-LOC142977384,protease tipo tripsina (todas),protease,0.0,11014,transmembrane protease serine 9
+gene-LOC142977385,protease tipo tripsina (todas),protease,0.0,11014,transmembrane protease serine 9-like
+gene-LOC142977386,protease tipo tripsina (todas),protease,0.45,9042,uncharacterized LOC142977386
+gene-LOC142977387,protease tipo tripsina (todas),protease,0.12,10175,transmembrane protease serine 9
+gene-LOC142977389,protease tipo tripsina (todas),protease,0.0,11014,transmembrane protease serine 9
+gene-LOC142977508,protease tipo tripsina (todas),protease,16.16,2883,trypsin beta
+gene-LOC142977836,protease tipo tripsina (todas),protease,0.0,11014,uncharacterized LOC142977836
+gene-LOC142977899,protease tipo tripsina (todas),protease,0.0,11014,trypsin CFT-1-like
+gene-LOC142977952,protease tipo tripsina (todas),protease,29.13,1945,trypsin-7
+gene-LOC142978042,protease tipo tripsina (todas),protease,0.2,9798,trypsin CFT-1-like
+gene-LOC142978152,protease tipo tripsina (todas),protease,0.0,11014,trypsin-7-like
+gene-LOC142978153,protease tipo tripsina (todas),protease,0.0,11014,trypsin-7-like
+gene-LOC142978154,protease tipo tripsina (todas),protease,0.0,11014,trypsin-3-like
+gene-LOC142978155,protease tipo tripsina (todas),protease,0.04,10762,uncharacterized LOC142978155
+gene-LOC142978592,protease tipo tripsina (todas),protease,0.0,11014,transmembrane protease serine 9-like
+gene-LOC142978788,protease tipo tripsina (todas),protease,0.0,11014,collagenase
+gene-LOC142978937,protease tipo tripsina (todas),protease,0.0,11014,chymotrypsin BII
+gene-LOC142979068,protease tipo tripsina (todas),protease,0.0,11014,transmembrane protease serine 9
+gene-LOC142979258,protease tipo tripsina (todas),protease,0.0,11014,collagenase-like
+gene-LOC142979510,protease tipo tripsina (todas),protease,0.0,11014,uncharacterized LOC142979510
+gene-LOC142979531,protease tipo tripsina (todas),protease,0.0,11014,trypsin-1
+gene-LOC142979785,protease tipo tripsina (todas),protease,0.0,11014,trypsin-like
+gene-LOC142979993,protease tipo tripsina (todas),protease,20.1,2519,uncharacterized LOC142979993
+gene-LOC142980076,protease tipo tripsina (todas),protease,0.69,8555,peroxisomal leader peptide-processing protease
+gene-LOC142980475,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142980476,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142980477,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142980478,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142980479,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline B-like"
+gene-LOC142980480,protease tipo tripsina (todas),protease,0.21,9756,"trypsin, alkaline C"
+gene-LOC142980481,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142980483,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142980484,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142980485,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142980486,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142980487,protease tipo tripsina (todas),protease,0.18,9884,"trypsin, alkaline C-like"
+gene-LOC142980604,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142980775,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142980776,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142980777,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142980778,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142980779,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline B-like"
+gene-LOC142980780,protease tipo tripsina (todas),protease,0.0,11014,transmembrane protease serine 9
+gene-LOC142980781,protease tipo tripsina (todas),protease,0.0,11014,transmembrane protease serine 9-like
+gene-LOC142980782,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline C"
+gene-LOC142980783,protease tipo tripsina (todas),protease,0.0,11014,trypsin CFT-1-like
+gene-LOC142981295,protease tipo tripsina (todas),protease,37.25,1639,serine protease ea
+gene-LOC142981298,protease tipo tripsina (todas),protease,0.21,9759,phenoloxidase-activating factor 1
+gene-LOC142981380,protease tipo tripsina (todas),protease,0.0,11014,collagenase-like
+gene-LOC142981382,protease tipo tripsina (todas),protease,0.0,11014,collagenase
+gene-LOC142981384,protease tipo tripsina (todas),protease,0.0,11014,collagenase-like
+gene-LOC142981495,protease tipo tripsina (todas),protease,0.32,9374,uncharacterized LOC142981495
+gene-LOC142981546,protease tipo tripsina (todas),protease,0.0,11014,collagenase-like
+gene-LOC142981555,protease tipo tripsina (todas),protease,53.03,1294,uncharacterized LOC142981555
+gene-LOC142981617,protease tipo tripsina (todas),protease,3.32,6057,serine protease gd
+gene-LOC142981640,protease tipo tripsina (todas),protease,6.42,4745,collagenase
+gene-LOC142981666,protease tipo tripsina (todas),protease,3.93,5726,chymotrypsin-like protease CTRL-1
+gene-LOC142981693,protease tipo tripsina (todas),protease,0.0,11014,trypsin 5G1
+gene-LOC142981710,protease tipo tripsina (todas),protease,45.51,1418,uncharacterized LOC142981710
+gene-LOC142981735,protease tipo tripsina (todas),protease,0.16,9963,collagenase
+gene-LOC142981761,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline A"
+gene-LOC142981779,protease tipo tripsina (todas),protease,26.84,2065,uncharacterized LOC142981779
+gene-LOC142981781,protease tipo tripsina (todas),protease,9.11,4013,serine protease SP24D-like
+gene-LOC142981799,protease tipo tripsina (todas),protease,0.7,8543,serine protease 3
+gene-LOC142981811,protease tipo tripsina (todas),protease,112.88,788,chymotrypsin-like elastase family member 2A
+gene-LOC142981885,protease tipo tripsina (todas),protease,0.0,11014,vitamin K-dependent protein C-like
+gene-LOC142981889,protease tipo tripsina (todas),protease,0.0,11014,transmembrane protease serine 9
+gene-LOC142981896,protease tipo tripsina (todas),protease,0.0,11014,trypsin Blo t 3-like
+gene-LOC142982051,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142982056,protease tipo tripsina (todas),protease,0.12,10191,"trypsin, alkaline C"
+gene-LOC142982094,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142982116,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline A"
+gene-LOC142982120,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142982251,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142982263,protease tipo tripsina (todas),protease,1.73,7267,proclotting enzyme
+gene-LOC142982269,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142982271,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142982287,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142982298,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142982350,protease tipo tripsina (todas),protease,0.13,10135,trypsin-1-like
+gene-LOC142982352,protease tipo tripsina (todas),protease,0.0,11014,chymotrypsin-1-like
+gene-LOC142982384,protease tipo tripsina (todas),protease,0.0,11014,chymotrypsin-2
+gene-LOC142982515,protease tipo tripsina (todas),protease,0.46,8999,"NAD(P)H oxidoreductase RTN4IP1, mitochondrial"
+gene-LOC142982531,protease tipo tripsina (todas),protease,0.0,11014,uncharacterized LOC142982531
+gene-LOC142982637,protease tipo tripsina (todas),protease,0.0,11014,trypsin-1-like
+gene-LOC142982650,protease tipo tripsina (todas),protease,0.0,11014,trypsin iota
+gene-LOC142982658,protease tipo tripsina (todas),protease,0.0,11014,uncharacterized LOC142982658
+gene-LOC142982667,protease tipo tripsina (todas),protease,0.0,11014,uncharacterized LOC142982667
+gene-LOC142982716,protease tipo tripsina (todas),protease,0.0,11014,uncharacterized LOC142982716
+gene-LOC142982733,protease tipo tripsina (todas),protease,0.0,11014,uncharacterized LOC142982733
+gene-LOC142982825,protease tipo tripsina (todas),protease,0.0,11014,uncharacterized LOC142982825
+gene-LOC142982826,protease tipo tripsina (todas),protease,0.37,9223,hypodermin-A
+gene-LOC142982828,protease tipo tripsina (todas),protease,0.0,11014,uncharacterized LOC142982828
+gene-LOC142982832,protease tipo tripsina (todas),protease,0.0,11014,venom serine protease-like
+gene-LOC142982833,protease tipo tripsina (todas),protease,0.0,11014,uncharacterized LOC142982833
+gene-LOC142982840,protease tipo tripsina (todas),protease,0.0,11014,venom serine protease-like
+gene-LOC142982857,protease tipo tripsina (todas),protease,0.0,11014,uncharacterized LOC142982857
+gene-LOC142982858,protease tipo tripsina (todas),protease,0.0,11014,uncharacterized LOC142982858
+gene-LOC142982860,protease tipo tripsina (todas),protease,0.0,11014,trypsin-1-like
+gene-LOC142982885,protease tipo tripsina (todas),protease,0.0,11014,trypsin 3A1
+gene-LOC142982888,protease tipo tripsina (todas),protease,0.0,11014,uncharacterized LOC142982888
+gene-LOC142982896,protease tipo tripsina (todas),protease,0.15,10015,uncharacterized LOC142982896
+gene-LOC142982909,protease tipo tripsina (todas),protease,0.2,9775,trypsin-7
+gene-LOC142982971,protease tipo tripsina (todas),protease,4.89,5321,uncharacterized LOC142982971
+gene-LOC142982975,protease tipo tripsina (todas),protease,1.84,7167,vitellin-degrading protease
+gene-LOC142983011,protease tipo tripsina (todas),protease,0.02,10887,uncharacterized LOC142983011
+gene-LOC142983020,protease tipo tripsina (todas),protease,19.01,2618,phenoloxidase-activating enzyme-like
+gene-LOC142983021,protease tipo tripsina (todas),protease,17.43,2757,phenoloxidase-activating enzyme-like
+gene-LOC142983022,protease tipo tripsina (todas),protease,1070.44,192,phenoloxidase-activating enzyme-like
+gene-LOC142983058,protease tipo tripsina (todas),protease,85.28,942,complement factor D-like
+gene-LOC142983126,protease tipo tripsina (todas),protease,0.0,11014,chymotrypsin-like elastase family member 2A
+gene-LOC142983152,protease tipo tripsina (todas),protease,6.9,4591,serine protease 7-like
+gene-LOC142983160,protease tipo tripsina (todas),protease,27.02,2052,phenoloxidase-activating enzyme-like
+gene-LOC142983168,protease tipo tripsina (todas),protease,0.33,9355,chymotrypsin-1
+gene-LOC142983172,protease tipo tripsina (todas),protease,0.06,10579,uncharacterized LOC142983172
+gene-LOC142983211,protease tipo tripsina (todas),protease,3.57,5917,phenoloxidase-activating enzyme-like
+gene-LOC142983445,protease tipo tripsina (todas),protease,0.0,11014,uncharacterized LOC142983445
+gene-LOC142983510,protease tipo tripsina (todas),protease,0.0,11014,uncharacterized LOC142983510
+gene-LOC142983539,protease tipo tripsina (todas),protease,0.0,11014,uncharacterized LOC142983539
+gene-LOC142983548,protease tipo tripsina (todas),protease,0.06,10589,phenoloxidase-activating factor 3-like
+gene-LOC142983572,protease tipo tripsina (todas),protease,0.0,11014,trypsin CFT-1-like
+gene-LOC142983577,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline B-like"
+gene-LOC142983594,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline B-like"
+gene-LOC142983603,protease tipo tripsina (todas),protease,0.0,11014,"trypsin, alkaline B-like"
+gene-LOC142983614,protease tipo tripsina (todas),protease,0.0,11014,uncharacterized LOC142983614
+gene-LOC142983690,protease tipo tripsina (todas),protease,0.0,11014,uncharacterized LOC142983690
+gene-LOC142983701,protease tipo tripsina (todas),protease,0.0,11014,uncharacterized LOC142983701
+gene-LOC142983703,protease tipo tripsina (todas),protease,0.0,11014,uncharacterized LOC142983703
+gene-LOC142983731,protease tipo tripsina (todas),protease,0.0,11014,uncharacterized LOC142983731
+gene-LOC142983873,protease tipo tripsina (todas),protease,0.0,11014,trypsin CFT-1
+gene-LOC142983889,protease tipo tripsina (todas),protease,0.04,10746,venom protease-like
+gene-LOC142983898,protease tipo tripsina (todas),protease,0.0,11014,trypsin 3A1-like
+gene-LOC142983918,protease tipo tripsina (todas),protease,0.0,11014,trypsin-1-like
+gene-LOC142983941,protease tipo tripsina (todas),protease,176.65,572,venom protease-like
+gene-LOC142983947,protease tipo tripsina (todas),protease,0.13,10147,trypsin-like
+gene-LOC142983985,protease tipo tripsina (todas),protease,0.0,11014,trypsin-1
+gene-LOC142983986,protease tipo tripsina (todas),protease,19.48,2566,mast cell protease 1A-like
+gene-LOC142983987,protease tipo tripsina (todas),protease,0.0,11014,serine protease snk
+gene-LOC142983990,protease tipo tripsina (todas),protease,2.26,6840,mast cell protease 3-like
+gene-LOC142983993,protease tipo tripsina (todas),protease,1.04,8042,granzyme-like protein 1
+gene-LOC142984023,protease tipo tripsina (todas),protease,0.0,11014,trypsin beta
+gene-LOC142984075,protease tipo tripsina (todas),protease,0.0,11014,uncharacterized LOC142984075
+gene-LOC142984231,protease tipo tripsina (todas),protease,0.0,11014,serine protease SP24D-like
+gene-LOC142984473,protease tipo tripsina (todas),protease,0.0,11014,trypsin delta
+gene-LOC142984491,protease tipo tripsina (todas),protease,0.0,11014,serine proteinase stubble
+gene-LOC142984536,protease tipo tripsina (todas),protease,0.38,9212,uncharacterized LOC142984536
+gene-LOC142984628,protease tipo tripsina (todas),protease,0.22,9701,trypsin-4
+gene-LOC142984834,protease tipo tripsina (todas),protease,0.0,11014,trypsin
+gene-LOC142984921,protease tipo tripsina (todas),protease,8.6,4128,uncharacterized LOC142984921
+gene-LOC142985005,protease tipo tripsina (todas),protease,10.92,3629,modular serine protease
+gene-LOC142985010,protease tipo tripsina (todas),protease,65.39,1129,trypsin-1-like
+gene-LOC142985106,protease tipo tripsina (todas),protease,31.67,1811,trypsin-like
+gene-LOC142985128,protease tipo tripsina (todas),protease,42.04,1497,venom protease-like
+gene-LOC142985132,protease tipo tripsina (todas),protease,2.2,6892,putative trypsin-6
+gene-LOC142985184,protease tipo tripsina (todas),protease,0.0,11014,uncharacterized LOC142985184
+gene-LOC142985215,protease tipo tripsina (todas),protease,3.29,6079,venom protease-like
+gene-LOC142985248,protease tipo tripsina (todas),protease,553.78,291,phenoloxidase-activating factor 2
+gene-LOC142985256,protease tipo tripsina (todas),protease,10.93,3626,venom protease-like
+gene-LOC142985329,protease tipo tripsina (todas),protease,56.13,1239,venom protease
+gene-LOC142985389,protease tipo tripsina (todas),protease,0.0,11014,collagenase-like
+gene-LOC142985423,protease tipo tripsina (todas),protease,1183.06,187,venom protease
+gene-LOC142985490,protease tipo tripsina (todas),protease,0.1,10288,collagenase-like
+gene-LOC142985491,protease tipo tripsina (todas),protease,0.2,9774,collagenase-like
+gene-LOC142985546,protease tipo tripsina (todas),protease,6.46,4735,uncharacterized LOC142985546
+gene-LOC142985619,protease tipo tripsina (todas),protease,0.0,11014,collagenase-like
+gene-LOC142985620,protease tipo tripsina (todas),protease,0.11,10252,collagenase-like
+gene-LOC142985968,protease tipo tripsina (todas),protease,0.12,10216,uncharacterized LOC142985968
+gene-LOC142986243,protease tipo tripsina (todas),protease,0.0,11014,uncharacterized LOC142986243
+gene-LOC142986320,protease tipo tripsina (todas),protease,0.35,9299,granzyme H
+gene-LOC142986356,protease tipo tripsina (todas),protease,0.11,10271,kallikrein-8-like
+gene-LOC142986390,protease tipo tripsina (todas),protease,0.0,11014,chymotrypsin-2
+gene-LOC142986406,protease tipo tripsina (todas),protease,0.0,11014,trypsin delta
+gene-LOC142986441,protease tipo tripsina (todas),protease,0.0,11014,kallikrein 1-related peptidase b24
+gene-LOC142986498,protease tipo tripsina (todas),protease,0.0,11014,trypsin V-A-like
+gene-LOC142986583,protease tipo tripsina (todas),protease,0.0,11014,trypsin-2-like
+gene-LOC142986960,protease tipo tripsina (todas),protease,0.0,11014,hypodermin-B
+gene-LOC142986973,protease tipo tripsina (todas),protease,0.0,11014,trypsin-5-like
+gene-LOC142987072,protease tipo tripsina (todas),protease,0.0,11014,trypsin delta-like
+gene-LOC142987073,protease tipo tripsina (todas),protease,0.0,11014,chymotrypsin-1-like
+gene-LOC142987074,protease tipo tripsina (todas),protease,0.0,11014,chymotrypsin-1-like
+gene-LOC142987075,protease tipo tripsina (todas),protease,0.04,10788,chymotrypsin-1-like
+gene-LOC142987076,protease tipo tripsina (todas),protease,0.0,11014,chymotrypsin-like
+gene-LOC142987094,protease tipo tripsina (todas),protease,0.0,11014,uncharacterized LOC142987094
+gene-Np,protease tipo tripsina (todas),protease,6.22,4805,
+gene-P37k,protease tipo tripsina (todas),protease,0.93,8200,
+gene-Sb,protease tipo tripsina (todas),protease,0.62,8688,
+gene-flz,protease tipo tripsina (todas),protease,0.0,11014,
+gene-mas,protease tipo tripsina (todas),protease,1.92,7097,
+gene-ndl,protease tipo tripsina (todas),protease,0.07,10497,
+gene-BAEE,serino-protease com domínio CLIP,melanização,96.68,877,
+gene-CLIP4,serino-protease com domínio CLIP,melanização,22.46,2342,
+gene-LOC142974259,serino-protease com domínio CLIP,melanização,0.0,11014,trypsin-7-like
+gene-LOC142974260,serino-protease com domínio CLIP,melanização,0.0,11014,trypsin-1
+gene-LOC142975290,serino-protease com domínio CLIP,melanização,325.82,377,phenoloxidase-activating enzyme 1
+gene-LOC142977352,serino-protease com domínio CLIP,melanização,0.0,11014,trypsin CFT-1-like
+gene-LOC142981295,serino-protease com domínio CLIP,melanização,37.25,1639,serine protease ea
+gene-LOC142982263,serino-protease com domínio CLIP,melanização,1.73,7267,proclotting enzyme
+gene-LOC142982971,serino-protease com domínio CLIP,melanização,4.89,5321,uncharacterized LOC142982971
+gene-LOC142983020,serino-protease com domínio CLIP,melanização,19.01,2618,phenoloxidase-activating enzyme-like
+gene-LOC142983021,serino-protease com domínio CLIP,melanização,17.43,2757,phenoloxidase-activating enzyme-like
+gene-LOC142983022,serino-protease com domínio CLIP,melanização,1070.44,192,phenoloxidase-activating enzyme-like
+gene-LOC142983152,serino-protease com domínio CLIP,melanização,6.9,4591,serine protease 7-like
+gene-LOC142983160,serino-protease com domínio CLIP,melanização,27.02,2052,phenoloxidase-activating enzyme-like
+gene-LOC142983211,serino-protease com domínio CLIP,melanização,3.57,5917,phenoloxidase-activating enzyme-like
+gene-LOC142972360,protease de tipo digestivo,protease,1.51,7491,carboxypeptidase A4
+gene-LOC142973000,protease de tipo digestivo,protease,1.13,7918,chymotrypsinogen 2
+gene-LOC142973589,protease de tipo digestivo,protease,0.0,11014,chymotrypsin-like protease CTRL-1
+gene-LOC142973763,protease de tipo digestivo,protease,0.0,11014,aminopeptidase N
+gene-LOC142973773,protease de tipo digestivo,protease,6.48,4731,aminopeptidase N
+gene-LOC142973774,protease de tipo digestivo,protease,0.48,8956,aminopeptidase N
+gene-LOC142973825,protease de tipo digestivo,protease,66.93,1117,chymotrypsinogen A-like
+gene-LOC142973877,protease de tipo digestivo,protease,0.1,10341,trypsin-4
+gene-LOC142973897,protease de tipo digestivo,protease,93.06,892,chymotrypsinogen B-like
+gene-LOC142974109,protease de tipo digestivo,protease,0.0,11014,trypsin beta
+gene-LOC142974113,protease de tipo digestivo,protease,0.0,11014,trypsin-2-like
+gene-LOC142974114,protease de tipo digestivo,protease,0.0,11014,trypsin-7-like
+gene-LOC142974115,protease de tipo digestivo,protease,1.29,7732,trypsin-3-like
+gene-LOC142974236,protease de tipo digestivo,protease,0.1,10306,trypsin
+gene-LOC142974258,protease de tipo digestivo,protease,0.0,11014,trypsin-3-like
+gene-LOC142974259,protease de tipo digestivo,protease,0.0,11014,trypsin-7-like
+gene-LOC142974260,protease de tipo digestivo,protease,0.0,11014,trypsin-1
+gene-LOC142974261,protease de tipo digestivo,protease,0.0,11014,trypsin-1-like
+gene-LOC142974262,protease de tipo digestivo,protease,0.0,11014,trypsin-1-like
+gene-LOC142974890,protease de tipo digestivo,protease,0.0,11014,zinc carboxypeptidase A 1
+gene-LOC142975056,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline B-like"
+gene-LOC142975131,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142975272,protease de tipo digestivo,protease,0.0,11014,trypsin CFT-1-like
+gene-LOC142975421,protease de tipo digestivo,protease,0.34,9306,trypsin CFT-1
+gene-LOC142975428,protease de tipo digestivo,protease,0.18,9869,trypsin CFT-1-like
+gene-LOC142975433,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142975488,protease de tipo digestivo,protease,0.0,11014,trypsin CFT-1-like
+gene-LOC142975505,protease de tipo digestivo,protease,0.0,11014,trypsin CFT-1-like
+gene-LOC142975571,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline B-like"
+gene-LOC142975585,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline A"
+gene-LOC142975714,protease de tipo digestivo,protease,0.0,11014,trypsin CFT-1-like
+gene-LOC142976001,protease de tipo digestivo,protease,0.0,11014,chymotrypsinogen A-like
+gene-LOC142976211,protease de tipo digestivo,protease,3.84,5773,trypsin CFT-1
+gene-LOC142976218,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142976225,protease de tipo digestivo,protease,0.13,10165,trypsin CFT-1-like
+gene-LOC142976242,protease de tipo digestivo,protease,0.24,9632,"trypsin, alkaline C-like"
+gene-LOC142976249,protease de tipo digestivo,protease,0.0,11014,trypsin CFT-1-like
+gene-LOC142976261,protease de tipo digestivo,protease,0.0,11014,trypsin CFT-1
+gene-LOC142976267,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142976275,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline A"
+gene-LOC142976292,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline A"
+gene-LOC142976303,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142976311,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline A-like"
+gene-LOC142976321,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline B-like"
+gene-LOC142976326,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline A"
+gene-LOC142976342,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline A-like"
+gene-LOC142976357,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142976375,protease de tipo digestivo,protease,0.0,11014,trypsin CFT-1
+gene-LOC142976380,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142976384,protease de tipo digestivo,protease,0.0,11014,trypsin CFT-1-like
+gene-LOC142976388,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline A-like"
+gene-LOC142976395,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline A-like"
+gene-LOC142976399,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline A-like"
+gene-LOC142976409,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline A-like"
+gene-LOC142976413,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline A"
+gene-LOC142976419,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline A-like"
+gene-LOC142976426,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142976487,protease de tipo digestivo,protease,0.0,11014,trypsin CFT-1-like
+gene-LOC142976493,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline A-like"
+gene-LOC142976503,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline B-like"
+gene-LOC142976510,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142976519,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline B-like"
+gene-LOC142976526,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline B-like"
+gene-LOC142976563,protease de tipo digestivo,protease,0.07,10495,trypsin-4
+gene-LOC142976566,protease de tipo digestivo,protease,0.17,9928,chymotrypsin-like elastase family member 2A
+gene-LOC142976586,protease de tipo digestivo,protease,0.0,11014,chymotrypsin-1
+gene-LOC142976892,protease de tipo digestivo,protease,0.0,11014,chymotrypsin-1-like
+gene-LOC142976894,protease de tipo digestivo,protease,0.0,11014,chymotrypsin-like serine proteinase
+gene-LOC142977033,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142977034,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline A-like"
+gene-LOC142977036,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142977164,protease de tipo digestivo,protease,0.27,9539,chymotrypsin-1-like
+gene-LOC142977178,protease de tipo digestivo,protease,0.0,11014,chymotrypsin-2-like
+gene-LOC142977196,protease de tipo digestivo,protease,0.0,11014,chymotrypsin-2-like
+gene-LOC142977211,protease de tipo digestivo,protease,0.59,8747,trypsin CFT-1-like
+gene-LOC142977254,protease de tipo digestivo,protease,0.12,10184,chymotrypsin-2
+gene-LOC142977262,protease de tipo digestivo,protease,0.3,9445,chymotrypsin-1-like
+gene-LOC142977340,protease de tipo digestivo,protease,0.0,11014,trypsin beta
+gene-LOC142977352,protease de tipo digestivo,protease,0.0,11014,trypsin CFT-1-like
+gene-LOC142977367,protease de tipo digestivo,protease,0.0,11014,chymotrypsin-2
+gene-LOC142977368,protease de tipo digestivo,protease,0.24,9623,chymotrypsin-1-like
+gene-LOC142977508,protease de tipo digestivo,protease,16.16,2883,trypsin beta
+gene-LOC142977899,protease de tipo digestivo,protease,0.0,11014,trypsin CFT-1-like
+gene-LOC142977952,protease de tipo digestivo,protease,29.13,1945,trypsin-7
+gene-LOC142978042,protease de tipo digestivo,protease,0.2,9798,trypsin CFT-1-like
+gene-LOC142978152,protease de tipo digestivo,protease,0.0,11014,trypsin-7-like
+gene-LOC142978153,protease de tipo digestivo,protease,0.0,11014,trypsin-7-like
+gene-LOC142978154,protease de tipo digestivo,protease,0.0,11014,trypsin-3-like
+gene-LOC142978937,protease de tipo digestivo,protease,0.0,11014,chymotrypsin BII
+gene-LOC142979320,protease de tipo digestivo,protease,0.0,11014,carboxypeptidase B
+gene-LOC142979321,protease de tipo digestivo,protease,0.15,10027,carboxypeptidase B
+gene-LOC142979531,protease de tipo digestivo,protease,0.0,11014,trypsin-1
+gene-LOC142979785,protease de tipo digestivo,protease,0.0,11014,trypsin-like
+gene-LOC142979967,protease de tipo digestivo,protease,318.23,384,carboxypeptidase B
+gene-LOC142979968,protease de tipo digestivo,protease,0.05,10713,zinc carboxypeptidase A 1
+gene-LOC142979971,protease de tipo digestivo,protease,0.0,11014,carboxypeptidase B-like
+gene-LOC142980475,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142980476,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142980477,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142980478,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142980479,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline B-like"
+gene-LOC142980480,protease de tipo digestivo,protease,0.21,9756,"trypsin, alkaline C"
+gene-LOC142980481,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142980483,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142980484,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142980485,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142980486,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142980487,protease de tipo digestivo,protease,0.18,9884,"trypsin, alkaline C-like"
+gene-LOC142980519,protease de tipo digestivo,protease,0.0,11014,carboxypeptidase B-like
+gene-LOC142980604,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142980663,protease de tipo digestivo,protease,0.0,11014,carboxypeptidase B-like
+gene-LOC142980668,protease de tipo digestivo,protease,0.25,9613,carboxypeptidase B
+gene-LOC142980669,protease de tipo digestivo,protease,0.0,11014,carboxypeptidase B-like
+gene-LOC142980679,protease de tipo digestivo,protease,0.0,11014,carboxypeptidase B
+gene-LOC142980747,protease de tipo digestivo,protease,0.0,11014,carboxypeptidase B
+gene-LOC142980775,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142980776,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142980777,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142980778,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142980779,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline B-like"
+gene-LOC142980782,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline C"
+gene-LOC142980783,protease de tipo digestivo,protease,0.0,11014,trypsin CFT-1-like
+gene-LOC142980855,protease de tipo digestivo,protease,0.0,11014,zinc carboxypeptidase A 1-like
+gene-LOC142980871,protease de tipo digestivo,protease,0.0,11014,carboxypeptidase B-like
+gene-LOC142980872,protease de tipo digestivo,protease,0.08,10417,carboxypeptidase B-like
+gene-LOC142980981,protease de tipo digestivo,protease,0.0,11014,zinc carboxypeptidase A 1
+gene-LOC142981611,protease de tipo digestivo,protease,0.0,11014,carboxypeptidase B
+gene-LOC142981666,protease de tipo digestivo,protease,3.93,5726,chymotrypsin-like protease CTRL-1
+gene-LOC142981693,protease de tipo digestivo,protease,0.0,11014,trypsin 5G1
+gene-LOC142981761,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline A"
+gene-LOC142981811,protease de tipo digestivo,protease,112.88,788,chymotrypsin-like elastase family member 2A
+gene-LOC142981896,protease de tipo digestivo,protease,0.0,11014,trypsin Blo t 3-like
+gene-LOC142982051,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142982056,protease de tipo digestivo,protease,0.12,10191,"trypsin, alkaline C"
+gene-LOC142982094,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142982116,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline A"
+gene-LOC142982120,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142982251,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142982269,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142982271,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142982287,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142982298,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline C-like"
+gene-LOC142982350,protease de tipo digestivo,protease,0.13,10135,trypsin-1-like
+gene-LOC142982352,protease de tipo digestivo,protease,0.0,11014,chymotrypsin-1-like
+gene-LOC142982384,protease de tipo digestivo,protease,0.0,11014,chymotrypsin-2
+gene-LOC142982637,protease de tipo digestivo,protease,0.0,11014,trypsin-1-like
+gene-LOC142982650,protease de tipo digestivo,protease,0.0,11014,trypsin iota
+gene-LOC142982860,protease de tipo digestivo,protease,0.0,11014,trypsin-1-like
+gene-LOC142982885,protease de tipo digestivo,protease,0.0,11014,trypsin 3A1
+gene-LOC142982909,protease de tipo digestivo,protease,0.2,9775,trypsin-7
+gene-LOC142983126,protease de tipo digestivo,protease,0.0,11014,chymotrypsin-like elastase family member 2A
+gene-LOC142983168,protease de tipo digestivo,protease,0.33,9355,chymotrypsin-1
+gene-LOC142983450,protease de tipo digestivo,protease,3.91,5736,aminopeptidase N-like
+gene-LOC142983524,protease de tipo digestivo,protease,0.0,11014,aminopeptidase N-like
+gene-LOC142983572,protease de tipo digestivo,protease,0.0,11014,trypsin CFT-1-like
+gene-LOC142983577,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline B-like"
+gene-LOC142983594,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline B-like"
+gene-LOC142983603,protease de tipo digestivo,protease,0.0,11014,"trypsin, alkaline B-like"
+gene-LOC142983728,protease de tipo digestivo,protease,0.0,11014,aminopeptidase N-like
+gene-LOC142983873,protease de tipo digestivo,protease,0.0,11014,trypsin CFT-1
+gene-LOC142983898,protease de tipo digestivo,protease,0.0,11014,trypsin 3A1-like
+gene-LOC142983918,protease de tipo digestivo,protease,0.0,11014,trypsin-1-like
+gene-LOC142983947,protease de tipo digestivo,protease,0.13,10147,trypsin-like
+gene-LOC142983985,protease de tipo digestivo,protease,0.0,11014,trypsin-1
+gene-LOC142984023,protease de tipo digestivo,protease,0.0,11014,trypsin beta
+gene-LOC142984074,protease de tipo digestivo,protease,0.0,11014,carboxypeptidase B-like
+gene-LOC142984473,protease de tipo digestivo,protease,0.0,11014,trypsin delta
+gene-LOC142984628,protease de tipo digestivo,protease,0.22,9701,trypsin-4
+gene-LOC142984834,protease de tipo digestivo,protease,0.0,11014,trypsin
+gene-LOC142985010,protease de tipo digestivo,protease,65.39,1129,trypsin-1-like
+gene-LOC142985106,protease de tipo digestivo,protease,31.67,1811,trypsin-like
+gene-LOC142985132,protease de tipo digestivo,protease,2.2,6892,putative trypsin-6
+gene-LOC142986390,protease de tipo digestivo,protease,0.0,11014,chymotrypsin-2
+gene-LOC142986406,protease de tipo digestivo,protease,0.0,11014,trypsin delta
+gene-LOC142986498,protease de tipo digestivo,protease,0.0,11014,trypsin V-A-like
+gene-LOC142986583,protease de tipo digestivo,protease,0.0,11014,trypsin-2-like
+gene-LOC142986973,protease de tipo digestivo,protease,0.0,11014,trypsin-5-like
+gene-LOC142987072,protease de tipo digestivo,protease,0.0,11014,trypsin delta-like
+gene-LOC142987073,protease de tipo digestivo,protease,0.0,11014,chymotrypsin-1-like
+gene-LOC142987074,protease de tipo digestivo,protease,0.0,11014,chymotrypsin-1-like
+gene-LOC142987075,protease de tipo digestivo,protease,0.04,10788,chymotrypsin-1-like
+gene-LOC142987076,protease de tipo digestivo,protease,0.0,11014,chymotrypsin-like
+gene-26-29-p,peptidase C1 (catepsina),protease,124.47,724,
+gene-Bcp,peptidase C1 (catepsina),protease,1039.84,195,
+gene-Catl-like,peptidase C1 (catepsina),protease,0.21,9748,
+gene-CtsB,peptidase C1 (catepsina),protease,458.14,311,
+gene-LOC142974959,peptidase C1 (catepsina),protease,0.0,11014,uncharacterized LOC142974959
+gene-LOC142976741,peptidase C1 (catepsina),protease,0.0,11014,cysteine proteinase 1-like
+gene-LOC142978717,peptidase C1 (catepsina),protease,0.7,8545,uncharacterized LOC142978717
+gene-LOC142978830,peptidase C1 (catepsina),protease,0.46,8997,uncharacterized LOC142978830
+gene-LOC142980561,peptidase C1 (catepsina),protease,2.11,6953,cathepsin O-like
+gene-LOC142980573,peptidase C1 (catepsina),protease,0.53,8853,cathepsin O-like
+gene-LOC142980579,peptidase C1 (catepsina),protease,8.6,4130,cathepsin O
+gene-LOC142980945,peptidase C1 (catepsina),protease,76.64,1025,cathepsin L-like
+gene-LOC142981007,peptidase C1 (catepsina),protease,0.63,8665,uncharacterized LOC142981007
+gene-LOC142981582,peptidase C1 (catepsina),protease,121.21,741,bleomycin hydrolase
+gene-LOC142982227,peptidase C1 (catepsina),protease,0.0,11014,gut-specific cysteine proteinase-like
+gene-LOC142982771,peptidase C1 (catepsina),protease,0.0,11014,cathepsin S-like
+gene-LOC142982871,peptidase C1 (catepsina),protease,0.32,9372,cathepsin L-like peptidase
+gene-LOC142983149,peptidase C1 (catepsina),protease,0.04,10777,uncharacterized LOC142983149
+gene-LOC142983150,peptidase C1 (catepsina),protease,0.04,10777,uncharacterized LOC142983150
+gene-LOC142984006,peptidase C1 (catepsina),protease,0.04,10720,cathepsin S
+gene-LOC142987118,peptidase C1 (catepsina),protease,4.63,5419,uncharacterized LOC142987118
+gene-LOC142987119,peptidase C1 (catepsina),protease,1.25,7767,uncharacterized LOC142987119
+gene-LOC142987120,peptidase C1 (catepsina),protease,0.48,8939,cathepsin L
+gene-LOC142987123,peptidase C1 (catepsina),protease,0.49,8931,cathepsin L-like
+gene-LOC142987697,peptidase C1 (catepsina),protease,0.13,10111,cathepsin L-like
+gene-LOC142987698,peptidase C1 (catepsina),protease,0.0,11014,uncharacterized LOC142987698
+gene-LOC142987699,peptidase C1 (catepsina),protease,0.34,9307,uncharacterized LOC142987699
+gene-Swim,peptidase C1 (catepsina),protease,30.86,1853,
+gene-LOC142972360,carboxipeptidase M14,protease,1.51,7491,carboxypeptidase A4
+gene-LOC142972563,carboxipeptidase M14,protease,0.0,11014,zinc carboxypeptidase-like
+gene-LOC142972564,carboxipeptidase M14,protease,0.04,10782,zinc carboxypeptidase-like
+gene-LOC142973014,carboxipeptidase M14,protease,2.71,6472,carboxypeptidase E
+gene-LOC142973502,carboxipeptidase M14,protease,37.1,1640,uncharacterized LOC142973502
+gene-LOC142973503,carboxipeptidase M14,protease,11.46,3527,cytosolic carboxypeptidase-like protein 5
+gene-LOC142974888,carboxipeptidase M14,protease,0.0,11014,uncharacterized LOC142974888
+gene-LOC142974890,carboxipeptidase M14,protease,0.0,11014,zinc carboxypeptidase A 1
+gene-LOC142977797,carboxipeptidase M14,protease,2.69,6495,carboxypeptidase D
+gene-LOC142979320,carboxipeptidase M14,protease,0.0,11014,carboxypeptidase B
+gene-LOC142979321,carboxipeptidase M14,protease,0.15,10027,carboxypeptidase B
+gene-LOC142979607,carboxipeptidase M14,protease,0.0,11014,uncharacterized LOC142979607
+gene-LOC142979967,carboxipeptidase M14,protease,318.23,384,carboxypeptidase B
+gene-LOC142979968,carboxipeptidase M14,protease,0.05,10713,zinc carboxypeptidase A 1
+gene-LOC142979971,carboxipeptidase M14,protease,0.0,11014,carboxypeptidase B-like
+gene-LOC142980181,carboxipeptidase M14,protease,0.04,10739,carboxypeptidase O-like
+gene-LOC142980519,carboxipeptidase M14,protease,0.0,11014,carboxypeptidase B-like
+gene-LOC142980663,carboxipeptidase M14,protease,0.0,11014,carboxypeptidase B-like
+gene-LOC142980668,carboxipeptidase M14,protease,0.25,9613,carboxypeptidase B
+gene-LOC142980669,carboxipeptidase M14,protease,0.0,11014,carboxypeptidase B-like
+gene-LOC142980672,carboxipeptidase M14,protease,0.0,11014,uncharacterized LOC142980672
+gene-LOC142980679,carboxipeptidase M14,protease,0.0,11014,carboxypeptidase B
+gene-LOC142980747,carboxipeptidase M14,protease,0.0,11014,carboxypeptidase B
+gene-LOC142980855,carboxipeptidase M14,protease,0.0,11014,zinc carboxypeptidase A 1-like
+gene-LOC142980870,carboxipeptidase M14,protease,0.03,10855,glucose-dependent insulinotropic receptor-like
+gene-LOC142980871,carboxipeptidase M14,protease,0.0,11014,carboxypeptidase B-like
+gene-LOC142980872,carboxipeptidase M14,protease,0.08,10417,carboxypeptidase B-like
+gene-LOC142980979,carboxipeptidase M14,protease,0.0,11014,zinc carboxypeptidase-like
+gene-LOC142980980,carboxipeptidase M14,protease,0.0,11014,zinc carboxypeptidase
+gene-LOC142980981,carboxipeptidase M14,protease,0.0,11014,zinc carboxypeptidase A 1
+gene-LOC142981230,carboxipeptidase M14,protease,0.56,8789,zinc carboxypeptidase-like
+gene-LOC142981269,carboxipeptidase M14,protease,0.0,11014,uncharacterized LOC142981269
+gene-LOC142981271,carboxipeptidase M14,protease,0.04,10738,uncharacterized LOC142981271
+gene-LOC142981611,carboxipeptidase M14,protease,0.0,11014,carboxypeptidase B
+gene-LOC142981723,carboxipeptidase M14,protease,21.04,2443,cytosolic carboxypeptidase 1
+gene-LOC142983937,carboxipeptidase M14,protease,0.0,11014,zinc carboxypeptidase-like
+gene-LOC142984074,carboxipeptidase M14,protease,0.0,11014,carboxypeptidase B-like
+gene-LOC142987115,carboxipeptidase M14,protease,0.0,11014,cytosolic carboxypeptidase 6
+gene-Mf-cpa,carboxipeptidase M14,protease,473.6,308,
+gene-Nna1,carboxipeptidase M14,protease,0.63,8666,
+gene-fl(2)d,carboxipeptidase M14,protease,21.18,2430,
+gene-svr,carboxipeptidase M14,protease,5.84,4937,
+gene-Apn1,aminopeptidase M1,protease,0.0,11014,
+gene-Apn2,aminopeptidase M1,protease,0.0,11014,
+gene-Apn3,aminopeptidase M1,protease,0.0,11014,
+gene-Apn4,aminopeptidase M1,protease,0.02,10935,
+gene-LOC142973763,aminopeptidase M1,protease,0.0,11014,aminopeptidase N
+gene-LOC142973765,aminopeptidase M1,protease,0.0,11014,membrane alanyl aminopeptidase
+gene-LOC142973767,aminopeptidase M1,protease,0.0,11014,membrane alanyl aminopeptidase
+gene-LOC142973770,aminopeptidase M1,protease,0.4,9135,leucyl-cystinyl aminopeptidase
+gene-LOC142973773,aminopeptidase M1,protease,6.48,4731,aminopeptidase N
+gene-LOC142973774,aminopeptidase M1,protease,0.48,8956,aminopeptidase N
+gene-LOC142973834,aminopeptidase M1,protease,0.0,11014,putative aminopeptidase-2
+gene-LOC142975214,aminopeptidase M1,protease,34.23,1731,glutamyl aminopeptidase
+gene-LOC142978765,aminopeptidase M1,protease,0.24,9640,uncharacterized LOC142978765
+gene-LOC142980053,aminopeptidase M1,protease,2.49,6626,leukotriene A-4 hydrolase-like
+gene-LOC142980217,aminopeptidase M1,protease,179.39,569,leukotriene A-4 hydrolase
+gene-LOC142983383,aminopeptidase M1,protease,0.0,11014,uncharacterized LOC142983383
+gene-LOC142983450,aminopeptidase M1,protease,3.91,5736,aminopeptidase N-like
+gene-LOC142983524,aminopeptidase M1,protease,0.0,11014,aminopeptidase N-like
+gene-LOC142983728,aminopeptidase M1,protease,0.0,11014,aminopeptidase N-like
+gene-LOC142985469,aminopeptidase M1,protease,0.01,10993,leucyl-cystinyl aminopeptidase
+gene-Psa,aminopeptidase M1,protease,117.05,759,
+gene-Taf2,aminopeptidase M1,protease,8.03,4266,
+gene-LOC142974239,peptidase M13,protease,2.06,6985,endothelin-converting enzyme 1
+gene-LOC142976971,peptidase M13,protease,0.0,11014,endothelin-converting enzyme homolog
+gene-Nep2,peptidase M13,protease,340.28,370,
+gene-Nep3,peptidase M13,protease,1.4,7623,
+gene-Nep4,peptidase M13,protease,0.09,10405,
+gene-LOC142972575,inibidor: serpina,inibidor,0.45,9021,serine protease inhibitor 77Ba-like
+gene-LOC142972582,inibidor: serpina,inibidor,0.21,9736,serine protease inhibitor 77Ba-like
+gene-LOC142972877,inibidor: serpina,inibidor,12.89,3298,antichymotrypsin-2
+gene-LOC142972879,inibidor: serpina,inibidor,0.58,8760,serine protease inhibitor 3/4
+gene-LOC142972880,inibidor: serpina,inibidor,4.79,5362,antichymotrypsin-2-like
+gene-LOC142972881,inibidor: serpina,inibidor,1.14,7904,antichymotrypsin-2-like
+gene-LOC142972882,inibidor: serpina,inibidor,1.85,7160,alaserpin-like
+gene-LOC142972884,inibidor: serpina,inibidor,0.69,8565,alaserpin
+gene-LOC142972885,inibidor: serpina,inibidor,1.31,7710,alaserpin-like
+gene-LOC142972886,inibidor: serpina,inibidor,0.23,9664,antichymotrypsin-2-like
+gene-LOC142972887,inibidor: serpina,inibidor,0.13,10137,alaserpin-like
+gene-LOC142972888,inibidor: serpina,inibidor,31.06,1842,uncharacterized LOC142972888
+gene-LOC142972890,inibidor: serpina,inibidor,0.62,8689,uncharacterized LOC142972890
+gene-LOC142972891,inibidor: serpina,inibidor,0.54,8847,antichymotrypsin-2-like
+gene-LOC142972892,inibidor: serpina,inibidor,0.57,8785,antichymotrypsin-2-like
+gene-LOC142972893,inibidor: serpina,inibidor,0.07,10512,antichymotrypsin-2-like
+gene-LOC142972894,inibidor: serpina,inibidor,169.28,590,alaserpin
+gene-LOC142973249,inibidor: serpina,inibidor,0.0,11014,antichymotrypsin-2-like
+gene-LOC142973323,inibidor: serpina,inibidor,0.0,11014,antichymotrypsin-2
+gene-LOC142974740,inibidor: serpina,inibidor,147.63,640,serine protease inhibitor 77Ba-like
+gene-LOC142976031,inibidor: serpina,inibidor,17.67,2747,uncharacterized LOC142976031
+gene-LOC142976367,inibidor: serpina,inibidor,5.04,5254,serine protease inhibitor swm-1
+gene-LOC142978905,inibidor: serpina,inibidor,0.02,10885,uncharacterized LOC142978905
+gene-LOC142979888,inibidor: serpina,inibidor,1.44,7565,antichymotrypsin-1-like
+gene-LOC142979903,inibidor: serpina,inibidor,349.2,363,antichymotrypsin-1-like
+gene-LOC142980083,inibidor: serpina,inibidor,1.9,7113,uncharacterized LOC142980083
+gene-LOC142980378,inibidor: serpina,inibidor,1857.17,130,uncharacterized LOC142980378
+gene-LOC142983001,inibidor: serpina,inibidor,0.62,8684,uncharacterized LOC142983001
+gene-LOC142983002,inibidor: serpina,inibidor,475.03,307,uncharacterized LOC142983002
+gene-LOC142983139,inibidor: serpina,inibidor,0.0,11014,iripin-3-like
+gene-LOC142983228,inibidor: serpina,inibidor,1.64,7375,serine protease inhibitor 77Ba-like
+gene-LOC142987750,inibidor: serpina,inibidor,0.19,9812,ovalbumin-related protein X-like
+gene-serpin-10,inibidor: serpina,inibidor,1.46,7548,
+gene-serpin-12,inibidor: serpina,inibidor,7.08,4539,
+gene-serpin-13,inibidor: serpina,inibidor,2.09,6967,
+gene-serpin-14,inibidor: serpina,inibidor,5.3,5158,
+gene-serpin-2,inibidor: serpina,inibidor,16.9,2807,
+gene-serpin-29,inibidor: serpina,inibidor,0.18,9892,
+gene-serpin-3,inibidor: serpina,inibidor,123.95,725,
+gene-serpin-32,inibidor: serpina,inibidor,0.14,10059,
+gene-serpin-33,inibidor: serpina,inibidor,0.0,11014,
+gene-serpin-34,inibidor: serpina,inibidor,23.39,2290,
+gene-serpin-4,inibidor: serpina,inibidor,93.55,889,
+gene-serpin-5,inibidor: serpina,inibidor,25.02,2178,
+gene-serpin-6,inibidor: serpina,inibidor,45.44,1420,
+gene-serpin-7,inibidor: serpina,inibidor,35.49,1695,
+gene-Cow,inibidor: Kazal,inibidor,9.17,4007,
+gene-LOC142974109,inibidor: Kazal,inibidor,0.0,11014,trypsin beta
+gene-LOC142974229,inibidor: Kazal,inibidor,169.03,591,serine protease inhibitor dipetalogastin-like
+gene-LOC142974780,inibidor: Kazal,inibidor,0.29,9458,agrin
+gene-LOC142974799,inibidor: Kazal,inibidor,1.57,7426,agrin
+gene-LOC142975482,inibidor: Kazal,inibidor,0.0,11014,uncharacterized LOC142975482
+gene-LOC142975935,inibidor: Kazal,inibidor,397.76,339,uncharacterized LOC142975935
+gene-LOC142976075,inibidor: Kazal,inibidor,10.54,3710,uncharacterized LOC142976075
+gene-LOC142976167,inibidor: Kazal,inibidor,475.57,306,uncharacterized LOC142976167
+gene-LOC142976219,inibidor: Kazal,inibidor,6.86,4606,uncharacterized LOC142976219
+gene-LOC142976636,inibidor: Kazal,inibidor,0.0,11014,serine protease inhibitor dipetalogastin-like
+gene-LOC142976637,inibidor: Kazal,inibidor,0.14,10061,serine protease inhibitor dipetalogastin-like
+gene-LOC142976638,inibidor: Kazal,inibidor,0.14,10070,turripeptide Gsp9.3-like
+gene-LOC142976757,inibidor: Kazal,inibidor,0.0,11014,kazal-type trypsin inhibitor-like
+gene-LOC142977320,inibidor: Kazal,inibidor,0.0,11014,uncharacterized LOC142977320
+gene-LOC142977330,inibidor: Kazal,inibidor,0.0,11014,uncharacterized LOC142977330
+gene-LOC142977907,inibidor: Kazal,inibidor,0.13,10125,uncharacterized LOC142977907
+gene-LOC142979209,inibidor: Kazal,inibidor,1.42,7594,thrombin inhibitor rhodniin-like
+gene-LOC142979211,inibidor: Kazal,inibidor,0.0,11014,uncharacterized LOC142979211
+gene-LOC142979335,inibidor: Kazal,inibidor,218.19,493,thrombin inhibitor rhodniin
+gene-LOC142979395,inibidor: Kazal,inibidor,0.62,8681,serine protease inhibitor dipetalogastin-like
+gene-LOC142979401,inibidor: Kazal,inibidor,36.55,1658,uncharacterized LOC142979401
+gene-LOC142979427,inibidor: Kazal,inibidor,15.77,2931,serine protease inhibitor dipetalogastin-like
+gene-LOC142979446,inibidor: Kazal,inibidor,0.46,8996,thrombin inhibitor rhodniin-like
+gene-LOC142979447,inibidor: Kazal,inibidor,3.25,6099,thrombin inhibitor rhodniin-like
+gene-LOC142979564,inibidor: Kazal,inibidor,0.0,11014,thrombin inhibitor rhodniin-like
+gene-LOC142979604,inibidor: Kazal,inibidor,6.28,4783,serine protease inhibitor dipetalogastin-like
+gene-LOC142979729,inibidor: Kazal,inibidor,119.26,748,follistatin-A
+gene-LOC142982654,inibidor: Kazal,inibidor,0.0,11014,uncharacterized LOC142982654
+gene-LOC142982655,inibidor: Kazal,inibidor,0.0,11014,uncharacterized LOC142982655
+gene-LOC142982701,inibidor: Kazal,inibidor,14.57,3075,uncharacterized LOC142982701
+gene-LOC142982803,inibidor: Kazal,inibidor,13.82,3174,serine protease inhibitor dipetalogastin
+gene-LOC142982841,inibidor: Kazal,inibidor,0.0,11014,uncharacterized LOC142982841
+gene-LOC142982893,inibidor: Kazal,inibidor,0.0,11014,thrombin inhibitor rhodniin-like
+gene-LOC142982923,inibidor: Kazal,inibidor,100.27,852,leech-derived tryptase inhibitor C-like
+gene-LOC142982924,inibidor: Kazal,inibidor,1019.81,200,leech-derived tryptase inhibitor C-like
+gene-LOC142983271,inibidor: Kazal,inibidor,0.0,11014,uncharacterized LOC142983271
+gene-LOC142983276,inibidor: Kazal,inibidor,0.0,11014,uncharacterized LOC142983276
+gene-LOC142986720,inibidor: Kazal,inibidor,9.63,3905,solute carrier organic anion transporter family member 4A1
+gene-LOC142987561,inibidor: Kazal,inibidor,7.21,4508,solute carrier organic anion transporter family member 74D
+gene-LOC142987821,inibidor: Kazal,inibidor,0.0,11014,uncharacterized LOC142987821
+gene-Oatp30B,inibidor: Kazal,inibidor,10.23,3771,
+gene-Reck,inibidor: Kazal,inibidor,1.87,7140,
+gene-SPARC,inibidor: Kazal,inibidor,121.51,739,
+gene-magu,inibidor: Kazal,inibidor,8.86,4063,
+gene-Hml,inibidor: TIL,inibidor,0.64,8657,
+gene-LOC142972827,inibidor: TIL,inibidor,860.46,230,inducible metalloproteinase inhibitor protein
+gene-LOC142972828,inibidor: TIL,inibidor,39.6,1569,zonadhesin
+gene-LOC142972829,inibidor: TIL,inibidor,0.93,8207,SCO-spondin
+gene-LOC142972830,inibidor: TIL,inibidor,6.5,4720,serine protease inhibitor swm-1-like
+gene-LOC142972888,inibidor: TIL,inibidor,31.06,1842,uncharacterized LOC142972888
+gene-LOC142972890,inibidor: TIL,inibidor,0.62,8689,uncharacterized LOC142972890
+gene-LOC142976363,inibidor: TIL,inibidor,21.07,2440,zonadhesin-like
+gene-LOC142976364,inibidor: TIL,inibidor,0.89,8251,SCO-spondin-like
+gene-LOC142976365,inibidor: TIL,inibidor,2.89,6346,uncharacterized LOC142976365
+gene-LOC142976367,inibidor: TIL,inibidor,5.04,5254,serine protease inhibitor swm-1
+gene-LOC142976368,inibidor: TIL,inibidor,3.58,5908,venom serine protease inhibitor-like
+gene-LOC142976747,inibidor: TIL,inibidor,27.16,2044,venom peptide CtAPI-like
+gene-LOC142978905,inibidor: TIL,inibidor,0.02,10885,uncharacterized LOC142978905
+gene-LOC142979468,inibidor: TIL,inibidor,3.73,5824,von Willebrand factor-like
+gene-LOC142979503,inibidor: TIL,inibidor,0.0,11014,uncharacterized LOC142979503
+gene-LOC142979520,inibidor: TIL,inibidor,0.0,11014,uncharacterized LOC142979520
+gene-LOC142979569,inibidor: TIL,inibidor,0.0,11014,serine protease inhibitor swm-1-like
+gene-LOC142980378,inibidor: TIL,inibidor,1857.17,130,uncharacterized LOC142980378
+gene-LOC142982923,inibidor: TIL,inibidor,100.27,852,leech-derived tryptase inhibitor C-like
+gene-cv-2,inibidor: TIL,inibidor,3.42,5999,
+gene-nahoda,inibidor: TIL,inibidor,1.82,7191,
+gene-Appl,inibidor: Kunitz/BPTI,inibidor,6.39,4753,
+gene-LOC142972193,inibidor: Kunitz/BPTI,inibidor,0.0,11014,uncharacterized LOC142972193
+gene-LOC142974373,inibidor: Kunitz/BPTI,inibidor,0.15,10011,spondin-1
+gene-LOC142974893,inibidor: Kunitz/BPTI,inibidor,0.0,11014,boophilin-H2
+gene-LOC142975311,inibidor: Kunitz/BPTI,inibidor,0.4,9140,spondin-1
+gene-LOC142975449,inibidor: Kunitz/BPTI,inibidor,0.94,8177,spondin-1
+gene-LOC142976612,inibidor: Kunitz/BPTI,inibidor,0.37,9233,amyloid-beta precursor protein-like
+gene-LOC142976693,inibidor: Kunitz/BPTI,inibidor,0.0,11014,inter-alpha-trypsin inhibitor-like
+gene-LOC142977464,inibidor: Kunitz/BPTI,inibidor,0.0,11014,kunitz-type serine protease inhibitor homolog calcicludine-like
+gene-LOC142978503,inibidor: Kunitz/BPTI,inibidor,0.0,11014,trypsin inhibitor-like
+gene-LOC142980131,inibidor: Kunitz/BPTI,inibidor,0.9,8233,uncharacterized LOC142980131
+gene-LOC142980202,inibidor: Kunitz/BPTI,inibidor,0.0,11014,kunitz-type serine protease inhibitor B6-like
+gene-LOC142981232,inibidor: Kunitz/BPTI,inibidor,4.13,5641,uncharacterized LOC142981232
+gene-LOC142981253,inibidor: Kunitz/BPTI,inibidor,7.28,4496,papilin
+gene-LOC142982306,inibidor: Kunitz/BPTI,inibidor,25.23,2164,spondin-2
+gene-LOC142984410,inibidor: Kunitz/BPTI,inibidor,0.0,11014,trypsin inhibitor-like
+gene-LOC142984445,inibidor: Kunitz/BPTI,inibidor,0.0,11014,trypsin inhibitor-like
+gene-LOC142984516,inibidor: Kunitz/BPTI,inibidor,2.59,6556,PI-stichotoxin-She2a-like
+gene-LOC142984595,inibidor: Kunitz/BPTI,inibidor,0.0,11014,uncharacterized LOC142984595
+gene-LOC142984597,inibidor: Kunitz/BPTI,inibidor,0.0,11014,trypsin inhibitor-like
+gene-LOC142986467,inibidor: Kunitz/BPTI,inibidor,0.0,11014,kunitz-type serine protease inhibitor A-like
+gene-LOC142986620,inibidor: Kunitz/BPTI,inibidor,0.0,11014,kunitz-type serine protease inhibitor A
+gene-LOC142986797,inibidor: Kunitz/BPTI,inibidor,0.06,10634,kunitz-type serine protease inhibitor A
+gene-LOC142987082,inibidor: Kunitz/BPTI,inibidor,0.0,11014,uncharacterized LOC142987082
+gene-axo,inibidor: Kunitz/BPTI,inibidor,0.78,8417,
+gene-fat-spondin,inibidor: Kunitz/BPTI,inibidor,24.34,2230,
+gene-26-29-p,inibidor: pró-domínio I29,inibidor,124.47,724,
+gene-Bcp,inibidor: pró-domínio I29,inibidor,1039.84,195,
+gene-Catl-like,inibidor: pró-domínio I29,inibidor,0.21,9748,
+gene-LOC142974550,inibidor: pró-domínio I29,inibidor,1.26,7765,berghepain-1
+gene-LOC142974551,inibidor: pró-domínio I29,inibidor,0.0,11014,uncharacterized LOC142974551
+gene-LOC142974567,inibidor: pró-domínio I29,inibidor,0.46,9008,uncharacterized LOC142974567
+gene-LOC142974583,inibidor: pró-domínio I29,inibidor,11.37,3545,uncharacterized LOC142974583
+gene-LOC142974702,inibidor: pró-domínio I29,inibidor,0.43,9072,uncharacterized LOC142974702
+gene-LOC142974703,inibidor: pró-domínio I29,inibidor,0.0,11014,uncharacterized LOC142974703
+gene-LOC142974728,inibidor: pró-domínio I29,inibidor,0.0,11014,uncharacterized LOC142974728
+gene-LOC142974767,inibidor: pró-domínio I29,inibidor,4.97,5288,cathepsin F-like
+gene-LOC142974769,inibidor: pró-domínio I29,inibidor,0.0,11014,uncharacterized LOC142974769
+gene-LOC142974898,inibidor: pró-domínio I29,inibidor,1.1,7949,uncharacterized LOC142974898
+gene-LOC142974958,inibidor: pró-domínio I29,inibidor,169.8,588,cysteine proteinase-like
+gene-LOC142974959,inibidor: pró-domínio I29,inibidor,0.0,11014,uncharacterized LOC142974959
+gene-LOC142978717,inibidor: pró-domínio I29,inibidor,0.7,8545,uncharacterized LOC142978717
+gene-LOC142978830,inibidor: pró-domínio I29,inibidor,0.46,8997,uncharacterized LOC142978830
+gene-LOC142980561,inibidor: pró-domínio I29,inibidor,2.11,6953,cathepsin O-like
+gene-LOC142980573,inibidor: pró-domínio I29,inibidor,0.53,8853,cathepsin O-like
+gene-LOC142980579,inibidor: pró-domínio I29,inibidor,8.6,4130,cathepsin O
+gene-LOC142980945,inibidor: pró-domínio I29,inibidor,76.64,1025,cathepsin L-like
+gene-LOC142981007,inibidor: pró-domínio I29,inibidor,0.63,8665,uncharacterized LOC142981007
+gene-LOC142982771,inibidor: pró-domínio I29,inibidor,0.0,11014,cathepsin S-like
+gene-LOC142982871,inibidor: pró-domínio I29,inibidor,0.32,9372,cathepsin L-like peptidase
+gene-LOC142983149,inibidor: pró-domínio I29,inibidor,0.04,10777,uncharacterized LOC142983149
+gene-LOC142983150,inibidor: pró-domínio I29,inibidor,0.04,10777,uncharacterized LOC142983150
+gene-LOC142984006,inibidor: pró-domínio I29,inibidor,0.04,10720,cathepsin S
+gene-LOC142987118,inibidor: pró-domínio I29,inibidor,4.63,5419,uncharacterized LOC142987118
+gene-LOC142987119,inibidor: pró-domínio I29,inibidor,1.25,7767,uncharacterized LOC142987119
+gene-LOC142987120,inibidor: pró-domínio I29,inibidor,0.48,8939,cathepsin L
+gene-LOC142987123,inibidor: pró-domínio I29,inibidor,0.49,8931,cathepsin L-like
+gene-LOC142987697,inibidor: pró-domínio I29,inibidor,0.13,10111,cathepsin L-like
+gene-LOC142987698,inibidor: pró-domínio I29,inibidor,0.0,11014,uncharacterized LOC142987698
+gene-LOC142987699,inibidor: pró-domínio I29,inibidor,0.34,9307,uncharacterized LOC142987699
+gene-Hasp,inibidor: WAP,inibidor,0.41,9119,
+gene-Kal1,inibidor: WAP,inibidor,18.01,2709,
+gene-LOC142973772,inibidor: WAP,inibidor,74.84,1041,whey acidic protein-like
+gene-LOC142973837,inibidor: WAP,inibidor,0.0,11014,uncharacterized LOC142973837
+gene-LOC142977464,inibidor: WAP,inibidor,0.0,11014,kunitz-type serine protease inhibitor homolog calcicludine-like
+gene-LOC142980131,inibidor: WAP,inibidor,0.9,8233,uncharacterized LOC142980131
+gene-LOC142981161,inibidor: WAP,inibidor,0.0,11014,waprin-Thr1-like
+gene-LOC142981232,inibidor: WAP,inibidor,4.13,5641,uncharacterized LOC142981232
+gene-LOC142981253,inibidor: WAP,inibidor,7.28,4496,papilin
+gene-LOC142982830,inibidor: WAP,inibidor,52.45,1298,waprin-Thr1
+gene-LOC142984445,inibidor: WAP,inibidor,0.0,11014,trypsin inhibitor-like
+gene-LOC142984516,inibidor: WAP,inibidor,2.59,6556,PI-stichotoxin-She2a-like
+gene-LOC142984597,inibidor: WAP,inibidor,0.0,11014,trypsin inhibitor-like
+gene-Cow,inibidor: tireoglobulina tipo 1,inibidor,9.17,4007,
+gene-LOC142978345,inibidor: tireoglobulina tipo 1,inibidor,0.0,11014,uncharacterized LOC142978345
+gene-LOC142981232,inibidor: tireoglobulina tipo 1,inibidor,4.13,5641,uncharacterized LOC142981232
+gene-LOC142984468,inibidor: tireoglobulina tipo 1,inibidor,0.24,9614,thyroglobulin
+gene-Ldlr,inibidor: tireoglobulina tipo 1,inibidor,316.14,385,
+gene-magu,inibidor: tireoglobulina tipo 1,inibidor,8.86,4063,
+gene-LOC142980712,inibidor: pacifastina,inibidor,0.0,11014,uncharacterized LOC142980712
+gene-LOC142982556,inibidor: pacifastina,inibidor,114.5,777,uncharacterized LOC142982556
+gene-LOC142982557,inibidor: pacifastina,inibidor,0.07,10485,uncharacterized LOC142982557
+gene-LOC142982852,inibidor: pacifastina,inibidor,0.0,11014,uncharacterized LOC142982852
+gene-LOC142982853,inibidor: pacifastina,inibidor,0.0,11014,uncharacterized LOC142982853
+gene-LOC142982947,inibidor: pacifastina,inibidor,0.0,11014,uncharacterized LOC142982947
+gene-LOC142983147,inibidor: pacifastina,inibidor,0.0,11014,uncharacterized LOC142983147
+gene-LOC142980945,inibidor: cistatina,inibidor,76.64,1025,cathepsin L-like
+gene-LOC142981007,inibidor: cistatina,inibidor,0.63,8665,uncharacterized LOC142981007
+gene-LOC142987120,inibidor: cistatina,inibidor,0.48,8939,cathepsin L
+gene-LOC142987698,inibidor: cistatina,inibidor,0.0,11014,uncharacterized LOC142987698
+gene-LOC142981232,inibidor: antistasina,inibidor,4.13,5641,uncharacterized LOC142981232
+gene-LOC142976588,inibidor: α2-macroglobulina,inibidor,0.11,10273,C3 and PZP-like alpha-2-macroglobulin domain-containing protein 8
+gene-LOC142979828,inibidor: α2-macroglobulina,inibidor,2.3,6791,uncharacterized LOC142979828
+gene-LOC142987437,inibidor: α2-macroglobulina,inibidor,18.55,2648,thioester-containing protein 1
+gene-Mcr,inibidor: α2-macroglobulina,inibidor,5.8,4947,
+gene-LOC142975351,lisozima,imunidade,5.16,5220,lysozyme-like
+gene-LOC142975352,lisozima,imunidade,4.46,5490,lysozyme-like
+gene-LOC142975353,lisozima,imunidade,0.42,9102,lysozyme-like
+gene-LOC142975354,lisozima,imunidade,1.42,7596,lysozyme-like
+gene-LOC142975355,lisozima,imunidade,0.14,10092,lysozyme-like
+gene-LOC142975356,lisozima,imunidade,0.0,11014,lysozyme-like
+gene-LOC142975629,lisozima,imunidade,2361.47,111,lysozyme
+gene-LOC142975682,lisozima,imunidade,34.1,1740,lysozyme-like
+gene-LOC142976455,lisozima,imunidade,20.86,2458,lysozyme-like
+gene-LOC142976456,lisozima,imunidade,5.7,4994,lysozyme-like
+gene-LOC142976590,lisozima,imunidade,0.0,11014,lysozyme-like
+gene-LOC142976649,lisozima,imunidade,0.0,11014,lysozyme-like
+gene-LOC142979327,lisozima,imunidade,132.23,703,lysozyme-like
+gene-LOC142979463,lisozima,imunidade,597.34,280,lysozyme
+gene-LOC142979498,lisozima,imunidade,154.77,624,lysozyme 1-like
+gene-LOC142979500,lisozima,imunidade,130.4,708,lysozyme
+gene-LOC142983030,lisozima,imunidade,2.72,6466,uncharacterized LOC142983030
+gene-LOC142983135,lisozima,imunidade,3.47,5955,lysozyme
+gene-LOC142986178,lisozima,imunidade,201.33,525,uncharacterized LOC142986178
+gene-Llp1,lisozima,imunidade,6.73,4644,
+gene-LOC142974295,peptídeo antimicrobiano clássico,imunidade,0.0,11014,uncharacterized LOC142974295
+gene-LOC142983071,peptídeo antimicrobiano clássico,imunidade,27.99,2002,attacin-A-like
+gene-LOC142983084,peptídeo antimicrobiano clássico,imunidade,6.79,4623,attacin-A-like
+gene-LOC142983085,peptídeo antimicrobiano clássico,imunidade,11.08,3597,attacin-A-like
+gene-LOC142983091,peptídeo antimicrobiano clássico,imunidade,23.91,2259,attacin-A-like
+gene-LOC142983097,peptídeo antimicrobiano clássico,imunidade,6.57,4704,attacin-A-like
+gene-LOC142983111,peptídeo antimicrobiano clássico,imunidade,21.46,2407,attacin-A-like
+gene-LOC142983114,peptídeo antimicrobiano clássico,imunidade,1.36,7660,attacin-A-like
+gene-LOC142983130,peptídeo antimicrobiano clássico,imunidade,10.89,3638,attacin-A-like
+gene-LOC142983174,peptídeo antimicrobiano clássico,imunidade,0.88,8268,attacin-A-like
+gene-LOC142983196,peptídeo antimicrobiano clássico,imunidade,2.69,6485,gloverin-like
+gene-LOC142983199,peptídeo antimicrobiano clássico,imunidade,0.14,10096,attacin-A-like
+gene-LOC142983235,peptídeo antimicrobiano clássico,imunidade,11.61,3501,attacin-A-like
+gene-LOC142983236,peptídeo antimicrobiano clássico,imunidade,37.92,1619,attacin-A-like
+gene-LOC142983237,peptídeo antimicrobiano clássico,imunidade,22.31,2358,attacin-A-like
+gene-LOC142983484,peptídeo antimicrobiano clássico,imunidade,101.81,842,hyphancin-3F
+gene-LOC142983485,peptídeo antimicrobiano clássico,imunidade,8.82,4074,cecropin-D
+gene-LOC142983486,peptídeo antimicrobiano clássico,imunidade,0.0,11014,cecropin
+gene-LOC142983605,peptídeo antimicrobiano clássico,imunidade,5.94,4898,hyphancin-3F-like
+gene-LOC142983606,peptídeo antimicrobiano clássico,imunidade,40.64,1538,hyphancin-3F-like
+gene-LOC142983607,peptídeo antimicrobiano clássico,imunidade,43.82,1451,hyphancin-3D
+gene-Mor,peptídeo antimicrobiano clássico,imunidade,0.0,11014,
+gene-CTL10,lectina tipo C,imunidade,709.84,255,
+gene-CTL11,lectina tipo C,imunidade,18.02,2708,
+gene-CTL16,lectina tipo C,imunidade,3.35,6034,
+gene-CTL4,lectina tipo C,imunidade,1.61,7403,
+gene-CTL6,lectina tipo C,imunidade,0.0,11014,
+gene-LOC142973201,lectina tipo C,imunidade,2.45,6653,uncharacterized LOC142973201
+gene-LOC142973312,lectina tipo C,imunidade,1.28,7736,uncharacterized LOC142973312
+gene-LOC142973331,lectina tipo C,imunidade,0.87,8285,hemolymph lipopolysaccharide-binding protein-like
+gene-LOC142973332,lectina tipo C,imunidade,0.19,9827,snaclec coagulation factor IX-binding protein subunit A-like
+gene-LOC142973529,lectina tipo C,imunidade,2.22,6874,lymphocyte antigen 75-like
+gene-LOC142974604,lectina tipo C,imunidade,4.52,5461,uncharacterized LOC142974604
+gene-LOC142974671,lectina tipo C,imunidade,6.69,4656,collectin-11-like
+gene-LOC142975053,lectina tipo C,imunidade,67.21,1114,galactose-specific lectin nattectin-like
+gene-LOC142975246,lectina tipo C,imunidade,361.85,354,uncharacterized LOC142975246
+gene-LOC142976532,lectina tipo C,imunidade,7.36,4469,lymphocyte antigen 75-like
+gene-LOC142977010,lectina tipo C,imunidade,23.72,2273,uncharacterized LOC142977010
+gene-LOC142977059,lectina tipo C,imunidade,4684.22,43,uncharacterized LOC142977059
+gene-LOC142977080,lectina tipo C,imunidade,0.0,11014,macrophage mannose receptor 1-like
+gene-LOC142977109,lectina tipo C,imunidade,3.46,5968,secretory phospholipase A2 receptor-like
+gene-LOC142977296,lectina tipo C,imunidade,9.96,3842,C-type lectin domain family 4 member M
+gene-LOC142977395,lectina tipo C,imunidade,0.0,11014,macrophage mannose receptor 1-like
+gene-LOC142978103,lectina tipo C,imunidade,40.28,1550,uncharacterized LOC142978103
+gene-LOC142978322,lectina tipo C,imunidade,0.04,10772,uncharacterized LOC142978322
+gene-LOC142978926,lectina tipo C,imunidade,1.09,7960,uncharacterized LOC142978926
+gene-LOC142980526,lectina tipo C,imunidade,25.26,2162,uncharacterized LOC142980526
+gene-LOC142982103,lectina tipo C,imunidade,154.44,625,killer cell lectin-like receptor subfamily F member 1
+gene-LOC142982791,lectina tipo C,imunidade,552.55,292,C-type lectin domain-containing protein 161-like
+gene-LOC142983402,lectina tipo C,imunidade,10.34,3751,macrophage mannose receptor 1
+gene-LOC142983507,lectina tipo C,imunidade,24.64,2210,C-type mannose receptor 2-like
+gene-LOC142983518,lectina tipo C,imunidade,10.63,3689,macrophage mannose receptor 1-like
+gene-LOC142983519,lectina tipo C,imunidade,0.0,11014,C-type mannose receptor 2-like
+gene-LOC142983659,lectina tipo C,imunidade,0.0,11014,C-type lectin domain family 4 member E-like
+gene-LOC142983660,lectina tipo C,imunidade,2.16,6917,C-type mannose receptor 2-like
+gene-LOC142983722,lectina tipo C,imunidade,0.0,11014,uncharacterized LOC142983722
+gene-LOC142983855,lectina tipo C,imunidade,1.23,7794,macrophage mannose receptor 1-like
+gene-LOC142983856,lectina tipo C,imunidade,0.06,10613,uncharacterized LOC142983856
+gene-LOC142983883,lectina tipo C,imunidade,7.83,4325,C-type mannose receptor 2-like
+gene-LOC142983886,lectina tipo C,imunidade,6.47,4733,lymphocyte antigen 75-like
+gene-LOC142983923,lectina tipo C,imunidade,29.53,1921,uncharacterized LOC142983923
+gene-LOC142983933,lectina tipo C,imunidade,6.3,4777,macrophage mannose receptor 1-like
+gene-LOC142983934,lectina tipo C,imunidade,1.51,7489,C-type mannose receptor 2-like
+gene-LOC142983943,lectina tipo C,imunidade,47.19,1379,macrophage mannose receptor 1-like
+gene-LOC142983946,lectina tipo C,imunidade,5.97,4886,uncharacterized LOC142983946
+gene-LOC142983948,lectina tipo C,imunidade,167.93,594,macrophage mannose receptor 1-like
+gene-LOC142983963,lectina tipo C,imunidade,1.5,7503,uncharacterized LOC142983963
+gene-LOC142983974,lectina tipo C,imunidade,1.71,7294,secretory phospholipase A2 receptor-like
+gene-LOC142983979,lectina tipo C,imunidade,18.09,2702,macrophage mannose receptor 1
+gene-LOC142984387,lectina tipo C,imunidade,0.0,11014,hemolymph lipopolysaccharide-binding protein-like
+gene-LOC142984421,lectina tipo C,imunidade,0.0,11014,uncharacterized LOC142984421
+gene-LOC142984452,lectina tipo C,imunidade,0.0,11014,snaclec coagulation factor IX-binding protein subunit A-like
+gene-LOC142984453,lectina tipo C,imunidade,0.29,9472,macrophage mannose receptor 1-like
+gene-LOC142984485,lectina tipo C,imunidade,0.0,11014,C-type mannose receptor 2-like
+gene-LOC142984528,lectina tipo C,imunidade,0.0,11014,uncharacterized LOC142984528
+gene-LOC142984547,lectina tipo C,imunidade,32.54,1796,macrophage mannose receptor 1-like
+gene-LOC142984548,lectina tipo C,imunidade,0.17,9907,macrophage mannose receptor 1
+gene-LOC142984561,lectina tipo C,imunidade,0.15,10036,macrophage mannose receptor 1-like
+gene-LOC142984679,lectina tipo C,imunidade,0.0,11014,uncharacterized LOC142984679
+gene-LOC142985376,lectina tipo C,imunidade,0.0,11014,uncharacterized LOC142985376
+gene-LOC142986022,lectina tipo C,imunidade,1.26,7764,uncharacterized LOC142986022
+gene-LOC142986246,lectina tipo C,imunidade,0.45,9034,uncharacterized LOC142986246
+gene-LOC142986411,lectina tipo C,imunidade,14.94,3026,uncharacterized LOC142986411
+gene-LOC142987601,lectina tipo C,imunidade,0.19,9800,uncharacterized LOC142987601
+gene-LOC142987853,lectina tipo C,imunidade,6.66,4670,secretory phospholipase A2 receptor-like
+gene-bark,lectina tipo C,imunidade,6.19,4816,
+gene-dsd,lectina tipo C,imunidade,1.33,7692,
+gene-fw,lectina tipo C,imunidade,4.88,5329,
+gene-nw,lectina tipo C,imunidade,191.4,543,
+gene-slf,lectina tipo C,imunidade,26.89,2063,
+gene-uif,lectina tipo C,imunidade,11.86,3464,
+gene-LOC142981433,PGRP,imunidade,0.26,9572,peptidoglycan-recognition protein LB-like
+gene-LOC142981435,PGRP,imunidade,0.36,9256,peptidoglycan-recognition protein LB
+gene-LOC142983112,PGRP,imunidade,303.46,395,peptidoglycan recognition protein-like
+gene-LOC142986242,PGRP,imunidade,4.94,5296,peptidoglycan-recognition protein SC2
+gene-LOC142986381,PGRP,imunidade,1.94,7081,peptidoglycan-recognition protein LC
+gene-PGRP-S1,PGRP,imunidade,101.47,844,
+gene-PGRP-S2,PGRP,imunidade,0.0,11014,
+gene-PGRP-S5,PGRP,imunidade,39.66,1567,
+gene-Fer1HCH,ferritina,imunidade,2739.86,104,
+gene-Fer2LCH,ferritina,imunidade,1688.09,138,
+gene-LOC142974463,ferritina,imunidade,0.0,11014,ferritin heavy chain B
+gene-LOC142973966,transferrina,imunidade,0.0,11014,transferrin
+gene-LOC142973967,transferrina,imunidade,0.0,11014,uncharacterized LOC142973967
+gene-LOC142985158,transferrina,imunidade,0.02,10933,transferrin
+gene-LOC142985234,transferrina,imunidade,2.4,6694,transferrin
+gene-Tf,transferrina,imunidade,7.67,4375,
+gene-Tsf2,transferrina,imunidade,54.12,1276,
+gene-LOC142975017,fator ativador de fenoloxidase,melanização,0.12,10174,phenoloxidase-activating enzyme
+gene-LOC142975290,fator ativador de fenoloxidase,melanização,325.82,377,phenoloxidase-activating enzyme 1
+gene-LOC142981298,fator ativador de fenoloxidase,melanização,0.21,9759,phenoloxidase-activating factor 1
+gene-LOC142983020,fator ativador de fenoloxidase,melanização,19.01,2618,phenoloxidase-activating enzyme-like
+gene-LOC142983021,fator ativador de fenoloxidase,melanização,17.43,2757,phenoloxidase-activating enzyme-like
+gene-LOC142983022,fator ativador de fenoloxidase,melanização,1070.44,192,phenoloxidase-activating enzyme-like
+gene-LOC142983160,fator ativador de fenoloxidase,melanização,27.02,2052,phenoloxidase-activating enzyme-like
+gene-LOC142983211,fator ativador de fenoloxidase,melanização,3.57,5917,phenoloxidase-activating enzyme-like
+gene-LOC142983548,fator ativador de fenoloxidase,melanização,0.06,10589,phenoloxidase-activating factor 3-like
+gene-LOC142985248,fator ativador de fenoloxidase,melanização,553.78,291,phenoloxidase-activating factor 2
+gene-LOC142974825,yellow / royal jelly,melanização,0.25,9589,dopaminechrome tautomerase
+gene-LOC142974831,yellow / royal jelly,melanização,0.0,11014,uncharacterized LOC142974831
+gene-LOC142980228,yellow / royal jelly,melanização,0.0,11014,dopaminechrome tautomerase-like
+gene-LOC142985394,yellow / royal jelly,melanização,0.49,8934,L-dopachrome tautomerase yellow-f2-like
+gene-Y-b,yellow / royal jelly,melanização,1580.81,146,
+gene-Y-c,yellow / royal jelly,melanização,18.36,2671,
+gene-Y-d,yellow / royal jelly,melanização,7.89,4302,
+gene-Y-e,yellow / royal jelly,melanização,0.29,9468,
+gene-Y-fb,yellow / royal jelly,melanização,14.14,3133,
+gene-Y-y,yellow / royal jelly,melanização,3.33,6053,
+gene-yellow-12,yellow / royal jelly,melanização,0.08,10442,
+gene-yellow-f,yellow / royal jelly,melanização,34.83,1712,
+gene-CPH28,proteína cuticular,integumento,1.42,7605,
+gene-CPH30,proteína cuticular,integumento,0.29,9463,
+gene-CPH5,proteína cuticular,integumento,270.42,435,
+gene-CPR1,proteína cuticular,integumento,6197.71,15,
+gene-CPR123,proteína cuticular,integumento,0.0,11014,
+gene-CPR125,proteína cuticular,integumento,0.0,11014,
+gene-CPR126,proteína cuticular,integumento,0.07,10538,
+gene-CPR128,proteína cuticular,integumento,0.0,11014,
+gene-CPR129,proteína cuticular,integumento,0.23,9648,
+gene-CPR130,proteína cuticular,integumento,0.17,9916,
+gene-CPR132,proteína cuticular,integumento,0.0,11014,
+gene-CPR133,proteína cuticular,integumento,0.0,11014,
+gene-CPR135,proteína cuticular,integumento,0.0,11014,
+gene-CPR136,proteína cuticular,integumento,0.0,11014,
+gene-CPR139,proteína cuticular,integumento,0.0,11014,
+gene-CPR146,proteína cuticular,integumento,445.3,318,
+gene-CPR147,proteína cuticular,integumento,6.78,4627,
+gene-CPR15,proteína cuticular,integumento,0.37,9254,
+gene-CPR16,proteína cuticular,integumento,0.0,11014,
+gene-CPR20,proteína cuticular,integumento,3.92,5733,
+gene-CPR21,proteína cuticular,integumento,12369.53,5,
+gene-CPR23,proteína cuticular,integumento,2.06,6983,
+gene-CPR25,proteína cuticular,integumento,0.0,11014,
+gene-CPR33,proteína cuticular,integumento,2.12,6947,
+gene-CPR34,proteína cuticular,integumento,0.94,8191,
+gene-CPR40,proteína cuticular,integumento,6.07,4849,
+gene-CPR41,proteína cuticular,integumento,0.59,8743,
+gene-CPR48,proteína cuticular,integumento,0.0,11014,
+gene-CPR49,proteína cuticular,integumento,0.0,11014,
+gene-CPR54,proteína cuticular,integumento,0.14,10049,
+gene-CPR55,proteína cuticular,integumento,0.56,8795,
+gene-CPR56,proteína cuticular,integumento,37.66,1624,
+gene-CPR57,proteína cuticular,integumento,0.06,10575,
+gene-CPR6,proteína cuticular,integumento,0.08,10469,
+gene-CPR62,proteína cuticular,integumento,0.59,8745,
+gene-CPR65,proteína cuticular,integumento,0.0,11014,
+gene-CPR69,proteína cuticular,integumento,1.26,7763,
+gene-CPR7,proteína cuticular,integumento,0.95,8172,
+gene-CPR70,proteína cuticular,integumento,2.5,6620,
+gene-CPR71,proteína cuticular,integumento,0.0,11014,
+gene-CPR72,proteína cuticular,integumento,0.0,11014,
+gene-CPR73,proteína cuticular,integumento,0.0,11014,
+gene-CPR79,proteína cuticular,integumento,4.25,5578,
+gene-CPR8,proteína cuticular,integumento,0.0,11014,
+gene-CPR81,proteína cuticular,integumento,0.0,11014,
+gene-CPR82,proteína cuticular,integumento,0.0,11014,
+gene-CPR83,proteína cuticular,integumento,0.07,10527,
+gene-CPR84,proteína cuticular,integumento,5.35,5139,
+gene-CPR9,proteína cuticular,integumento,0.0,11014,
+gene-CPR90,proteína cuticular,integumento,0.0,11014,
+gene-CPR91,proteína cuticular,integumento,5.3,5156,
+gene-CPR92,proteína cuticular,integumento,22.1,2372,
+gene-CPR93,proteína cuticular,integumento,0.0,11014,
+gene-CPR94,proteína cuticular,integumento,0.0,11014,
+gene-Cpr,proteína cuticular,integumento,13.64,3197,
+gene-Cpr100A,proteína cuticular,integumento,1.53,7464,
+gene-Cpr50Cb,proteína cuticular,integumento,0.68,8577,
+gene-Cpr64Ac,proteína cuticular,integumento,0.0,11014,
+gene-Cpr66D,proteína cuticular,integumento,0.0,11014,
+gene-Cpr67B,proteína cuticular,integumento,285.36,413,
+gene-Cpr73D,proteína cuticular,integumento,1.01,8091,
+gene-LOC142972728,proteína cuticular,integumento,0.0,11014,flexible cuticle protein 12-like
+gene-LOC142972924,proteína cuticular,integumento,1.62,7393,uncharacterized LOC142972924
+gene-LOC142972953,proteína cuticular,integumento,11.18,3577,uncharacterized LOC142972953
+gene-LOC142972957,proteína cuticular,integumento,0.0,11014,endocuticle structural glycoprotein ABD-5-like
+gene-LOC142972958,proteína cuticular,integumento,0.0,11014,endocuticle structural glycoprotein ABD-5-like
+gene-LOC142972962,proteína cuticular,integumento,0.0,11014,endocuticle structural glycoprotein SgAbd-5-like
+gene-LOC142972963,proteína cuticular,integumento,0.0,11014,endocuticle structural glycoprotein SgAbd-5-like
+gene-LOC142972965,proteína cuticular,integumento,29.38,1930,endocuticle structural glycoprotein SgAbd-2-like
+gene-LOC142972967,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142972967
+gene-LOC142972968,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142972968
+gene-LOC142972971,proteína cuticular,integumento,0.34,9339,endocuticle structural glycoprotein ABD-4-like
+gene-LOC142972974,proteína cuticular,integumento,7.05,4554,uncharacterized LOC142972974
+gene-LOC142972975,proteína cuticular,integumento,0.0,11014,larval cuticle protein 1-like
+gene-LOC142972976,proteína cuticular,integumento,0.25,9579,larval cuticle protein 1-like
+gene-LOC142972977,proteína cuticular,integumento,0.0,11014,larval cuticle protein 16/17-like
+gene-LOC142972978,proteína cuticular,integumento,0.08,10425,larval cuticle protein 1-like
+gene-LOC142972979,proteína cuticular,integumento,22.09,2373,larval cuticle protein 16/17-like
+gene-LOC142972980,proteína cuticular,integumento,272.75,432,larval cuticle protein 1
+gene-LOC142973074,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142973074
+gene-LOC142973075,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142973075
+gene-LOC142973077,proteína cuticular,integumento,0.0,11014,cuticle protein 18.6-like
+gene-LOC142973078,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142973078
+gene-LOC142973080,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142973080
+gene-LOC142973082,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142973082
+gene-LOC142973083,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142973083
+gene-LOC142973084,proteína cuticular,integumento,0.0,11014,cuticle protein 19-like
+gene-LOC142973086,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142973086
+gene-LOC142973087,proteína cuticular,integumento,2.75,6444,uncharacterized LOC142973087
+gene-LOC142973089,proteína cuticular,integumento,3.34,6049,uncharacterized LOC142973089
+gene-LOC142973094,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142973094
+gene-LOC142973095,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142973095
+gene-LOC142973096,proteína cuticular,integumento,0.0,11014,larval cuticle protein A2B-like
+gene-LOC142973097,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142973097
+gene-LOC142973098,proteína cuticular,integumento,0.0,11014,cuticle protein 19
+gene-LOC142973099,proteína cuticular,integumento,0.0,11014,cuticle protein 19-like
+gene-LOC142973100,proteína cuticular,integumento,0.0,11014,larval cuticle protein A2B-like
+gene-LOC142973103,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142973103
+gene-LOC142973104,proteína cuticular,integumento,8.36,4187,uncharacterized LOC142973104
+gene-LOC142973105,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142973105
+gene-LOC142973106,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142973106
+gene-LOC142973107,proteína cuticular,integumento,0.07,10543,uncharacterized LOC142973107
+gene-LOC142973108,proteína cuticular,integumento,24.92,2187,uncharacterized LOC142973108
+gene-LOC142973112,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142973112
+gene-LOC142973115,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142973115
+gene-LOC142973231,proteína cuticular,integumento,0.0,11014,cuticle protein 19-like
+gene-LOC142973253,proteína cuticular,integumento,2.79,6417,uncharacterized LOC142973253
+gene-LOC142973254,proteína cuticular,integumento,5.58,5041,uncharacterized LOC142973254
+gene-LOC142973255,proteína cuticular,integumento,2.41,6684,uncharacterized LOC142973255
+gene-LOC142973261,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142973261
+gene-LOC142973262,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142973262
+gene-LOC142973264,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142973264
+gene-LOC142973265,proteína cuticular,integumento,0.0,11014,cuticle protein 7-like
+gene-LOC142973266,proteína cuticular,integumento,0.21,9757,uncharacterized LOC142973266
+gene-LOC142973268,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142973268
+gene-LOC142973269,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142973269
+gene-LOC142973270,proteína cuticular,integumento,0.22,9705,uncharacterized LOC142973270
+gene-LOC142973271,proteína cuticular,integumento,0.25,9593,uncharacterized LOC142973271
+gene-LOC142973272,proteína cuticular,integumento,0.6,8727,uncharacterized LOC142973272
+gene-LOC142973273,proteína cuticular,integumento,1.17,7863,cuticle protein 19-like
+gene-LOC142973275,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142973275
+gene-LOC142973276,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142973276
+gene-LOC142973277,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142973277
+gene-LOC142973278,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142973278
+gene-LOC142973279,proteína cuticular,integumento,0.41,9125,uncharacterized LOC142973279
+gene-LOC142973280,proteína cuticular,integumento,0.0,11014,cuticle protein 19-like
+gene-LOC142973281,proteína cuticular,integumento,0.0,11014,cuticle protein 19-like
+gene-LOC142973282,proteína cuticular,integumento,0.0,11014,cuticle protein 19-like
+gene-LOC142973283,proteína cuticular,integumento,0.0,11014,cuticle protein 19-like
+gene-LOC142973284,proteína cuticular,integumento,0.0,11014,cuticle protein 19-like
+gene-LOC142973286,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142973286
+gene-LOC142973287,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142973287
+gene-LOC142973288,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142973288
+gene-LOC142973290,proteína cuticular,integumento,0.16,9981,endocuticle structural glycoprotein SgAbd-8-like
+gene-LOC142973351,proteína cuticular,integumento,0.15,10021,endocuticle structural glycoprotein SgAbd-2-like
+gene-LOC142973353,proteína cuticular,integumento,119.16,749,flexible cuticle protein 12
+gene-LOC142973355,proteína cuticular,integumento,0.0,11014,endocuticle structural protein SgAbd-6-like
+gene-LOC142973356,proteína cuticular,integumento,2.37,6733,endocuticle structural glycoprotein SgAbd-5-like
+gene-LOC142973357,proteína cuticular,integumento,0.76,8439,endocuticle structural glycoprotein ABD-5-like
+gene-LOC142973358,proteína cuticular,integumento,0.0,11014,endocuticle structural glycoprotein ABD-5-like
+gene-LOC142973361,proteína cuticular,integumento,0.0,11014,larval cuticle protein LCP-17-like
+gene-LOC142973362,proteína cuticular,integumento,0.29,9458,endocuticle structural glycoprotein SgAbd-8-like
+gene-LOC142973379,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142973379
+gene-LOC142973430,proteína cuticular,integumento,4.54,5450,flexible cuticle protein 12
+gene-LOC142973431,proteína cuticular,integumento,48.45,1359,flexible cuticle protein 12
+gene-LOC142973840,proteína cuticular,integumento,9.15,4008,flexible cuticle protein 12-like
+gene-LOC142975587,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142975587
+gene-LOC142975847,proteína cuticular,integumento,4.42,5507,uncharacterized LOC142975847
+gene-LOC142976482,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142976482
+gene-LOC142977602,proteína cuticular,integumento,66.79,1119,larval cuticle protein LCP-17
+gene-LOC142977603,proteína cuticular,integumento,1.49,7509,larval cuticle protein LCP-17-like
+gene-LOC142977722,proteína cuticular,integumento,0.0,11014,dynein regulatory complex subunit 2
+gene-LOC142977919,proteína cuticular,integumento,4.89,5324,larval cuticle protein LCP-14
+gene-LOC142978781,proteína cuticular,integumento,2.33,6767,uncharacterized LOC142978781
+gene-LOC142978855,proteína cuticular,integumento,0.0,11014,pupal cuticle protein Edg-84A-like
+gene-LOC142978906,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142978906
+gene-LOC142978908,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142978908
+gene-LOC142979713,proteína cuticular,integumento,0.31,9407,uncharacterized LOC142979713
+gene-LOC142979829,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142979829
+gene-LOC142979844,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142979844
+gene-LOC142979887,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142979887
+gene-LOC142979913,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142979913
+gene-LOC142979914,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142979914
+gene-LOC142979921,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142979921
+gene-LOC142979931,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142979931
+gene-LOC142979944,proteína cuticular,integumento,0.0,11014,pupal cuticle protein 27-like
+gene-LOC142979947,proteína cuticular,integumento,0.08,10468,uncharacterized LOC142979947
+gene-LOC142980063,proteína cuticular,integumento,7.08,4542,cuticle protein 3-like
+gene-LOC142980121,proteína cuticular,integumento,0.22,9715,cuticle protein 3-like
+gene-LOC142980271,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142980271
+gene-LOC142982126,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142982126
+gene-LOC142982127,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142982127
+gene-LOC142982128,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142982128
+gene-LOC142982129,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142982129
+gene-LOC142982130,proteína cuticular,integumento,0.0,11014,cuticle protein-like
+gene-LOC142982132,proteína cuticular,integumento,0.0,11014,larval cuticle protein A3A-like
+gene-LOC142982135,proteína cuticular,integumento,0.0,11014,larval cuticle protein A3A-like
+gene-LOC142982136,proteína cuticular,integumento,0.0,11014,larval cuticle protein A3A-like
+gene-LOC142982138,proteína cuticular,integumento,0.0,11014,larval cuticle protein A3A-like
+gene-LOC142982277,proteína cuticular,integumento,0.0,11014,cuticle protein-like
+gene-LOC142984055,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142984055
+gene-LOC142984064,proteína cuticular,integumento,2.69,6489,uncharacterized LOC142984064
+gene-LOC142984065,proteína cuticular,integumento,0.04,10753,uncharacterized LOC142984065
+gene-LOC142984066,proteína cuticular,integumento,0.37,9240,uncharacterized LOC142984066
+gene-LOC142984067,proteína cuticular,integumento,0.12,10179,uncharacterized LOC142984067
+gene-LOC142984129,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142984129
+gene-LOC142984190,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142984190
+gene-LOC142984208,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142984208
+gene-LOC142984251,proteína cuticular,integumento,0.02,10936,uncharacterized LOC142984251
+gene-LOC142984273,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142984273
+gene-LOC142984335,proteína cuticular,integumento,0.96,8152,uncharacterized LOC142984335
+gene-LOC142985310,proteína cuticular,integumento,0.0,11014,endocuticle structural glycoprotein ABD-4-like
+gene-LOC142986279,proteína cuticular,integumento,0.0,11014,cuticle protein 19-like
+gene-LOC142987079,proteína cuticular,integumento,2.31,6785,larval/pupal rigid cuticle protein 66-like
+gene-LOC142987080,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142987080
+gene-LOC142987081,proteína cuticular,integumento,0.94,8189,larval/pupal rigid cuticle protein 66-like
+gene-LOC142987665,proteína cuticular,integumento,2.81,6401,uncharacterized LOC142987665
+gene-LOC142987667,proteína cuticular,integumento,0.69,8562,uncharacterized LOC142987667
+gene-LOC142987668,proteína cuticular,integumento,1.14,7913,uncharacterized LOC142987668
+gene-LOC142987669,proteína cuticular,integumento,0.15,10035,uncharacterized LOC142987669
+gene-LOC142987670,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142987670
+gene-LOC142987671,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142987671
+gene-LOC142987672,proteína cuticular,integumento,0.0,11014,uncharacterized LOC142987672
+gene-LOC142987674,proteína cuticular,integumento,0.0,11014,larval/pupal rigid cuticle protein 66-like
+gene-LOC142987675,proteína cuticular,integumento,0.0,11014,larval/pupal rigid cuticle protein 66-like
+gene-LOC142987676,proteína cuticular,integumento,0.34,9329,larval/pupal rigid cuticle protein 66-like
+gene-l(3)mbn,proteína cuticular,integumento,0.0,11014,
+gene-resilin,proteína cuticular,integumento,0.0,11014,
+gene-LOC142972296,músculo da parede corporal,integumento,8724.01,7,troponin C
+gene-LOC142972370,músculo da parede corporal,integumento,4.23,5593,actin-binding protein IPP
+gene-LOC142973622,músculo da parede corporal,integumento,1.28,7737,myosin-IIIb
+gene-LOC142973754,músculo da parede corporal,integumento,0.15,10003,myophilin
+gene-LOC142974453,músculo da parede corporal,integumento,703.06,256,muscle LIM protein 1
+gene-LOC142974687,músculo da parede corporal,integumento,259.12,443,"actin, cytoplasmic A3a"
+gene-LOC142974688,músculo da parede corporal,integumento,1557.83,149,actin-5C
+gene-LOC142975335,músculo da parede corporal,integumento,96.82,874,myophilin
+gene-LOC142975336,músculo da parede corporal,integumento,202.66,523,muscle-specific protein 20
+gene-LOC142976376,músculo da parede corporal,integumento,3.6,5901,"myosin regulatory light chain, smooth muscle"
+gene-LOC142976826,músculo da parede corporal,integumento,5.44,5095,unconventional myosin-Ia
+gene-LOC142977869,músculo da parede corporal,integumento,1951.03,124,troponin C
+gene-LOC142978848,músculo da parede corporal,integumento,14.62,3069,actin-binding Rho-activating protein
+gene-LOC142979028,músculo da parede corporal,integumento,2.86,6364,unconventional myosin-IXa
+gene-LOC142979377,músculo da parede corporal,integumento,1.96,7057,actin nucleation-promoting factor WAS
+gene-LOC142980758,músculo da parede corporal,integumento,0.0,11014,contactin-5-like
+gene-LOC142981322,músculo da parede corporal,integumento,9.07,4023,actin maturation protease
+gene-LOC142986333,músculo da parede corporal,integumento,35.2,1701,"paramyosin, short form-like"
+gene-LOC142987256,músculo da parede corporal,integumento,0.95,8162,myosin-VIIa
+gene-LOC142987805,músculo da parede corporal,integumento,0.0,11014,"troponin C, isoallergen Bla g 6.0101"

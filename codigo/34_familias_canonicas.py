@@ -153,6 +153,26 @@ for fam, grupo, crit, genes in FAM:
 d = pd.DataFrame(linhas)
 d.to_csv(os.path.join(OUT, "FAMILIAS_CANONICAS.csv"), index=False, encoding="utf-8")
 
+# a mesma definicao, gene a gene: a Figura 5 mostra a distribuicao dentro de
+# cada familia, e nao so o total, porque um total alto pode vir de um gene so.
+# Um gene pode aparecer em mais de uma familia (um inibidor com dois dominios),
+# igual ao agregado; e por isso que o total unico de inibidores e menor que a
+# soma das familias.
+por_gene = []
+for fam, grupo, crit, genes in FAM:
+    for g in sorted(genes):
+        por_gene.append(dict(gene_id=g, familia=fam, grupo=grupo,
+                             TPM=round(float(tpm.loc[g]), 2),
+                             posicao=int(rank.loc[g]), nome_refseq=nome.get(g, "")))
+pg = pd.DataFrame(por_gene)
+pg.to_csv(os.path.join(OUT, "FAMILIAS_GENES.csv"), index=False, encoding="utf-8")
+# conferencia: o agregado tem de bater com a soma do detalhe, familia a familia
+for fam, grupo, crit, genes in FAM:
+    if not genes: continue
+    a = float(d.loc[d.familia == fam, "TPM"].iloc[0])
+    b = round(float(pg.loc[pg.familia == fam, "TPM"].sum()), 1)
+    assert abs(a - b) < 0.3, f"{fam}: agregado {a} != detalhe {b}"
+
 # total de inibidores, contando cada gene uma unica vez
 inib = set()
 for fam, grupo, crit, genes in FAM:

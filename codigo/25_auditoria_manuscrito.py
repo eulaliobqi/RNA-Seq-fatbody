@@ -39,7 +39,7 @@ def conf(rotulo, agulha, esperado=None):
     if pres:
         ok += 1; print(f"  OK   {rotulo:52s} '{agulha}'")
     else:
-        fail += 1; print(f"  FALHA{rotulo:52s} '{agulha}' NAO ESTA NO TEXTO"
+        fail += 1; print(f"  FALHA {rotulo:51s} '{agulha}' NAO ESTA NO TEXTO"
                          + (f" (CSV diz {esperado})" if esperado is not None else ""))
     return pres
 
@@ -47,7 +47,7 @@ def exige(cond, rotulo, motivo=""):
     """verificacao logica, sem procurar string no texto"""
     global ok, fail
     if cond: ok += 1; print(f"  OK   {rotulo}")
-    else:    fail += 1; print(f"  FALHA{rotulo}" + (f" -- {motivo}" if motivo else ""))
+    else:    fail += 1; print(f"  FALHA {rotulo}" + (f" -- {motivo}" if motivo else ""))
     return bool(cond)
 
 print("=" * 86)
@@ -357,6 +357,180 @@ if os.path.isdir(_dn):
         else: ok += 1
 else:
     print("  (resultados/dnds/ ausente, secao pulada)")
+
+# ---- J. REFERENCIAS: lista unica, toda citada, toda citacao com entrada ----
+# Acrescentado em 29/12/2026. Motivo: a lista vinha em DOIS blocos alfabeticos
+# (19 biologicas, depois 13 de ferramenta), 12 entradas nunca eram citadas no
+# corpo, e "Yang and Nielsen (2000)" era citada SEM entrada na lista. Nenhuma
+# revista Elsevier aceita qualquer das tres coisas, e nenhuma das 117
+# verificacoes anteriores olhava para isso.
+print("\n" + "=" * 86)
+print("J. REFERENCIAS")
+print("=" * 86)
+
+import unicodedata as _ud
+_paras = [p.text.strip() for p in d.paragraphs]
+try:
+    _i = _paras.index("References"); _j = _paras.index("Figure captions")
+    _refs = [r for r in _paras[_i + 1:_j] if len(r) > 40]
+except ValueError:
+    _refs = []
+
+if not _refs:
+    fail += 1; print("  FALHA nao achei o bloco de referencias no documento")
+else:
+    exige(len(_refs) >= 30, f"a lista tem {len(_refs)} entradas")
+
+    def _chave(r):
+        return "".join(c for c in _ud.normalize("NFD", r)
+                       if _ud.category(c) != "Mn").lower()
+    _ordenada = sorted(_refs, key=_chave)
+    exige(_refs == _ordenada,
+          "lista em UMA unica sequencia alfabetica",
+          "ha mais de um bloco alfabetico, ou uma entrada fora de ordem: "
+          + next((f"'{a[:28]}' antes de '{b[:28]}'"
+                  for a, b in zip(_refs, _refs[1:]) if _chave(a) > _chave(b)), ""))
+
+    # corpo = tudo antes do titulo 'References'
+    _corpo = "\n".join(_paras[:_i])
+    _naocit = []
+    for _r in _refs:
+        _m = re.match(r"((?:de |van |von )?[A-Z][\w\u00c0-\u024f'\u2010\u2011-]+)", _r)
+        _sob = re.sub(r"^(?:de|van|von) ", "", _m.group(1)) if _m else _r[:12]
+        _an = re.search(r",\s*(\d{4})[a-z]?\.", _r)
+        _ano = _an.group(1) if _an else "????"
+        _rx = _sob.replace("\u2010", ".").replace("\u2011", ".") + r"[^)\n]{0,40}?" + _ano
+        if not re.search(_rx, _corpo):
+            _naocit.append(f"{_sob} {_ano}")
+    exige(not _naocit, f"toda entrada da lista e citada no corpo ({len(_refs)} entradas)",
+          "nunca citadas: " + ", ".join(_naocit))
+
+    # e o inverso: citacao autor-ano no corpo sem entrada na lista
+    _lista = " || ".join(_refs)
+    _sementrada, _ja = [], set()
+    for _m in re.finditer(r"([A-Z][\w\u00c0-\u024f'\u2010\u2011-]+"
+                          r"(?:\s+(?:and|&)\s+[A-Z][\w\u00c0-\u024f'-]+|\s+et\s+al\.)?)"
+                          r"[,\s]*\(?(\d{4})[a-z]?\)?", _corpo):
+        _c = f"{_m.group(1)} {_m.group(2)}"
+        if not (1960 <= int(_m.group(2)) <= 2027) or _c in _ja: continue
+        _ja.add(_c)
+        _sob = re.split(r"\s+(?:and|&|et)\s+", _m.group(1))[0].split(" ")[0]
+        if not re.search(_sob.replace("\u2010", ".").replace("\u2011", ".")
+                         + r"[^|]{0,400}?" + _m.group(2), _lista):
+            _sementrada.append(_c)
+    exige(not _sementrada, "toda citacao do corpo tem entrada na lista",
+          "citadas sem entrada: " + ", ".join(_sementrada))
+
+print("\n" + "=" * 86)
+print("K. FIGURAS")
+print("=" * 86)
+# As figuras ja carregaram numeros que o texto tinha corrigido (n = 181
+# inibidores na Figura 2; 0,11% e posicao 363 na Figura 5C). Nada volta a
+# ser digitado a mao: o que a legenda afirma e conferido contra os CSV.
+import glob as _glob
+_FG = pd.read_csv(os.path.join(OUT, "FAMILIAS_GENES.csv"))
+_tri = _FG[_FG.familia == "protease tipo tripsina (todas)"]
+exige(len(_tri) == 321, "Figura 5B: 321 genes com dominio de tripsina",
+      f"sao {len(_tri)}")
+exige(int((_tri.TPM > 0).sum()) == 116,
+      "Figura 5B: 116 desses genes detectados", f"sao {int((_tri.TPM>0).sum())}")
+_top3 = 100 * _tri.TPM.sort_values(ascending=False).head(3).sum() / _tri.TPM.sum()
+exige(abs(_top3 - 57.5) < 0.1, "Figura 5B: os tres maiores dao 57,5% da familia",
+      f"dao {_top3:.1f}%")
+_res = json.load(io.open(os.path.join(OUT, "FAMILIAS_resumo.json"), encoding="utf-8"))
+exige(int(_res["inibidores_genes_unicos"]) == 187,
+      "Figura 2: 187 genes inibidores unicos", f"sao {_res['inibidores_genes_unicos']}")
+# suporte da Figura 4: o intervalo citado sai dos nos que atribuem a classe
+from Bio import Phylo as _Ph
+_a = _Ph.read(os.path.join(BASE, "filogenia", "hexamerinas_ml.treefile"), "newick")
+_ex = [c for c in _a.get_terminals() if c.name.startswith("GRUPO_EXTERNO")]
+_a.root_with_outgroup(*_ex)
+_pai = {}
+for _pp in _a.find_clades():
+    for _ff in _pp.clades: _pai[_ff] = _pp
+_sh, _uf, _nos = [], [], set()
+for _c in _a.get_terminals():
+    if not _c.name.startswith("Anticarsia"): continue
+    _q = _pai.get(_c)
+    while _q is not None and all(f.name.startswith("Anticarsia")
+                                 for f in _q.get_terminals()):
+        _q = _pai.get(_q)
+    if _q is None or not _q.name or "/" not in str(_q.name): continue
+    _nos.add(id(_q))
+    _x, _y = str(_q.name).split("/"); _sh.append(float(_x)); _uf.append(float(_y))
+exige(len(_nos) == 6, "Figura 4: seis nos atribuem classe aos dez genes",
+      f"sao {len(_nos)}")
+exige(abs(min(_sh) - 95.1) < 0.05 and abs(max(_sh) - 100) < 0.05,
+      "Figura 4: SH-aLRT 95,1-100 nesses nos", f"e {min(_sh)}-{max(_sh)}")
+exige(abs(min(_uf) - 96) < 0.05 and abs(max(_uf) - 100) < 0.05,
+      "Figura 4: UFBoot 96-100 nesses nos", f"e {min(_uf)}-{max(_uf)}")
+conf("o texto cita o intervalo de SH-aLRT conferido", "95.1\u2013100")
+# enriquecimento: o que a Figura 6 e a secao 3.12 afirmam
+_g = pd.read_csv(os.path.join(OUT, "enriquecimento", "B01_gsea_ranque_tpm.csv"))
+_o = pd.read_csv(os.path.join(OUT, "enriquecimento", "B02_ora_fisher.csv"))
+_go_n = int(_g.conjunto.str.startswith("GO:").sum())
+_pf_n = len(_g) - _go_n
+exige(len(_g) == 7264 and _go_n == 6560 and _pf_n == 704,
+      "3.12: 7.264 conjuntos = 6.560 GO + 704 Pfam",
+      f"{len(_g)} = {_go_n} + {_pf_n}")
+_sg = _g[(_g.q_BH < 0.05) & (_g.NES > 0)]; _so = _o[_o.q_BH < 0.05]
+_amb = set(_sg.conjunto) & set(_so.conjunto)
+exige(len(_sg) == 525 and len(_so) == 670 and len(_amb) == 403,
+      "3.12: 525 / 670 / 403 conjuntos enriquecidos",
+      f"{len(_sg)} / {len(_so)} / {len(_amb)}")
+_ambpf = sum(1 for c in _amb if not c.startswith("GO:"))
+exige(len(_amb) - _ambpf == 380 and _ambpf == 23,
+      "3.12: dos 403, 380 GO e 23 Pfam", f"{len(_amb)-_ambpf} e {_ambpf}")
+_kg = pd.read_csv(os.path.join(OUT, "kegg", "E01_kegg_gsea.csv"))
+_ko = pd.read_csv(os.path.join(OUT, "kegg", "E02_kegg_ora.csv"))
+exige("nao_se_aplica" in _kg.columns and "nao_se_aplica" in _ko.columns,
+      "KEGG: a marca de via nao aplicavel chega ao CSV", "coluna ausente")
+if "nao_se_aplica" in _kg.columns:
+    _k1 = _kg[(_kg.q_BH < 0.05) & (_kg.NES > 0) & (~_kg.nao_se_aplica)]
+    _k2 = _ko[(_ko.q_BH < 0.05) & (~_ko.nao_se_aplica)]
+    exige(len(_k1) == 38 and len(_k2) == 19 and len(set(_k1.via) & set(_k2.via)) == 14,
+          "3.12: 38 / 19 / 14 vias KEGG",
+          f"{len(_k1)} / {len(_k2)} / {len(set(_k1.via)&set(_k2.via))}")
+# cobertura da anotacao, pela definicao do codigo/09
+_pf = pd.read_csv(os.path.join(BASE, "dados", "gene_to_pfam.csv"))
+_nmf = pd.read_csv(os.path.join(BASE, "dados", "gene_names_ncbi.csv"))
+_cn = [c for c in _nmf.columns if "desc" in c.lower() or "name" in c.lower()][-1]
+_tpm = pd.read_csv(os.path.join(OUT, "tpm_todas_bibliotecas.csv"), index_col=0)["ID-18"]
+_ix = set(_tpm.index)
+_nn = pd.Series({k: ("" if pd.isna(v) else str(v))
+                 for k, v in zip(_nmf.iloc[:, 0], _nmf[_cn])}).reindex(sorted(_ix)).fillna("")
+_inf = set(_nn[(_nn != "") & (~_nn.str.startswith("uncharacterized"))].index)
+_sem = _ix - (set(_pf.gene_id) & _ix) - _inf - {g for g in _ix if not str(g).startswith("gene-LOC")}
+exige(len(_ix) == 15773 and len(set(_pf.gene_id) & _ix) == 12303 and len(_inf) == 5583
+      and len(_sem) == 2238,
+      "Figura 6A: 15.773 genes, 12.303 com Pfam, 5.583 com nome, 2.238 sem nada",
+      f"{len(_ix)} / {len(set(_pf.gene_id)&_ix)} / {len(_inf)} / {len(_sem)}")
+
+# o .docx tem de carregar uma imagem por legenda: a lista de figuras estava
+# digitada no build.js e, depois da renumeracao, o Word saiu com uma a menos
+import zipfile as _zf
+for _doc, _lbl in ((DOC, "EN"), (os.path.join(BASE, "manuscrito",
+                   "Santos_et_al_corpo_gorduroso_Anticarsia_PT.docx"), "PT")):
+    if not os.path.exists(_doc):
+        exige(False, f"{_lbl}: o .docx existe", "arquivo ausente"); continue
+    _im = [n for n in _zf.ZipFile(_doc).namelist() if n.startswith("word/media/")]
+    exige(len(_im) == 7, f"{_lbl}: as sete figuras embutidas no .docx",
+          f"{len(_im)} imagens")
+exige("figura ausente" not in texto, "EN: nenhuma figura faltando no .docx",
+      "ha marcador de figura ausente")
+
+# os sete arquivos, em ordem de aparicao, nos tres formatos
+for _n in range(1, 8):
+    _m = _glob.glob(os.path.join(BASE, "figuras_en", f"Figure_{_n}_*.tif"))
+    exige(len(_m) == 1, f"Figura {_n}: um TIFF em figuras_en/",
+          f"{len(_m)} arquivos")
+    if _m:
+        _b = _m[0][:-4]
+        exige(all(os.path.exists(_b + _e) for _e in (".pdf", ".png")),
+              f"Figura {_n}: PDF e PNG junto do TIFF", "falta formato")
+        _pdf = open(_b + ".pdf", "rb").read()
+        exige(b"/Type3" not in _pdf and b"/FontFile2" in _pdf,
+              f"Figura {_n}: PDF com fonte embutida, sem Type 3", "fonte irregular")
 
 print("\n" + "=" * 86)
 print(f"RESULTADO: {ok} verificacoes OK, {fail} falha(s)")
